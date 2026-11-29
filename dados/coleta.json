@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-28T17:29:46+00:00",
+  "geradoEm": "2026-11-29T17:42:55+00:00",
   "fonte": "coletor (GitHub Actions)",
   "itens": [
     {
@@ -16,8 +16,8 @@
         "title": "Declaração Automática IR de investimentos na bolsa | Black do Grana",
         "url": "https://www.youtube.com/watch?v=UVLxJyFm0sE",
         "date": "2026-11-06",
-        "signal": "335.222 visualizações, 10 curtidas · 43,6x a mediana do canal · alcance possivelmente pago",
-        "summary": "Vídeo publicado em 06/11, com 335.222 visualizações, 10 curtidas.",
+        "signal": "363.718 visualizações, 10 curtidas · 40,9x a mediana do canal · alcance possivelmente pago",
+        "summary": "Vídeo publicado em 06/11, com 363.718 visualizações, 10 curtidas.",
         "origem": "coletor"
       }
     },
@@ -35,8 +35,8 @@
         "title": "Descobriu um DARF atrasado na declaração? 😱",
         "url": "https://www.youtube.com/watch?v=-1Mjb1M7vpU",
         "date": "2026-11-10",
-        "signal": "93.826 visualizações, 133 curtidas · 12,2x a mediana do canal · alcance possivelmente pago",
-        "summary": "Shorts publicado em 10/11, com 93.826 visualizações, 133 curtidas.",
+        "signal": "105.808 visualizações, 151 curtidas · 11,9x a mediana do canal · alcance possivelmente pago",
+        "summary": "Shorts publicado em 10/11, com 105.808 visualizações, 151 curtidas.",
         "origem": "coletor"
       }
     },
@@ -54,8 +54,8 @@
         "title": "Investe na bolsa e trava na hora de fazer o imposto de renda? 🤯",
         "url": "https://www.youtube.com/watch?v=W9aDDVz5ieQ",
         "date": "2026-11-12",
-        "signal": "86.861 visualizações, 100 curtidas · 11,3x a mediana do canal · alcance possivelmente pago",
-        "summary": "Shorts publicado em 12/11, com 86.861 visualizações, 100 curtidas.",
+        "signal": "102.262 visualizações, 122 curtidas · 11,5x a mediana do canal · alcance possivelmente pago",
+        "summary": "Shorts publicado em 12/11, com 102.262 visualizações, 122 curtidas.",
         "origem": "coletor"
       }
     },
@@ -141,25 +141,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "LCI, LCA e debêntures incentivadas vão pagar Imposto de Renda?",
-        "url": "https://www.nordinvestimentos.com.br/blog/lci-lca-vao-pagar-imposto-de-renda/",
-        "source": "Nord Investimentos",
-        "date": "2026-11-26",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcy0yZkFtMU9ITGNwU0RmSmdVeG9tTE93dVFyR1VsNXRlbURnblNoa3hmZlVTcmVzMzFKdUNjc1lQOV9Pc1hwVUpQcDlTT2J2RmZ0OS1zcVc3TmFDQzNLcnZoZlE0Sm02aHZ1UEx1aFZscU1hNmgtTk1tQnVCeXNSSnR5UdIBiAFBVV95cUxOV1p1Y25Ca2YzdFFrZkpldC0zUXZrN1JIajdmMzVIaEhTdWtGX19oVTFzYklScUpBbXl4ZUZQcDNkNG9FVjVQZ3gwU2xPSExlNkctWGM2TXR6QTE5RkJnZS1FcG9jdEtCc2h1alZqaXFLeVREel9iRC1FdXRPN0pGcHpNZ002RmVr?oc=5"
-      ],
-      "contexto": "LCI, LCA e debêntures incentivadas vão pagar Imposto de Renda? Quem tem LCI, LCA, CRI, CRA ou debênture incentivada precisa acompanhar uma proposta que está na Câmara."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "Melhores corretoras para investir no exterior: ranking 2026",
         "url": "https://www.idinheiro.com.br/investimentos/corretoras/corretoras-para-investir-no-exterior/",
         "source": "iDinheiro",
@@ -171,7 +152,26 @@
       "aliases": [
         "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdFhYSERUZFQ1bXFUbE9VQWdhQnczR1cyVDRYZ0w2X3RxS3lLQ192Vk5MdmdfWDVBOVFQMklrRnJRaTlabVMtbDYzWFdPeXlhVkVRbWR3UWhfT09aVHdSbHpqa05sQzhuSk10YmpleEVRSlo5T3dQSU85eGZ5cVlZVENxQml0ZHZwTExWbkdKdUZ2c254cHc?oc=5"
       ],
-      "contexto": "Inter, Webull, Avenue e Vest lideram nosso ranking de melhores corretoras para investir no exterior. Avaliamos custos, segurança, documentos para o Imposto de Renda, investimentos disponíveis e facilidade para movimentar e transferir a carteira."
+      "contexto": "Please wait while your request is being verified..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Previdência privada mantém vantagem tributária, mas disputa espaço com Tesouro",
+        "url": "https://www1.folha.uol.com.br/mercado/2026/11/previdencia-privada-mantem-vantagem-tributaria-mas-disputa-espaco-com-tesouro.shtml",
+        "source": "Folha de S.Paulo",
+        "date": "2026-11-26",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT1hvcDNYQnRFU1VBVmpiWnFhb0N6VGtYNkVxYjdRWFhIei1idmstNHNhRDMxamN1T1dBdTZlaWNtU0ZMZWtGNlpXUW1NamVySWtlNTFLWUZmRVZzYXo4UWZsLWJ2dlB3R0UwTDBaSkoyMXYzZlVjOEx0SkE5WU1NalVPblIyT1dPTnVZWUExZnpPLXhBZzNhU1dtRTJtYk11UVlFZWw1bkNSRlVneUI3R1dzZk01bXl5NmpMWWhWWkYtWHYyTU1HUA?oc=5"
+      ],
+      "contexto": "Com a alta de juros, planos de previdência privada disputam espaço com investimentos como o Tesouro Direto, com produtos voltados para quem poupa para a aposentadoria. Especialistas apontam que a previdência mantém vantagens tributárias, como possibilidade de dedução na declaração do Imposto de Renda ou alíquotas reduzidas para quem mantiver o dinheiro..."
     },
     {
       "brandId": "mycapital",
@@ -190,6 +190,63 @@
       "aliases": [
         "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPcHRFd0dFTHNMU2NISDhsNlk3Q09Fay0wLUpSVmJ5eEloaDRlcTFROVNDWDItenhNV0JwcF9aRTBSeWpDQkdHbE5XVHlwMkcwa0RVTHJnZVIwb3NXS25jd2RWQ1Q2VWtDcDgwQWRDRU5jTUN1T0J5eU5lUmtZSURRQUF2eFlndk0xeG16dmd4ZTFXMmhCUERFeUxka05qeERqb0JCY29MVGpaR2NNNEpYeFA4UXhHTXA4bklPdGV2WktTU2d1MTNXZU9yclRfRW5nMFR0dkN2U3J1V3lIWHpkXzk1NEYybzBMLTZmNFpBR3F2QzItTWhxSkVzRnZNblVHbXlkbnp2MC1KbHdtSnJ6X2tUNFlOMEpDSVp4YjNvMlRHVTVxa3hCLTU3eEZEeW90UThFMjJ3X0NQa25xWjJoYVBWNA?oc=5"
       ]
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Projeto prevê IR de 7,5% sobre LCIs e LCAs. Vale investir antes? Compare com CDBs",
+        "url": "https://www.estadao.com.br/einvestidor/onde-investir/projeto-preve-ir-de-75-sobre-lcis-e-lcas-vale-investir-antes-compare-com-cdbs/",
+        "source": "Estadão",
+        "date": "2026-11-24",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxORzFmaTVBb0t6OFkwWkx5UVVDSG9DLWZiOUtuX09mQmFMNFBaVEoxdEZRTGVmTzNxcVltdWNsZHk4WC04OGVRU043cXZ4ZFFnck5vSWtQZXE3OU94b1NjSEYxc3FrOW14bC1xckRCajVRejFjSEVDUVF0c25vVUlyRkZPWjBtdE1vaXZzcWdBaWoweDVINTUyYmgxQTBYUkczQ0FWNlBVaTR0bHZsNVNkTWtLbjhQN2xQUTJncWw3VnB1RjJTQzJabWt1b9IB0AFBVV95cUxQZjJWcnNiZVdTQS1LQzVoYUUtcUwtMGIzNkxMV2MwdmdmMi04Y1JZcUdQQVJIbF9DMllmOEpEUmxTckZiYUVxREJPSS1ocDB4QVlqWklBb2VYbmlhSksyWVUwR0ZvQmxnQ2wzYzZYMWluOXNXNzJLZ3QyYlBrY0x2VW1pN2g3bWd6WDhwY1J0ZmIzbW45MktOeW9TcGxaUEVPTmUyMjE4TkZJMFJ2czQwTVdIUHFFTjAteTd2dWZmUU5WcE94SWM1VDAxdnJhZ3RE?oc=5"
+      ],
+      "contexto": "Gerando resumo A possível cobrança de Imposto de Renda (IR) sobre Letras de Crédito Imobiliário (LCIs) e Letras de Crédito do Agronegócio (LCAs) pode mudar as contas de quem investe em renda fixa. Um projeto de lei (PL) apresentado na Câmara dos Deputados propõe aplicar uma alíquota de 7,5% sobre esses e outros ativos hoje isentos."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Título de renda fixa do agro que cresce no mercado pode perder isenção de IR",
+        "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/titulo-de-renda-fixa-do-agro-que-cresce-no-mercado-pode-perder-isencao-de-ir/",
+        "source": "Estadão",
+        "date": "2026-11-25",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN2NlMzJJamY4V2xnVEhWVDVvVWpManhCTVVqNWg5STh1SWd5NzRvQnpvMmRmeGdGb3hRVnhrdzd5ZmpuQVpQRlh3RktPaHJZUnBYaFhDcU16LUcxTnlvUW1YenBTcEh1V1dGWWJJZ2lPcWRrWVAtei1JdThmTXAzZm5RSjBGWU5oOU1xSlFuUGhJeFNSV0tGN0ZQNDhyVFFjYjJpQmpTbHdRckRNb3ZaeGdPTllGQVFWTE16dGxLcEhXc1dmQ05HRDJOWmpyZVF60gHWAUFVX3lxTE4xWWI0d2JQeVJkWVo3bW9Gam9RbXJzcVlwLWQ3cjg0NUZpWThOVEVjRlltVkRGSTRQMGg2WGw5ZHI0bFg0X0xHZThsWENTY0FhcTNRR3VDU2J2Vk9WY2VZWHBUQ3V2S0M5UGh5bThXZWpNZXdZYmNHX1JtWk5uSTV6Y3pWajBNM2ZhUVJwYXlhZUFncGtSREo5LXMzRHJ0dlVnYVNvUEdtcG9PWjlYeXVKdXdzQ1JHMUZpYk5RdmF1R191el9iUlJnOW8zS1lpYkhXblM0QVE?oc=5"
+      ],
+      "contexto": "Gerando resumo A Cédula de Produto Rural (CPR), título de renda fixa que vem crescendo no mercado, pode perder a sua isenção de Imposto de Renda (IR) para investidores pessoa física. O ativo está na lista dos produtos citados pelo Projeto de Lei (PL) 5.853/2026, que propõe o fim do benefício fiscal para papéis isentos."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Petrobras e Vale derrubam Bolsa mesmo após avanço do pacote fiscal e dólar recua a R$ 5,91",
+        "url": "https://jbnews.com.br/petrobras-e-vale-derrubam-bolsa-mesmo-apos-avanco-do-pacote-fiscal-e-dolar-recua-a-r-5-91/",
+        "source": "JBNEWS",
+        "date": "2026-11-24",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMUhDdm43WC1kNVpvd3FBQ3JSdnZ1STFtMFV0Vl9kMlBydTE3cU5NOXMzczhEWkRIU0ZCdl93OTB6cU5fZk01ZGVvbEw0b2tKclo2azdBb256Mzd4bVp4QkNHUlBSbW5RaXBVS3NNN3FObmNWcWN3NG1sYVQxUnZBRVY4RDVvODVOUFU0MERLZ0ZoY2x5SmZJUl9vMTd2THh3LTZBZGI3dUVTbUE5bVZoMHVB?oc=5"
+      ],
+      "contexto": "Por José Teixeira As incertezas sobre a distribuição de dividendos extraordinários da Petrobras, a forte desvalorização das ações da Vale e as perspectivas de desaceleração da economia mundial derrubaram a Bolsa brasileira nesta terça-feira (24 de novembro), anulando o movimento de recuperação registrado durante a manhã, após a aprovação do pacote de ajuste..."
     },
     {
       "brandId": "mycapital",
@@ -234,62 +291,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Lucros e dividendos acima de R$ 50 mil passam a ter imposto de 10% a partir de 2026",
-        "url": "https://www.bra1.com.br/economia/id-734103/lucros_e_dividendos_acima_de_r__50_mil_passam_a_ter_imposto_de_10__a_partir_de_2026",
-        "source": "bra1.com.br",
-        "date": "2026-11-27",
-        "tag": "Dividendos",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcnRONXEweF9ia2J1YzBUMTNaUTVzWTROd2ZaVFJHbGoyNS0ydEp0V21ibkJ4bXE4SktxTWhneDdsaWdSa19JamI0LXNBdnhDS1BjM01meUJYY3F6RHo2RWFScm12X0ZyVWotRmZmbHZnQjVQbDZxREJUY0MtRmYzSENhc2RTb3FXVjdIcGs1MEs2cUNkdFRjMk9ERW85QjhFaGluRUNCUHdMT0taWk5hN0VIRGIyS05KekRtN0psWGJBOEFk?oc=5"
-      ],
-      "contexto": "A Lei n� 15.270/2025 criou reten��o de 10% de Imposto de Renda sobre lucros e dividendos acima de R$ 50 mil pagos por uma mesma empresa a uma mesma pessoa f�sica no m�s. Tamb�m h� tributa��o m�nima anual para pessoas f�sicas com rendimentos acima de R$ 600 mil."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Governo projeta arrecadar R$ 4,14 bilhões com IR de dividendos no fim de 2026",
-        "url": "https://portalvv8.com.br/noticia/87148/governo-projeta-arrecadar-r-4-14-bilhoes-com-ir-de-dividendos-no-fim-de-2026",
-        "source": "Portal VV8",
-        "date": "2026-11-24",
-        "tag": "Dividendos",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMENCQ2ZYcXExd0pSTUFQZkZPMEQ3RjJ0MDZaS3hWeW90cVI4RU04Vmxudk1mYUNLcXFUVmdYUVNhaUVIZTF6bTF0SzZTMXg5NDdBb09hbE1SUktjSWF6T0ZhRlV5QzNlU0R4Y3ZwRE83ejVlVmdwck1FcXBXa1lQMEVjUzl5MXNERW9iVUZPWDhLZWVObHROY1hKMldmOTY5X1liRHRJeGgta1Bld0pZc0FjbEVKdw?oc=5"
-      ]
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Nova tributação das altas rendas: o que muda para quem recebe dividendos acima de R 50 mil por mês",
-        "url": "https://www.bra1.com.br/economia/id-732101/nova_tributacao_das_altas_rendas__o_que_muda_para_quem_recebe_dividendos_acima_de_r__50_mil_por_mes",
-        "source": "bra1.com.br",
-        "date": "2026-11-24",
-        "tag": "Dividendos",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdXU3T3hXeUtLaWNMOTRSYmRQT0d5S1h3VjgydXI0NjFrUXlURHlPLW1vUVhXMHJaeV8zbTh6SFBvZkVtelVFbHRucG5OSGYzMDc4b0dhZEtWMTZaTkE3V3dINHdQUGhRMkNZT1RTYjZhR3Y2M1E4NE9qbGRkQ2V2NV9kbUxacXRVQUwwRXIzYUZYcVJub21ZZzBfUGdmcEUyLXFyNzZaU2ItT1FOUEl5Ri1Eb0x4TDBvdDhhX0ZZRXQ4YV95aWU5V241bFFZMzRXdVVUTGRPcHQxUQ?oc=5"
-      ],
-      "contexto": "Entenda a lei de 2026 que passa a cobrar 10% de imposto retido sobre lucros e dividendos acima de R$ 50 mil por m�s e cria uma tributa��o m�nima anual para quem recebe mais de R$ 600 mil por ano. Desde 1� de janeiro de 2026, a Lei n� 15.270/2025 instituiu a tributa��o de lucros e dividendos pagos a pessoas f�sicas e um regime de tributa��o m�nima anual para..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "Restituição do Imposto de Renda: Receita Federal Libera Consulta ao Lote Residual de Novembro no App Meu IRPF",
         "url": "https://dicaappdodia.com/apps-declarar-imposto-de-renda-celular-receita-federal-regras-2026/",
         "source": "Dica App do Dia",
@@ -302,6 +303,44 @@
         "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZmNWWkVEZlUtN3VPRmNHZkJmRC16Z3daUGVnUmU3em5BMDY4Z0h3bC1VNTd4ZjVnSHMxTUFMWW1rd3lqT0c5YS1hLS1pWFVHUUkybnZVNHFvelJDb2JQalE1aXQ0TXJzS00zdmhocE9YNnZaNmdsakVtMVJMZlRjM3hUbndIZnc3akFYNnpDTGZWWjhvaUJ3?oc=5"
       ],
       "contexto": "A Secretaria da Receita Federal do Brasil liberou nesta segunda-feira a consulta pública ao Lote Residual de Restituição do IRPF de Novembro de 2026. Esse lote contempla contribuintes que caíram na malha fina por inconsistências cadastrais ou omissão de rendimentos e conseguiram retificar suas declarações pelo aplicativo oficial Meu IRPF ou pelo portal..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Imposto de Renda 2027: veja quem ficará isento e o que muda na declaração",
+        "url": "https://istoe.com.br/imposto-de-renda-2027-veja-quem-ficara-isento-e-o-que-muda-na-declaracao",
+        "source": "ISTOÉ Independente",
+        "date": "2026-11-29",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWmZFN05SWVhySjAxT1NabFNLWHpaMi1OMTJUUUFZblJpSVhNajU0Q2syRGNJMmxBWERNb0NINGNBWjlGU1dBWThIUUJtT2VXeWJYcVYwUDB0aG5qMnpZR3g4MlEzMl81OFpCd2lGcU43Nng0eDY2a244RV9rYWd1eWlxXzNRTE9HYlhJU1lNWm9SUG51cDlnZQ?oc=5"
+      ],
+      "contexto": ""
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Receita Federal libera consulta à restituição do IR; veja como verificar",
+        "url": "https://timesbrasil.com.br/brasil/economia-brasileira/receita-federal-libera-consulta-a-restituicao-do-ir-veja-como-verificar/",
+        "source": "Times Brasil | CNBC",
+        "date": "2026-11-24",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX2VWdUYyaUZPZ2JLLUdSd3ctUTktWG5NMS1lWlZiVHJ6WXNDaGJHSFNCS3R3VWcxbUhaTmRwYm9tODQ1cW1yS3F1VzlFNFYwNVV1SU56YjJNRW56M2dUa1ZIY0l1S1htMWQxeVFVakR3OG1Bb0FZMkpVWmpQUmJnSERkcnNZa0Q0QnJJSlNEeHVDSkhXWjdHSjV4cGJ1UFlhQjRVZWxiM0lBbzhxTkxNMTlxYWV4cHFIWUw4a24wbzRfVXNV?oc=5"
+      ],
+      "contexto": "Siga o Times Brasil - Licenciado Exclusivo CNBC no Receita Federal libera consulta à restituição do IR; veja como verificar Publicado 24/11/2026 • 06:00 | Atualizado há 6 dias KEY POINTS Foto: Rafa Neddermeyer/Agência Brasil A Receita Federal liberou nesta segunda-feira (23) a consulta ao lote residual de restituição do Imposto de Renda Pessoa Física (IRPF)..."
     },
     {
       "brandId": "mycapital",
@@ -327,6 +366,25 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
+        "title": "Saiba como consultar lote residual de restituição do IRPF",
+        "url": "https://sbtnews.sbt.com.br/noticia/brasil/saiba-como-consultar-lote-residual-de-restituicao-do-irpf",
+        "source": "SBT News",
+        "date": "2026-11-23",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWlllRkV3dF9COUtOdHVLLVg3OGJmWjZEX2d0dmVRS3UxRE5qd2ZZMVc3bXhIZWxEQXo1a1RuUk1rWDhucnJUckRlRnBSN1Y1eDBVUmVuX1pJTWJIcnVCZUZZVGVMNzNkSmppV2pYT0c5Y1Ita0VmZDhjR0pwYk1RS25wNUYyVVlJbk9qbnprUzFPam5VQmMxenlIOW5vc3R5?oc=5"
+      ],
+      "contexto": "A Receita Federal liberou nesta segunda-feira (23) a consulta ao lote residual de restituição do Imposto de Renda de Pessoa Física (IRPF) referente às declarações entregues este ano. 🤳 Notícias em primeira mão: baixe nosso aplicativo gratuito e leve o jornalismo do SBT News com você, onde estiver!"
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
         "title": "Lote residual do Imposto de Renda (IRPF) libera consulta para 223.793 contribuintes nesta segunda-feira",
         "url": "https://www.mixvale.com.br/2026/11/23/lote-residual-do-imposto-de-renda-irpf-libera-consulta-para-223-793-contribuintes-nesta-segunda-feira/",
         "source": "Mix Vale",
@@ -345,64 +403,8 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Venda de veículos: limite de isenção do IRPF é somado",
-        "url": "https://www.contabeis.com.br/noticias/81250/venda-de-veiculos-limite-de-isencao-do-irpf-e-somado/",
-        "source": "Portal Contabeis",
-        "date": "2026-11-27",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxPbk5tN2xSWmdxMGFxTjFwYnBIMkZrSnI1Uzh5NGc3NW5xbHB3S0lKRHFqYWg0aUhYTnBpdFlNaTBMaEYtRzNkTEQzM0FrVHBUalN1cDE3YjV6UzdweFczSnN6STU2TVRDQzdtZEsyYXpNZEFUWEVWUG10ajJnMGt4SU1ONkJINXRMUG5QNlJmdlNLQk41M296cDlnNjRnQQ?oc=5"
-      ],
-      "contexto": "Pessoas físicas que vendem dois ou mais veículos no mesmo mês precisam somar os valores das operações para verificar se têm direito à isenção do Imposto de Renda sobre o ganho de capital por alienação de bens de pequeno valor. O limite é de R$ 35 mil e considera o conjunto dos bens da mesma natureza vendidos no período, conforme orientação da Receita..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Imposto de Renda 2027: quem vai ficar isento e quem continuará pagando?",
-        "url": "https://revistaforum.com.br/economia/imposto-de-renda-2027-quem-fica-isento/",
-        "source": "Revista Fórum",
-        "date": "2026-11-26",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSF9pNzZJNFJ5V1JVQ1ZfTURwOGZhemp2cEVmajhvaTVjZkduZzg0MHNkWGNNdGJSUkNHZkZ4M2JXMENmcV9uVnlXM3E1SzNBaEdicGVweHJCVHF6WElYdVNGQ0k0eHlGRGQ4TDgyOEZNT21wYWNlQ092c3g2M3JDX2Nn?oc=5"
-      ],
-      "contexto": "Entenda Imposto de Renda 2027: quem vai ficar isento e quem continuará pagando? Nova faixa de isenção de R$ 5 mil começa a valer na declaração do próximo ano, que considera os rendimentos de 2026; contribuintes com salários maiores também terão mudanças na tributação A ampliação da faixa de isenção do Imposto de Renda para quem recebe até R$ 5 mil por mês..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "13º salário de 2026 tem isenção de Imposto de Renda até R$ 5 mil e eleva valor líquido na segunda parcela",
-        "url": "https://www.mixvale.com.br/2026/11/23/13o-salario-de-2026-tem-isencao-de-imposto-de-renda-ate-r-5-mil-e-eleva-valor-liquido-na-segunda-parcela/",
-        "source": "Mix Vale",
-        "date": "2026-11-23",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNldiLUwybTM3dEY3TUU4ekdsZWFtR1ROTDh2Z2dkcFNXUG9xWC1RbzRLNVRkN2dCcjdZOGVTRXRzbkhPd3d4TWJwOTV6V0hBdmNzNXZpTE43UkVGdnJPTnRDLUU4Z19zV3NoZzJqZ0ZwQ25hMXpaaEh3RU5uUHNDSWR6bkRwX093dXBBZHdURng4V0xocHJESHBVYjgzSXNHa3Q3SUlNcGdOOGZfNmx3Z0t5YW1SWENHVkN0WFZISFYtS3FlUGVHWHhGMEY1V0VyVFQ1bldOR2tHaGs?oc=5"
-      ]
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "Mulheres estreiam na renda variável investindo 50% mais que os homens, aponta a B3",
-        "url": "https://www.suno.com.br/noticias/mulheres-renda-variavel-investimento-b3/",
+        "url": "https://www.suno.com.br/noticias/mulheres-renda-variavel-investimento-b3/amp/",
         "source": "Suno - Investimentos Inteligentes",
         "date": "2026-11-26",
         "tag": "Mercado",
@@ -410,9 +412,9 @@
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KUDJUdW5OTTQyOGZwcHA5OF9XMFpCY0RvWk10TklyazJyOW9lUHk2SUVUSFlvS2NLX0lETVpTWk1RczA3VzFRMmJVZjJWT0E4V0VUM3ByVVFPQWd2QTVCZHVzZkE5SmNRdnB1ZHBNU09BUlpxeFoxa0NJZXdVd9IBgwFBVV95cUxOM29BN3ozaXlmam9YVkpOTkRKcWUyRUg2TUtSMzRpbTE4VzR6R1Jtc3BkaTdlN0lGMzRpNWh2Zm5uSjdhX3pSWlBTVlN3bkdlRHZkbG43eW5RbHJyNzROWDhjcWFsancydS1qdlZVZzd3Y1RyOTVYWjlCRlEzQlZTN1Uyaw?oc=5"
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM29BN3ozaXlmam9YVkpOTkRKcWUyRUg2TUtSMzRpbTE4VzR6R1Jtc3BkaTdlN0lGMzRpNWh2Zm5uSjdhX3pSWlBTVlN3bkdlRHZkbG43eW5RbHJyNzROWDhjcWFsancydS1qdlZVZzd3Y1RyOTVYWjlCRlEzQlZTN1Uya9IBgwFBVV95cUxOM29BN3ozaXlmam9YVkpOTkRKcWUyRUg2TUtSMzRpbTE4VzR6R1Jtc3BkaTdlN0lGMzRpNWh2Zm5uSjdhX3pSWlBTVlN3bkdlRHZkbG43eW5RbHJyNzROWDhjcWFsancydS1qdlZVZzd3Y1RyOTVYWjlCRlEzQlZTN1Uyaw?oc=5"
       ],
-      "contexto": "Negócios Mulheres estreiam na renda variável investindo 50% mais que os homens, aponta a B3 A entrada das mulheres no mercado financeiro brasileiro tem sido marcada não apenas pelo aumento do número de investidoras, mas também pelo volume de recursos aplicado logo no primeiro investimento. Segundo levantamento divulgado pela B3 (B3SA3) nesta quinta-feira..."
+      "contexto": "A entrada das mulheres no mercado financeiro brasileiro tem sido marcada não apenas pelo aumento do número de investidoras, mas também pelo volume de recursos aplicado logo no primeiro investimento. Segundo levantamento divulgado pela B3 (B3SA3) nesta quinta-feira (26), elas estreiam na renda variável com um aporte mediano 50% superior ao dos homens."
     },
     {
       "brandId": "mycapital",
@@ -439,56 +441,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Renda variável chega a 6 milhões de investidores com avanço de mulheres, 40+ e regiões fora do Sudeste",
-        "url": "https://borainvestir.b3.com.br/noticias/imposto-de-renda/renda-variavel-imposto-de-renda/renda-variavel-chega-a-6-milhoes-de-investidores-com-avanco-de-mulheres-40-e-regioes-fora-do-sudeste/",
-        "source": "Bora Investir",
-        "date": "2026-11-24",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMimgJBVV95cUxOblR0TkpMY2xZeWc2RmlkMURGT01QSHZ4cjlZUUdqdUtQOXVfTlRUcDhwS3hrMG9rU1JyNUxSSm00WENHMV9lZTh2eUZ0c1Z5Wnc0U1NPUnJuWUNzRXVFempURXpERFNEVHZnR0dJRjdMYldscENMd3RpOUhpUUVtVEJFdWFhYi1GU1E5N1BiMENkaXBrSHZIVE8wRDhHZG1najdUU3NBTFQ4ZUNKcnZDbnhQemRCUzZrR0RyYUxGY3V0enNSU0xHX3FoVEFoc1lXY3ZHX0N2UGtQWm9rcFgybnBrc0M2TG1aZ25DbUtmS0VnWmJQZkdKMzQ1WmhwZ1BGNkl4WTlCY2VOMGRNY0MzTXh4SGszeWJOZlE?oc=5"
-      ],
-      "contexto": "Renda variável chega a 6 milhões de investidores com avanço de mulheres, 40+ e regiões fora do Sudeste Crescimento foi de 21% desde 2022; Nordeste e Norte avançam acima da média nacional, enquanto número de mulheres aumenta 34%, mostra B3 O número de brasileiros que investem em renda variável ultrapassou pela primeira vez a marca de 6 milhões. Em outubro,..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Renda variável chega a 6 milhões de investidores pela primeira vez no Brasil",
-        "url": "https://www.infomoney.com.br/mercados/renda-variavel-chega-a-6-milhoes-de-investidores-pela-primeira-vez-no-brasil/",
-        "source": "InfoMoney",
-        "date": "2026-11-24",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb0UyWWRvRTFvdWlvRXNuU1ROLWpLWXZWYzcwaVBJUEJhd2JDckR2WEJQT2V3c3dhU0dJMWxGNjlFa3hleW5aZ1h5YW02RGoxZkpBSGVVelNDUGJfR29PaHNBUjFQVGFNc3UwVWZPSWJLQVNTeDBHaWtJOVNzTy1RVXh0OXE1czRQck9qMmFETGVTNUMzMVBUNUtnLWxMNXRvUUJvRzlNTUpxcVVNQi1KSUtLV1NUZ9IBuwFBVV95cUxOUnM4aVQ1VndDakphT0lrNlYxcUN3LUpHMnhWRkpCbExIYk05MmpUQU96cFNaLWtMNjF4LURtSDZFZ3oyMDBkcURVTHVneXBvb0RrNExsdXcxZWVId3pSWkpsVWNtay1iUWhMR3dqNW5xeWg5Ri04RVBBMkhkNGZXUE12WHdLWlU1N1I4a1Z0UFpDVF9JWnBxZ2w2a0hXa044M2NOZjFhUEluS1dIRHV4d21uZWE5cmJVMDBF?oc=5"
-      ],
-      "contexto": "Em outubro, o número de brasileiros que investem em renda variável chegou a 6 milhões pela primeira vez na história. Para comparação, no final de 2022, o número havia sido de 5 milhões."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Safra vê um vencedor e dois pontos de atenção entre BTG, XP e B3; veja o que fazer com as ações em 2027",
-        "url": "https://www.seudinheiro.com/2026/empresas/safra-ve-um-vencedor-e-dois-pontos-de-atencao-entre-btg-xp-e-b3-veja-o-que-fazer-com-as-acoes-em-2027-miql/",
+        "title": "O efeito Trabuco na bolsa: Citi elege 5 ações para ter no radar com a chegada do banqueiro à Fazenda",
+        "url": "https://www.seudinheiro.com/2026/bolsa-dolar/o-efeito-trabuco-na-bolsa-citi-elege-5-acoes-para-ter-no-radar-com-a-chegada-do-banqueiro-a-fazenda-miql/",
         "source": "Seu Dinheiro",
-        "date": "2026-11-24",
+        "date": "2026-11-27",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeE9EeExrUE5zeTFZckFqU3I4NW1xbTlHLWkwekFLNVZMX1RGUllFVWtEUXRVTDZLRVhqUE9Oakx5VUE4elQ1RHg0Qm5GdW1GVnR1OUxnUmlIY2lJS1o1YTF4QUR3OVY5Qy0wTHk2UWFVTEE3S1hfQzBZUjUtdUpPdTN4UXFfdFJJcUUzTkxWbkVveDBqX0hiZFlqSkZnelNwSnZpWDNXVW5FRHpxOFJrcW1pZDJwRGxZYWl2eExfbWFGY2s1NjE2UnVGcXRUWFVtcGwyZ3NFS0pWcXJoaEdTV0Q2Yw?oc=5"
+        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTnhJME14MVd1SmdRQmVQOXVJbXFJVnpyZHdFckRUTkZKZEEtbDMxd1VlVm1jRVNHUnEtS2VieTFGYjBFcVB1cWhnNHJEUUVEazFUM1llU2VWSk5qS3E0d011RTRUd29odUhXMUpiVkpOT3dZR01ZRkVNYUVPdjJsTFQzSHBSTE1MbnZCOFBkR19mWV8zRU9QaWxORUZlZG0tM0VUSXR3WGhaNlRnajV6RlNyUURjakhtVG9KMVlUTzJ0VFl2TjhHNkpQaXZnVnE5bVh0dUFPVkZqZU01VUVJeFhuT0I?oc=5"
       ],
-      "contexto": "Safra vê um vencedor e dois pontos de atenção entre BTG, XP e B3; veja o que fazer com as ações em 2027 Mesmo com revisão para baixo do preço-alvo das três companhias, o banco mantém recomendação de compra para um dos papéis O mercado de capitais pode deixar de ser um terreno tão favorável para as empresas do setor em 2027. Com o aumento do prêmio de risco..."
+      "contexto": "O efeito Trabuco na bolsa: Citi elege 5 ações para ter no radar com a chegada do banqueiro à Fazenda Banco vê espaço para uma alta de alívio na bolsa com a eventual nomeação do presidente do conselho do Bradesco, mas alerta que o entusiasmo inicial não substitui medidas fiscais A chegada de Luiz Carlos Trabuco ao Ministério da Fazenda no quarto governo Lula..."
     },
     {
       "brandId": "mycapital",
@@ -496,18 +460,54 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Bolsa bate recorde de investidores e avanço revela mudança no perfil de quem investe no Brasil",
-        "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/bolsa-bate-recorde-de-investidores-e-avanco-revela-mudanca-no-perfil-de-quem-investe-no-brasil/",
-        "source": "Estadão",
+        "title": "Efeito Trabuco: ações que ganham e perdem na Bolsa",
+        "url": "https://www.ativovirtual.com.br/avnews/artigos/efeito-trabuco-acoes-que-ganham-e-perdem-na-bolsa",
+        "source": "ativovirtual.com.br",
+        "date": "2026-11-27",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxObElxTlN6eEQxQUY5dlgwZ2M0RWpFWHBnR2kzUGVLRnl2VFVVNU1PX2xkc1FSRjVmS0VPOEFuZDB5MlJJNUlGYlhLRHRxZzFVNGtlYXpkS1plVXVSREZfYXBQRGRBY3JGQjRjQ25HRVo2clVLRnBGTVQxUDJTb09rMm14SzdCR1Fjck9SWk4zcEpMMy1xSGVDRVd5NDA?oc=5"
+      ],
+      "contexto": "A confirmação de Luiz Carlos Trabuco para o Ministério da Fazenda, que deixa a presidência do conselho do Bradesco, virou o gatilho de uma rotação de carteiras na B3. O mercado passou a precificar queda do prêmio de risco, juros mais baixos e melhora das perspectivas fiscais, combinação que redesenha, em poucas sessões, quem ganha e quem perde em renda..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Renda variável: 6 milhões de investidores com avanço das mulheres",
+        "url": "https://monitormercantil.com.br/renda-variavel-6-milhoes-de-investidores-com-avanco-das-mulheres/",
+        "source": "Monitor Mercantil",
         "date": "2026-11-25",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQS1pRbFFVbWQ2RUk4U2V3c2YwT3BoNlpjclBmMk1KMkZ2M1UwM3pkczE5bWxSeVFvWnY3SU1aS0ZPRlF4bGQ3dUpPZ2M0X1B5YmNDb3QyWWFrY3ZLWm5mSFlSQkxfbnB1OGVqQVdKcEZmUHVVUFV2endnMUdGeGhpZlNoSXYzejRpa3FTd25Mc29IdlYwbGdDb1o5TzdQOWhrbGhlZ3czY1p3ZjhoNmJqeVBWT2RYLTdVZ0lnaFlSdkRGZEpndERsN0ZFVWFyeU1tN24tS1QxVm5jaDlmdTZNakF2NWFnakt00gHuAUFVX3lxTE0tc05WZnBPSjJzbm9GdDlTNlgzMlRFU1J2cUFuQmwtM2hIUGFrUGt0TFdMRlZGTE5wblpDTU1MbFJRRm9hd25qUnV0Qzc4enNBdmFrRlpHZ2ZmQ1kzQXBxc2YtaExlQWxtWGM3N1FISXo2RzZkcWlSRkY3eXNsVkZYWmpjQ1MtTmpfeFlETVZPUTBRMHdRcW94MXgwU1JGa0hpcU9qXzFldGozUjNFT3MteWRuODZ0NVJYa0duejJwTE0zUldhSk8tamlUYUxKVnZUV05jN1U0eHRaUXBLVVl3al9TN0NtQzMtN19TU3c?oc=5"
-      ],
-      "contexto": "O número de brasileiros investindo em renda variável superou 6 milhões em outubro, um aumento de 21% desde 2022, segundo a B3. O crescimento foi mais acentuado entre mulheres, pessoas acima de 40 anos e nas regiões Nordeste e Norte."
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxQZnRXRkFnUEFfRC1HeUlmZWdHOUtxQm9sOVJKYlBoUzNzYThWTnYzcjZ1Vmh6RGswN3ZfRVdxWGhaUDJEeERxaDVrdXFOdXUySmctWV9BTng4NjBtRzA3c05pN1I2NGtmUW9GLXFTc3pna3V2NjNkb1Mydm8xV2NicGdFZk9rY0pOalpCa1RFUElVSHhVMkNfYXNiOEdzZw?oc=5"
+      ]
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Base de investidores em renda variável no Brasil renova recorde: 6 milhões",
+        "url": "https://economia.uol.com.br/noticias/redacao/2026/11/24/renda-variavel-supera-6-milhoes-e-cresce-entre-mulheres-40-mais-diz-b3.ghtm",
+        "source": "UOL Economia",
+        "date": "2026-11-24",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTkdaeUI2dDBFNHRoT2pRSHdrdFp0REVNdTBlQThjSUNZM0Jwc3U1QnVSN3hJVDhhU1RuTXRoM192dktKSFAtMHl2V3JySGlSTTk3REJ4MW1sUmhkeDluUXh2ZEtIVHBaakNWekpMdzVhM0h2OWNpU0o2UnJfclRKb003TjlXeGJndDZFT3VkRUN1Z0pTclJXSTI2enFaMWtlY2FSMFpFTXZoclZBNy1OTzJ4VHUxREpIdF9oemVXaUQyaGphdGprcXZfYw?oc=5"
+      ]
     }
   ],
   "avisos": [
