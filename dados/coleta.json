@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-30T22:23:20+00:00",
+  "geradoEm": "2026-12-02T06:48:36+00:00",
   "fonte": "coletor (GitHub Actions)",
   "itens": [
     {
@@ -16,27 +16,8 @@
         "title": "Declaração Automática IR de investimentos na bolsa | Black do Grana",
         "url": "https://www.youtube.com/watch?v=UVLxJyFm0sE",
         "date": "2026-11-06",
-        "signal": "396.931 visualizações, 10 curtidas · 33,7x a mediana do canal · alcance possivelmente pago",
-        "summary": "Vídeo publicado em 06/11, com 396.931 visualizações, 10 curtidas.",
-        "origem": "coletor"
-      }
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "compnews",
-      "arquivo": "2721ea536407f34b.jpg",
-      "mediaType": "image",
-      "doc": {
-        "kind": "conteudo",
-        "competitorId": "bs2fj7391bo4wovt5nrw",
-        "competitorName": "Grana Capital",
-        "channel": "youtube",
-        "format": "Shorts",
-        "title": "Descobriu um DARF atrasado na declaração? 😱",
-        "url": "https://www.youtube.com/watch?v=-1Mjb1M7vpU",
-        "date": "2026-11-10",
-        "signal": "126.049 visualizações, 174 curtidas · 10,7x a mediana do canal · alcance possivelmente pago",
-        "summary": "Shorts publicado em 10/11, com 126.049 visualizações, 174 curtidas.",
+        "signal": "456.707 visualizações, 10 curtidas · 34,4x a mediana do canal · alcance possivelmente pago",
+        "summary": "Vídeo publicado em 06/11, com 456.707 visualizações, 10 curtidas.",
         "origem": "coletor"
       }
     },
@@ -54,10 +35,48 @@
         "title": "Investe na bolsa e trava na hora de fazer o imposto de renda? 🤯",
         "url": "https://www.youtube.com/watch?v=W9aDDVz5ieQ",
         "date": "2026-11-12",
-        "signal": "125.810 visualizações, 139 curtidas · 10,7x a mediana do canal · alcance possivelmente pago",
-        "summary": "Shorts publicado em 12/11, com 125.810 visualizações, 139 curtidas.",
+        "signal": "184.013 visualizações, 175 curtidas · 13,9x a mediana do canal · alcance possivelmente pago",
+        "summary": "Shorts publicado em 12/11, com 184.013 visualizações, 175 curtidas.",
         "origem": "coletor"
       }
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "compnews",
+      "arquivo": "2721ea536407f34b.jpg",
+      "mediaType": "image",
+      "doc": {
+        "kind": "conteudo",
+        "competitorId": "bs2fj7391bo4wovt5nrw",
+        "competitorName": "Grana Capital",
+        "channel": "youtube",
+        "format": "Shorts",
+        "title": "Descobriu um DARF atrasado na declaração? 😱",
+        "url": "https://www.youtube.com/watch?v=-1Mjb1M7vpU",
+        "date": "2026-11-10",
+        "signal": "143.360 visualizações, 187 curtidas · 10,8x a mediana do canal · alcance possivelmente pago",
+        "summary": "Shorts publicado em 10/11, com 143.360 visualizações, 187 curtidas.",
+        "origem": "coletor"
+      }
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Mais ricos estão trocando LCI por CDB por causa do imposto sobre dividendos; você também deveria?",
+        "url": "https://www.seudinheiro.com/2026/financas-pessoais/mais-ricos-estao-trocando-lci-por-cdb-por-causa-do-imposto-sobre-dividendos-voce-tambem-deveria/",
+        "source": "Seu Dinheiro",
+        "date": "2026-12-01",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMWZyZnBmUjVVRU9FNUhlVkJDTnlwbGJINzdkdEpfMzdMWUpaSlZ4QVFnM2taaGEtdzRibFRSajlfY0Q0R2NyMDdlZ0hTXzZ2clYxSElfVFVjZVVYUmMzemMxd05FN1g2dzBGRUlmSVlMd1MxLVlqbk5fMjFtTklwU1Fyb1FQNDFTRlhNdWZFaVRwNW5Oc0E3TmMtN1lvd1o4dzBXTGhiajlWNnZGaFUxTkM2NTl1aDVMMjRjU1pEZmxxYldzMW9wcnFfcEJQUWJHSG03cmhoSVZMdXg2ZVRGaQ?oc=5"
+      ],
+      "contexto": "Mais ricos estão trocando LCI por CDB por causa do imposto sobre dividendos; você também deveria? No SD Explica desta semana, destrinchamos a nova estratégia usada por quem fica sujeito ao imposto de renda mínimo sobre os \"super-ricos\" Pagar menos imposto nem sempre é a melhor estratégia."
     },
     {
       "brandId": "mycapital",
@@ -103,43 +122,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Projeto prevê IR de 7,5% sobre LCIs e LCAs. Vale investir antes? Compare com CDBs",
-        "url": "https://www.estadao.com.br/einvestidor/onde-investir/projeto-preve-ir-de-75-sobre-lcis-e-lcas-vale-investir-antes-compare-com-cdbs/",
-        "source": "Estadão",
-        "date": "2026-11-24",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxORzFmaTVBb0t6OFkwWkx5UVVDSG9DLWZiOUtuX09mQmFMNFBaVEoxdEZRTGVmTzNxcVltdWNsZHk4WC04OGVRU043cXZ4ZFFnck5vSWtQZXE3OU94b1NjSEYxc3FrOW14bC1xckRCajVRejFjSEVDUVF0c25vVUlyRkZPWjBtdE1vaXZzcWdBaWoweDVINTUyYmgxQTBYUkczQ0FWNlBVaTR0bHZsNVNkTWtLbjhQN2xQUTJncWw3VnB1RjJTQzJabWt1b9IB0AFBVV95cUxQZjJWcnNiZVdTQS1LQzVoYUUtcUwtMGIzNkxMV2MwdmdmMi04Y1JZcUdQQVJIbF9DMllmOEpEUmxTckZiYUVxREJPSS1ocDB4QVlqWklBb2VYbmlhSksyWVUwR0ZvQmxnQ2wzYzZYMWluOXNXNzJLZ3QyYlBrY0x2VW1pN2g3bWd6WDhwY1J0ZmIzbW45MktOeW9TcGxaUEVPTmUyMjE4TkZJMFJ2czQwTVdIUHFFTjAteTd2dWZmUU5WcE94SWM1VDAxdnJhZ3RE?oc=5"
-      ],
-      "contexto": "Gerando resumo A possível cobrança de Imposto de Renda (IR) sobre Letras de Crédito Imobiliário (LCIs) e Letras de Crédito do Agronegócio (LCAs) pode mudar as contas de quem investe em renda fixa. Um projeto de lei (PL) apresentado na Câmara dos Deputados propõe aplicar uma alíquota de 7,5% sobre esses e outros ativos hoje isentos."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Novos ETFs combinam 80% de renda fixa e 20% de ações para diversificar investimentos na Bolsa",
-        "url": "https://omatogrossense.com/novos-etfs-combinam-80-de-renda-fixa-e-20-de-acoes-para-diversificar-investimentos-na-bolsa/",
-        "source": "O Matogrossense",
-        "date": "2026-11-24",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcUowX3luVFFTMXhmdlRFbUlFZGxUYkxSaWZfVjZ6bjIwUHNMUFR3bUs3TUhya3RGblk2NDJPRGt6OHlLUE9NMEZsVkI3MHh6bVZvU0pwTzY5Q1k5Y243SVFPTC02RHNOUExCQ05HZExtbzNTVHNncnFuamNoTUJCUGp3M2Q4OVBTWE5NWmtmTjBLSnV1TmRLYlVhQU1hQktsbmRfUXBETzl6SXFtVmtWT3lrbml0ai1hOWNN?oc=5"
-      ]
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "ETFs no Brasil e no exterior: entenda as regras do Imposto de Renda",
         "url": "https://investnews.com.br/investimentos/imposto-sobre-etf-bdr-exterior/",
         "source": "InvestNews",
@@ -159,18 +141,56 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Câmara analisa taxação de títulos isentos e alta de imposto sobre investimentos",
-        "url": "https://canalmynews.com.br/mynews-investe/camara-analisa-taxacao-de-titulos-isentos-e-alta-de-imposto-sobre-investimentos/",
-        "source": "Canal MyNews",
+        "title": "A tributação dos investimentos e o futuro do patrimônio familiar",
+        "url": "https://clickxaxim.com.br/a-tributacao-dos-investimentos-e-o-futuro-do-patrimonio-familiar/",
+        "source": "Click Xaxim",
+        "date": "2026-12-01",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaEJ3b0lvRHQ1Zk1JeWtWS3BoUkJEUW5IMmFGdGRyNG41M3g0YlliV3dmYUpDYnM1Z2xNSTIxb0w0THI1OU43YUZLQTl5M01oSVhwN3cwa0EtYXBmMTVzaUx6cXNzdGlFSjVnbW5VY0dYd3VvSUU4Q21wazRZUkJiYlNGQ0tpVzBzTHYyalJzUTVTSUg1MWc?oc=5"
+      ],
+      "contexto": "Construir um patrimônio capaz de proporcionar segurança financeira à família é um objetivo que acompanha inúmeras gerações, e a aquisição de imóveis, aplicações financeiras e a participação em atividades empresariais são algumas das alternativas utilizadas para preservar recursos e garantir maior estabilidade econômica no futuro. Entretanto, um aspecto..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Receita paga nesta segunda-feira lote da malha fina do Imposto de Renda",
+        "url": "https://borainvestir.b3.com.br/noticias/imposto-de-renda/receita-paga-nesta-segunda-feira-lote-da-malha-fina-do-imposto-de-renda/",
+        "source": "Bora Investir",
         "date": "2026-11-30",
         "tag": "IR",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWU1lWUllTGxkMmpiZG4tOFBna19hZk1uUm5IQUFCVEx5MTV5ZWJJOU1tYUdsTWd6QmdlSUhRMXd2SC1BdG94d3pGTHB4Z0dFT0ZObVlOMU9VY1dTS2VRY1hDbjhheE5veXkyWjIyamJHaGJIeTVQcVpGbFJMLUxLLThrbk9qdDFEdUJFbWZPbmhyWFlFdUtwNENmbngzODlFZ0FtOXRyWTQ5Tl9uR0N1MVVWNzRxdU10UzVjLWF0SQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU2tmMkMwMjM5dlVSWEN0NUdfRVpOR2c1Vm5hcG11UC1FNTg0UkFiQjk0RzMyMmNlTzdvaHBQRllfaHotNDVIRkJRY1dvQWUyaWdhLWRSSW1xc190dVhLYTJTazAwZDRqM1RRcXpKSVRmRXV1alJDUWNvNVF1M1BZQ0JCTHV4MmVjNzFmaVlObDZoek1vYTFvQXNpdjEzZWwtS0JORHFMT1NZTWxjbkFPcERwNXdBREJPM1k4eUNCVnZxU0tVamlJTQ?oc=5"
       ],
-      "contexto": "Especialista avalia que propostas ainda estão em estágio inicial e recomenda cautela antes de alterar a carteira Em entrevista ao MyNews Investe, Beatriz Degrossi, advogada sênior de Wealth Planning da Lifetime Family Office, analisou um pacote de sete projetos de lei apresentados em uma única semana na Câmara dos Deputados que propõem mudanças na..."
+      "contexto": "Receita paga nesta segunda-feira lote da malha fina do Imposto de Renda Cerca de 224 mil contribuintes recebem R$ 666,28 milhões da Receita Federal Cerca de 224 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco acertarão as contas com o Leão. A Receita Federal paga nesta segunda-feira (30) o lote da malha fina de novembro."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Imposto de Renda 2027: veja quem ficará isento e o que muda na declaração",
+        "url": "https://istoe.com.br/imposto-de-renda-2027-veja-quem-ficara-isento-e-o-que-muda-na-declaracao",
+        "source": "ISTOÉ Independente",
+        "date": "2026-11-29",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWmZFN05SWVhySjAxT1NabFNLWHpaMi1OMTJUUUFZblJpSVhNajU0Q2syRGNJMmxBWERNb0NINGNBWjlGU1dBWThIUUJtT2VXeWJYcVYwUDB0aG5qMnpZR3g4MlEzMl81OFpCd2lGcU43Nng0eDY2a244RV9rYWd1eWlxXzNRTE9HYlhJU1lNWm9SUG51cDlnZQ?oc=5"
+      ],
+      "contexto": "Os brasileiros que vão apresentar a declaração do Imposto de Renda em 2027 terão de observar mudanças importantes nas regras de cálculo do tributo. A principal novidade será a aplicação, no ajuste anual, da legislação que ampliou a isenção para trabalhadores com rendimentos tributáveis de até R$ 5 mil mensais."
     },
     {
       "brandId": "mycapital",
@@ -197,16 +217,73 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Tributação de dividendos muda planejamento de empresas e amplia atenção à remuneração dos sócios",
-        "url": "https://revistakdea360.com.br/noticia/105495/tributacao-de-dividendos-muda-planejamento-de-empresas-e-amplia-atencao-a-remuneracao-dos-socios",
-        "source": "Portal Revista Kdea 360",
-        "date": "2026-11-29",
+        "title": "Título de renda fixa do agro que cresce no mercado pode perder isenção de IR",
+        "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/titulo-de-renda-fixa-do-agro-que-cresce-no-mercado-pode-perder-isencao-de-ir/",
+        "source": "Estadão",
+        "date": "2026-11-25",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUlJSV19abVpuM1g1TC13WEFLLUQzN0pUMUdhczNCU1lvLTl4M0F2Rjl1MkpYUXRRbGJ2MTdXRXZ3SnlsZHhiVXAzWTlSNVpvRVQyZG1XUHY1VGhLNW9kbEVXOEtXakRpME4tTWIxQUhCMVFSREFiZ2h5cEhTSGp4MWtGUlJLOFRrODY2NXdHVnNRQWFHY3gxNjVnSkVkcXpnSTB3MHVrOFFhS3ZxVVQ1a3NacWFuX0c3RzE2a2J2TnQxSVJfcmFFaWNDdDUydGVrcmFIckUtRU0?oc=5"
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN2NlMzJJamY4V2xnVEhWVDVvVWpManhCTVVqNWg5STh1SWd5NzRvQnpvMmRmeGdGb3hRVnhrdzd5ZmpuQVpQRlh3RktPaHJZUnBYaFhDcU16LUcxTnlvUW1YenBTcEh1V1dGWWJJZ2lPcWRrWVAtei1JdThmTXAzZm5RSjBGWU5oOU1xSlFuUGhJeFNSV0tGN0ZQNDhyVFFjYjJpQmpTbHdRckRNb3ZaeGdPTllGQVFWTE16dGxLcEhXc1dmQ05HRDJOWmpyZVF60gHWAUFVX3lxTE4xWWI0d2JQeVJkWVo3bW9Gam9RbXJzcVlwLWQ3cjg0NUZpWThOVEVjRlltVkRGSTRQMGg2WGw5ZHI0bFg0X0xHZThsWENTY0FhcTNRR3VDU2J2Vk9WY2VZWHBUQ3V2S0M5UGh5bThXZWpNZXdZYmNHX1JtWk5uSTV6Y3pWajBNM2ZhUVJwYXlhZUFncGtSREo5LXMzRHJ0dlVnYVNvUEdtcG9PWjlYeXVKdXdzQ1JHMUZpYk5RdmF1R191el9iUlJnOW8zS1lpYkhXblM0QVE?oc=5"
+      ],
+      "contexto": "Gerando resumo A Cédula de Produto Rural (CPR), título de renda fixa que vem crescendo no mercado, pode perder a sua isenção de Imposto de Renda (IR) para investidores pessoa física. O ativo está na lista dos produtos citados pelo Projeto de Lei (PL) 5.853/2026, que propõe o fim do benefício fiscal para papéis isentos."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Tributação de lucros e dividendos remodela governança financeira corporativa e impõe cautela no encerramento de 2026",
+        "url": "https://brasilinovador.com.br/tributacao-de-lucros-e-dividendos-remodela-governanca-financeira-corporativa-e-impoe-cautela-no-encerramento-de-2026/",
+        "source": "Brasil Inovador",
+        "date": "2026-12-01",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRnBwc0JraFVzMmExdDJMVnowUmQ4YTJnV0FKQlpEcmZ4WlZnZmxFY0kwSTNFMDhiaWdEY01vMk96TWhmcG02elhpOWdZcDJ0MHF6RUhXa290RV9uSUdta1FfX2xjXzZHVC1scWdCVEczV3U1dFdKM2haU2tjMGQ4ZVhSdkhSRUhjNUVkRWZyLU9FaDdya0RmS1YxaTN3SEVFd1lqTzB6dUF6UXE1V2hVbV93SUZEdVUwSkdWeTNpNVNJcjFIYUFRTHkyS0Z0X2RjQXNkcFkzcVJhVVpKRURHUA?oc=5"
+      ],
+      "contexto": "A implementação das diretrizes fiscais trazidas pela Lei nº 15.270/2025, em vigor desde janeiro de 2026, alterou a sistemática de distribuição de resultados empresariais no Brasil ao instituir a retenção na fonte de 10% de Imposto de Renda sobre repasses mensais de lucros e dividendos superiores a R$ 50 mil para pessoas físicas residentes no país. De acordo..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Reforma da renda muda tributação de dividendos e holdings",
+        "url": "https://www.clickpb.com.br/economia/reforma-renda-tributacao-dividendos.html",
+        "source": "ClickPB",
+        "date": "2026-12-01",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdkpmQXJXU1VtUUxwNmhnRmpZS2wxRlotaEtCVHgwWVZfc3VFUFN4N3hqOFF1VDNzaWJFMGNrd3c3U045U0tkSjEzV0xrVGRIb3NpUzlKMEhEOWt1TE9ZVDZlaHF5ZGNEdjRxRWZId20wV1Q4cjgzVlpvMHRPX3dqUzNB?oc=5"
+      ],
+      "contexto": "Reforma da renda muda tributação de dividendos e holdings A reforma da renda, instituída pela Lei 15.270/2025, isenta salários até R$ 5 mil e retém 10% sobre dividendos, gerando corrida às holdings e ações no STF."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Com pacote fiscal, compensação de créditos tributários pode ser limitada; entenda impacto para as empresas",
+        "url": "https://www.contadores.cnt.br/noticias/artigos/2026/11/30/com-pacote-fiscal-compensacao-de-creditos-tributarios-pode-ser-limitada-entenda-impacto-para-as-empresas.html",
+        "source": "Contadores.cnt.br",
+        "date": "2026-11-30",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZzlKQ3RzYms4aWQ3eU5HX3hVR0dTNUFWbG0yY1JSV0lFeU5DaTNXajZPVzdna2xtRzBfbEx4Mml0TUh1b0I4V1lrOXhKWVNCbXM4ak1nMjFkNXFkWnI3N1JHRF9BUnM3ZWhwWFFqdjFTVDhoM3JkQWxjWWJOeGs4U0dGNU0zMzNCTVZmX2RBZHhsbVJBSXVzdXh1UVMzaHV3TGhqM29IRGpYMkJPVHFKRjl3ZHBPR1FOVzkzMGprYXN1RGtJTkhxal9CbkhQS3RpNWgxd2NqOW95VlNsV3M1T1EyWWVsdGFqS21Ed2dBUU5LV1FTcHVBX0JvRQ?oc=5"
       ]
     },
     {
@@ -215,74 +292,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Aumento de tributação: até segunda ordem, deixem os lucros e dividendos em paz",
-        "url": "https://www.agazeta.com.br/artigos/aumento-de-tributacao-ate-segunda-ordem-deixem-os-lucros-e-dividendos-em-paz-1126",
-        "source": "A Gazeta",
-        "date": "2026-11-27",
-        "tag": "Dividendos",
+        "title": "Calendário tributário de dezembro de 2026: Receita Federal antecipa vencimentos e exige novas declarações",
+        "url": "https://gazetamercantil.com/calendario-tributario-dezembro-2026",
+        "source": "Gazeta Mercantil",
+        "date": "2026-12-01",
+        "tag": "Declaração",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPci1wb2c2alVNeUFFd01uWFYzTGh6NjI5cXQ5NEhSc1U5d2NCeDlXYTc1NkI4aS1uWFIxZEtBZ1JYcmVkRlFOYlVZM2xuWkNrN09pcGVVVHFQRmxPN2Vndjlna282TE5UcEd2c2RXRUh4VGJ2WThYei1aZzhPZTdMODhUa3p6WWJJVjRCSkNVM29CMzl2aXowUmcwNVp6T3dhNGduNFpFWlMxOERwXzMzbFNaNmZPbTA?oc=5"
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DY3BWdWVLNHVRY213S3NDMnVDRHFDUG9sUHdRcUZCOENtLW12Z3l4Mk5ua21jaTgtNTUycWtuUlJuN3d3REhHczg2dENGLXlRMndUVm5Fd29BZ3pOMFdzWjRJYVJDd0xkSGN5T0k0SzI?oc=5"
       ],
-      "contexto": "Quem já cobrou o trigo no campo não deveria cobrar novamente o pão na mesa, sobretudo se a primeira cobrança já tragou uma parte generosa do cereal, , mas setores estatais acham de bom tom fazer as duas coisas e chamar a segunda cobrança de justiça. Foi esse o espírito do Projeto de Lei (PL) 5.854/2026, protocolado em 13 de novembro por deputados da base..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Lucros e dividendos acima de R$ 50 mil passam a ter imposto de 10% a partir de 2026",
-        "url": "https://www.bra1.com.br/economia/id-734103/lucros_e_dividendos_acima_de_r__50_mil_passam_a_ter_imposto_de_10__a_partir_de_2026",
-        "source": "bra1.com.br",
-        "date": "2026-11-27",
-        "tag": "Dividendos",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcnRONXEweF9ia2J1YzBUMTNaUTVzWTROd2ZaVFJHbGoyNS0ydEp0V21ibkJ4bXE4SktxTWhneDdsaWdSa19JamI0LXNBdnhDS1BjM01meUJYY3F6RHo2RWFScm12X0ZyVWotRmZmbHZnQjVQbDZxREJUY0MtRmYzSENhc2RTb3FXVjdIcGs1MEs2cUNkdFRjMk9ERW85QjhFaGluRUNCUHdMT0taWk5hN0VIRGIyS05KekRtN0psWGJBOEFk?oc=5"
-      ],
-      "contexto": "A Lei n� 15.270/2025 criou reten��o de 10% de Imposto de Renda sobre lucros e dividendos acima de R$ 50 mil pagos por uma mesma empresa a uma mesma pessoa f�sica no m�s. Tamb�m h� tributa��o m�nima anual para pessoas f�sicas com rendimentos acima de R$ 600 mil."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Nova tributação das altas rendas: o que muda para quem recebe dividendos acima de R 50 mil por mês",
-        "url": "https://www.bra1.com.br/economia/id-732101/nova_tributacao_das_altas_rendas__o_que_muda_para_quem_recebe_dividendos_acima_de_r__50_mil_por_mes",
-        "source": "bra1.com.br",
-        "date": "2026-11-24",
-        "tag": "Dividendos",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdXU3T3hXeUtLaWNMOTRSYmRQT0d5S1h3VjgydXI0NjFrUXlURHlPLW1vUVhXMHJaeV8zbTh6SFBvZkVtelVFbHRucG5OSGYzMDc4b0dhZEtWMTZaTkE3V3dINHdQUGhRMkNZT1RTYjZhR3Y2M1E4NE9qbGRkQ2V2NV9kbUxacXRVQUwwRXIzYUZYcVJub21ZZzBfUGdmcEUyLXFyNzZaU2ItT1FOUEl5Ri1Eb0x4TDBvdDhhX0ZZRXQ4YV95aWU5V241bFFZMzRXdVVUTGRPcHQxUQ?oc=5"
-      ],
-      "contexto": "Entenda a lei de 2026 que passa a cobrar 10% de imposto retido sobre lucros e dividendos acima de R$ 50 mil por m�s e cria uma tributa��o m�nima anual para quem recebe mais de R$ 600 mil por ano. Desde 1� de janeiro de 2026, a Lei n� 15.270/2025 instituiu a tributa��o de lucros e dividendos pagos a pessoas f�sicas e um regime de tributa��o m�nima anual para..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Receita: arrecadação com tributação de lucros e dividendos é de R$ 6,360 bi no ano até outubro",
-        "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/11/24/receita-arrecadacao-com-tributacao-de-lucros-e-dividendos-e-de-r-6360-bi-no-ano-ate-outubro.htm",
-        "source": "UOL Economia",
-        "date": "2026-11-24",
-        "tag": "Dividendos",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMWlCV29TM0h6MVBfTXVCM3RXNzBmZnVMMnJIOTNSM0VCLUhnblIyRTFIaGhrR1VvOWo5WVQwZDdxQlZtSlU3ek9qWFU3QUlnYzN5aGN4azhxOFJaaWFUd2E0b3NrMGVZRTZWd1JJX1V3aE5kSktNSTRYWktJMmJZN0tSUVhCTHA2ZnpDMTBhUUx4ZEI1Q09rM1R4X1p1Z3ppN1RjQzEwQlhfa05xMHJ1QUtvYXVqcjI3SEE2UFhGcEdzMGt2VkpnVFBoTVlvcFJjQTlkU3ZJXzl6ZlFrUlVRRjBGNEdoV1VNSXlIMFRkUy1SUQ?oc=5"
-      ]
+      "contexto": "O calendário tributário de dezembro de 2026 concentra importantes obrigações fiscais e trabalhistas na segunda quinzena do mês, com alterações nas datas de recolhimento de tributos federais em razão dos fins de semana e do feriado de Natal. A Receita Federal oficializou os vencimentos por meio do Ato Declaratório Executivo Corat nº 95, de 26 de novembro,..."
     },
     {
       "brandId": "mycapital",
@@ -300,27 +321,7 @@
       },
       "aliases": [
         "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSWJwVXdZb2VFcFR4eDZGUGdqN2xueFNRVGZlSjF0UUlxeHZKc1lFV2NMMFFoaXhPUDlmVFJ3eHBvT09CMjJEZ2pETTBXRkp6WTBfeE8xRDVTc1RIM09RRG95bkJjdjRDZ2lvM0pIWlduVnRSX2lDN05DZ1JVM2l5cV9sWGdXMzRBaXN4NVNnMWFFQktSU3N6cDFSVXlfdlJTeGRsa1dUTXRUc09RamNHTFppN2lpWUhiSEstUWp5MzJPODd4eEx3YXBYR0tBSHI1NmtiQTVDRQ?oc=5"
-      ],
-      "contexto": "Restituição do Imposto de Renda (IRPF) libera R$ 666,28 milhões a 223.793 contribuintes em 30 de novembro A Receita Federal liberou na segunda-feira (23) a consulta ao lote residual de restituição do Imposto de Renda Pessoa Física (IRPF) referente a novembro de 2026. O pagamento soma R$ 666.285.077,46 para 223.793 contribuintes e será depositado na próxima..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Receita Federal paga restituições do Imposto de Renda nesta segunda-feira (30)",
-        "url": "https://www.hojemais.com.br/tres-lagoas/noticia/economia/receita-federal-paga-restituicoes-do-imposto-de-renda-nesta-segundafeira-30",
-        "source": "Hojemais.com.br",
-        "date": "2026-11-30",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQlhMRW1EdFFMckFXVkNaZjlUYk9xOUw3dnpjSG1PRHhCQ2t4VE9jOXM2VHlrRzN2N3JvdDU1em9qRVVESHRfN0RVTFZtNHJaSm90V0JCRWZlQ0FQOVcxR1dRR3ZPZTI5UHM4c2pCSEY2a2xtMklMQ0pmVjhmUjhkU3NLQXVIQmozTVhuZmY3LURWaFZSaDVvVklaa09IYWl1RVlSZURXWlp5UXNIaE9XelpmRXpaZEhTTEFWLVZSTzh4UWNPOUFzREh6Wm4?oc=5"
-      ],
-      "contexto": "A Receita Federal efetua nesta segunda-feira (30) o pagamento do lote residual de restituição do Imposto de Renda Pessoa Física (IRPF) referente a novembro de 2026, destinando R$ 9.631.590,37 a 3.472 contribuintes de Mato Grosso do Sul. O crédito será depositado diretamente nas contas bancárias informadas pelos declarantes ao loango do dia, com valor médio..."
+      ]
     },
     {
       "brandId": "mycapital",
@@ -338,8 +339,7 @@
       },
       "aliases": [
         "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSnQtS0FfbE15X1JCcXpoZUtxY3gxeTc3NWNib2lmajZIVGZXUGtqZTJZNlFuV19tUm9IS1I3ajFPQUZ3SjN3aVlsMmVXY2VrUzVSaVhHSkR0ZV9hWTkzeXJ3S1ZkUXVTUUd4b01mSEoyUUdPMFBYMzBndzVsUXJvMHZ1WEpjUVRMWXgzWkJpVnU4QzBuTHh0NHB3alJsaDJ0N3kwV1EyVTZsdnk1c2dJRFhhaV8wc1pndUhucWNDSERwV1BIa3VXT084aU8?oc=5"
-      ],
-      "contexto": "Lote da malha fina do Imposto de Renda (IRPF) paga R$ 666,28 milhões a 223.793 contribuintes hoje A Receita Federal paga nesta segunda-feira (30) o lote residual de restituição do Imposto de Renda Pessoa Física (IRPF) de novembro de 2026, no valor total de R$ 666.285.077,46. O depósito contempla 223.793 contribuintes em todo o Brasil que regularizaram..."
+      ]
     },
     {
       "brandId": "mycapital",
@@ -347,56 +347,55 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Imposto de Renda 2027: veja quem ficará isento e o que muda na declaração",
-        "url": "https://istoe.com.br/imposto-de-renda-2027-veja-quem-ficara-isento-e-o-que-muda-na-declaracao",
-        "source": "ISTOÉ Independente",
-        "date": "2026-11-29",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWmZFN05SWVhySjAxT1NabFNLWHpaMi1OMTJUUUFZblJpSVhNajU0Q2syRGNJMmxBWERNb0NINGNBWjlGU1dBWThIUUJtT2VXeWJYcVYwUDB0aG5qMnpZR3g4MlEzMl81OFpCd2lGcU43Nng0eDY2a244RV9rYWd1eWlxXzNRTE9HYlhJU1lNWm9SUG51cDlnZQ?oc=5"
-      ],
-      "contexto": ""
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Receita Federal abre consulta ao lote residual de restituição do Imposto de Renda",
-        "url": "https://fenacon.org.br/noticias/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-imposto-de-renda/",
-        "source": "Sistema FENACON",
-        "date": "2026-11-24",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYmhDaHRWeGM0LVZMRTRfTHhjRjB0V2VBcThfNUFpVFFWQmd5NUJoTWFIREduRUlYbHQycVpLMExPVXRNRzlzblhxOVdIemlhQm03VnNDeTBYZDhNM0c0WlZrdTVhaVhKaWNLaUd6azg5Rkh6YUJIZnY1NVpIdm9pMExUNXlUZXctcHlUN2VmZDNvN016WjlEeUp1MEZxc0VuQ2RKZ2J2NXZnRmFaSEwxTXpLZEs?oc=5"
-      ],
-      "contexto": "Receita Federal abre consulta ao lote residual de restituição do Imposto de Renda Lote é composto por 223.793 restituições, destinadas a contribuintes prioritários e não prioritários, com valor total de R$ 666.285.077,46. Crédito bancário será realizado ao longo do dia 30 de novembro A Receita Federal liberou nesta segunda-feira (23/11) a consulta ao lote..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Caiu na malha fina? Receita libera R$ 666 milhões em restituições nesta segunda (30/11)",
-        "url": "https://meutudo.com.br/blog/noticias/2026/11/30/mais-de-223-mil-recebem-a-restituicao-do-ir-nesta-segunda-30-11-apos-sair-da-malha-fina/",
-        "source": "meutudo",
+        "title": "Diaristas podem ter que abrir CNPJ, emitir nota e pagar impostos da reforma tributária",
+        "url": "https://www.gazetadopovo.com.br/economia/diaristas-reforma-tributaria-cnpj-nota-fiscal/",
+        "source": "Gazeta do Povo",
         "date": "2026-11-30",
         "tag": "Declaração",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZmdPQ0MyTmlnSFNEVnVyYmhCNWxQVFI5c2JSQXhRZjB5TWhEam8zRkpMc3FaR1NJaXBKbk1HYmVLYXBpMWNsS0c1LWI4b01pSnRBSnFLa0p6NGlHUXVkU0drYzRyLWFhUU1xY1p5XzRJdlJGNDBiRnBSZjc5Q2V4RHMyM2Y4cU5wZFZVVE44MjlpRVdVc29xYldVNU9vNGJ1NUItdXFqVDhEYnhMOWtKdHZpQ1lvcGxfTU5VZVZGSEwyaFpYblRobGtZR2Q1bUxVcHc?oc=5"
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTGk3Qm5pbEIxTWZLUU84d0RqVC1rYmVlOTJyLXpfQWlmNkZUNXdTRk8wNTF6eG5Zek02TktVSmRUei1ONjhGQTNrLVI5ZlFXQzN1eVVFaUNnUWJwSXBSSXF1R3haclpGRnRiRk5LZlg3U0FSQTJYcUowUDNLcm5talVORnVtR2FsSzMtREI3NW4?oc=5"
       ],
-      "contexto": "Mais de 223 mil recebem a restituição do IR nesta segunda (30/11) após sair da malha fina ou continuar depois. Nesta segunda-feira (30), a Receita Federal paga o lote de malha fina da restituição do Imposto de Renda, liberando R$ 666,28 milhões para 223.793 contribuintes."
+      "contexto": "Ouça este conteúdo Com o avanço da implementação da reforma tributária, uma diarista que recebe R$ 230 por dia e presta serviços cinco vezes por semana para diferentes famílias ao longo do ano poderá ter de se inscrever no Cadastro Nacional da Pessoa Jurídica (CNPJ), emitir documentos fiscais e recolher os novos tributos sobre o consumo a partir de janeiro..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Reforma Tributária entra em vigor em 1º de janeiro de 2027 com imposto zero na cesta básica e cashback",
+        "url": "https://www.mixvale.com.br/2026/11/27/reforma-tributaria-entra-em-vigor-em-1o-de-janeiro-de-2027-com-imposto-zero-na-cesta-basica-e-cashback/",
+        "source": "Mix Vale",
+        "date": "2026-11-27",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPakNJQ2wwZ1FJb3ZXU1hySklRNEJuM0dtQXgtVThLQlI0ekZHRVEzVG0xUkEyaWx0Z2VrRURYT2FybFM5ZFBKSjMweVZZZVhNeFEwRWtkekRUak5IX1NBMjQ2LTJZMDdaRmkycGpjR2ROUmRnOFhXWk01Z1hzakJwYm9FWXIyYjhSQ0lfV3hrejZ5ZjhsUWxGd01kejhEWU1MbGFlclpha19fMWRKMHVqakVKVHlFbjJwX3Zxd2Rtd25leFE3TGJRRENHeFJhUVJNYldyTzF3TW0?oc=5"
+      ]
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Receita abre consulta ao lote residual de restituição do IRPF 2026",
+        "url": "https://www.douradosnews.com.br/noticias/brasil/2026/11/25/receita-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026.html",
+        "source": "Dourados News",
+        "date": "2026-11-25",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSGdGMmx5clI1UGFuNzM0bG5SdFIyUUtBbnlnZm5EVlJHdi02elZ4UXVXcnhhR2hRMGVXNnc0VUN1N1liUEl4eEhIS3l2NmZUaTIySTdxRVA0SklyXzgwSGhjbkZnOUNzYlE4cHZHbkV3VzFxbFBLV2RMQmNjdXZEbG45bmloT0FMa0dpMkJrWnZ0YXRfanJGcW9xRnJ4WE8xNXVqSUVkQ20wWnAtY3NiUmsxM01kSmY0cGJNeEpNTVRKdjlmWGhib1dn?oc=5"
+      ],
+      "contexto": "SEU BOLSO Receita abre consulta ao lote residual de restituição do IRPF 2026 A Receita Federal liberou na última segunda-feira, dia 23 de novembro, a consulta ao lote residual de restituição do Imposto de Renda Pessoa Física (IRPF) referente a novembro de 2026 e contempla restituições de declarações 2026 transmitidas fora do prazo e com pendências..."
     },
     {
       "brandId": "mycapital",
@@ -426,7 +425,7 @@
         "title": "Investidores em ETFs no Brasil aumentam 34% em um ano, segundo B3",
         "url": "https://www.cnnbrasil.com.br/economia/investimentos/investidores-em-etfs-no-brasil-aumentam-34-em-um-ano-segundo-b3/",
         "source": "CNN Brasil",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
@@ -435,6 +434,25 @@
         "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTWFLcHJpM0RVZ3JHdXZmeGlSb2NuaWdMUExlQW1vU2xsa2lBbnU0T2JfSkJVLS1Tb25PZFBxLTVwZnVON0FsOEh5b0d4ODNRelUzVVI2ZUh4X2NINHR3Vk9aR3pIVXQtekprX29HYVhKbElXeWxYR0NEVzFXb1Bud2c1c1JUVXVubnlwcVZ3NXdvTjJmSkJwVTBBT3o3V1FseWU2UjVHc1czeVh2aExnOHZxTzlSNzA?oc=5"
       ],
       "contexto": "Investidores em ETFs no Brasil aumentam 34% em um ano, segundo B3 Produtos permitem exposição a ativos globais como o S&P 500 e a criptomoedas de forma simplificada dentro da Bolsa de Valores brasileira Segundo a B3, Bolsa de Valores do Brasil, o número de investidores pessoa física em ETFs aumentou 34% no segundo trimestre deste ano, na comparação com o..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Americanos nunca estiveram tão expostos à bolsa, e queda das ações de IA põe esse dinheiro à prova",
+        "url": "https://exame.com/invest/mercados/americanos-nunca-estiveram-tao-expostos-a-bolsa-e-queda-das-acoes-de-ia-poe-esse-dinheiro-a-prova/",
+        "source": "Exame",
+        "date": "2026-11-28",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLTRGdkVVT1l0cGg4eFoxY2cwTHJFYVBXb242aWsyNnpmOG9VWnpsVGZCS0FjU1VBY1M5N0NnRU0yYnhra1NJZ2d2QWtpSHFqUExMTWZoSUo3T05tX2hZOVpHSzIyZUJjUG5zN2x0V1MtMk94Z1c5ZHFYMmxXYXl0LUswbVlMSHpsNVp5dnFBNlVZVVRLNlI4TDhnblZ1NUdqU3Z0Y01mMlJzSTZyZU8xWWh6NG81VjVPWVQzazdsYkNNTGlLVy1BS0Vac0c?oc=5"
+      ],
+      "contexto": ""
     },
     {
       "brandId": "mycapital",
@@ -461,54 +479,37 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Renda variável: 6 milhões de investidores com avanço das mulheres",
-        "url": "https://monitormercantil.com.br/renda-variavel-6-milhoes-de-investidores-com-avanco-das-mulheres/",
-        "source": "Monitor Mercantil",
-        "date": "2026-11-25",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxQZnRXRkFnUEFfRC1HeUlmZWdHOUtxQm9sOVJKYlBoUzNzYThWTnYzcjZ1Vmh6RGswN3ZfRVdxWGhaUDJEeERxaDVrdXFOdXUySmctWV9BTng4NjBtRzA3c05pN1I2NGtmUW9GLXFTc3pna3V2NjNkb1Mydm8xV2NicGdFZk9rY0pOalpCa1RFUElVSHhVMkNfYXNiOEdzZw?oc=5"
-      ]
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Base de investidores em renda variável no Brasil renova recorde: 6 milhões",
-        "url": "https://economia.uol.com.br/noticias/redacao/2026/11/24/renda-variavel-supera-6-milhoes-e-cresce-entre-mulheres-40-mais-diz-b3.ghtm",
-        "source": "UOL Economia",
-        "date": "2026-11-24",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTkdaeUI2dDBFNHRoT2pRSHdrdFp0REVNdTBlQThjSUNZM0Jwc3U1QnVSN3hJVDhhU1RuTXRoM192dktKSFAtMHl2V3JySGlSTTk3REJ4MW1sUmhkeDluUXh2ZEtIVHBaakNWekpMdzVhM0h2OWNpU0o2UnJfclRKb003TjlXeGJndDZFT3VkRUN1Z0pTclJXSTI2enFaMWtlY2FSMFpFTXZoclZBNy1OTzJ4VHUxREpIdF9oemVXaUQyaGphdGprcXZfYw?oc=5"
-      ]
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "HYPH11: ETF de Hyperliquid estreia na B3",
-        "url": "https://www.ativovirtual.com.br/avnews/artigos/hyph11-etf-de-hyperliquid-estreia-na-b3",
+        "title": "Efeito Trabuco: ações que ganham e perdem na Bolsa",
+        "url": "https://www.ativovirtual.com.br/avnews/artigos/efeito-trabuco-acoes-que-ganham-e-perdem-na-bolsa",
         "source": "ativovirtual.com.br",
+        "date": "2026-11-27",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxObElxTlN6eEQxQUY5dlgwZ2M0RWpFWHBnR2kzUGVLRnl2VFVVNU1PX2xkc1FSRjVmS0VPOEFuZDB5MlJJNUlGYlhLRHRxZzFVNGtlYXpkS1plVXVSREZfYXBQRGRBY3JGQjRjQ25HRVo2clVLRnBGTVQxUDJTb09rMm14SzdCR1Fjck9SWk4zcEpMMy1xSGVDRVd5NDA?oc=5"
+      ],
+      "contexto": "A confirmação de Luiz Carlos Trabuco para o Ministério da Fazenda, que deixa a presidência do conselho do Bradesco, virou o gatilho de uma rotação de carteiras na B3. O mercado passou a precificar queda do prêmio de risco, juros mais baixos e melhora das perspectivas fiscais, combinação que redesenha, em poucas sessões, quem ganha e quem perde em renda..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Mulheres entram na bolsa investindo 50% mais que homens; veja em que elas investem",
+        "url": "https://valorinveste.globo.com/mercados/renda-variavel/noticia/2026/11/26/mulheres-entram-na-bolsa-investindo-50percent-mais-que-homens-veja-quais-acoes-elas-mais-compram.ghtml",
+        "source": "Valor Investe",
         "date": "2026-11-26",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY2hVNkszMVRubzFLaWJwX1AzSmgwVF9LZVlGRy1RWGwyQ1dPVndOTHNScVFjdXE3LUJjdnhMNFQzQy1kSnhGWm9obHlOaTRvMl8tY01OV29SeWp1UmdFUFJrQ1huQUI0YWJFekVIMXdjLVoxQU9rNmRGWGZNTVY4dmhzV21TTE5HbjA4WW9oOA?oc=5"
+        "https://news.google.com/rss/articles/CBMihwJBVV95cUxOUllGS2VGTk9HWWhoWk0tLVJDQ09fMi1EbUtsV1RiU1VOOWRxUl9wcjNCdHlVZFlzZmhza1NBX2IzQzFZamNqNmtyaTRxUV93bHhNcXNNdW9NV0drQnVGY2g1OFhzem55Y0Zld3VRbUtWREFFeFRvQzF2ZV92cXA2d1dqQmZGbEV1dF9QWTV6cTk1UnRuTjdiaFREZEhoMHBaNEJ4WG5Dcjd2dHVMMjVhUUJyakJCNlR4eHBRRnlJejlkSUJfM0dkX3Jid2ZuYXUwNllyQzI4S1ZkWlNPUFJiNDZ5em5wSHNVcF9IcDBBUmF6OFRFdHR6NmRDb0dvR3J1eXJUd1ZaONIBlgJBVV95cUxQMFYwNEFWZVVVOXRCNUE2ckdqLWJKWTlXcGNrMm96cmdnNW1pMERZQjBNRjR5V1FXZ3FHRTF6bHdZTjIySU5uMUFPWjdxLW1KNDUyRmdNcFRncjlOQ2JIcFo2QVZacUpyRVpwUTE1RWdiVEl6cnNydHRRdmM5R1h4bG5FOU9QTlh0M19HdTVicEVVWFhwQjB0TVFWVmZVcFRlNlV1NzRTcmFRMjV0UEo4SnBDc2diT095VmJUUGR6a2NlRHRWSG04MkR3NndrTFZJUTktN1FfRXBLN3UyS3IxcW9pLTBTazQ0YzlEc0lmdWxKeG5wQTJhSV9EVjAtN3NVVXFDQTNBZ3RXWk5mS285U1lCRzZKQQ?oc=5"
       ],
-      "contexto": "A B3 passou a listar nesta terça-feira (24) o HYPH11, primeiro ETF, fundo de índice com cotas compradas e vendidas em bolsa, como ações, dedicado à Hyperliquid (HYPE) no mercado brasileiro. A gestão é da Hashdex, a administração ficou com o BTG Pactual e a taxa global anunciada é de 0,70% ao ano."
+      "contexto": "Mulheres entram na bolsa investindo 50% mais que homens; veja em que elas investem Na ponta mais jovem, 26,7 mil meninas de 0 a 17 anos já têm CPF na bolsa. A entrada das mulheres na renda variável acontece com aporte maior do que o dos homens."
     }
   ],
   "avisos": [
