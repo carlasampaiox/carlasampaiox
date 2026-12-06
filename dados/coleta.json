@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-05T17:54:57+00:00",
+  "geradoEm": "2026-12-06T17:48:37+00:00",
   "fonte": "coletor (GitHub Actions)",
   "itens": [
     {
@@ -16,8 +16,8 @@
         "title": "Declaração Automática IR de investimentos na bolsa | Black do Grana",
         "url": "https://www.youtube.com/watch?v=UVLxJyFm0sE",
         "date": "2026-11-06",
-        "signal": "595.308 visualizações, 12 curtidas · 30,2x a mediana do canal · alcance possivelmente pago",
-        "summary": "Vídeo publicado em 06/11, com 595.308 visualizações, 12 curtidas.",
+        "signal": "636.091 visualizações, 12 curtidas · 32,1x a mediana do canal · alcance possivelmente pago",
+        "summary": "Vídeo publicado em 06/11, com 636.091 visualizações, 12 curtidas.",
         "origem": "coletor"
       }
     },
@@ -35,8 +35,8 @@
         "title": "Investe na bolsa e trava na hora de fazer o imposto de renda? 🤯",
         "url": "https://www.youtube.com/watch?v=W9aDDVz5ieQ",
         "date": "2026-11-12",
-        "signal": "307.060 visualizações, 237 curtidas · 15,6x a mediana do canal · alcance possivelmente pago",
-        "summary": "Shorts publicado em 12/11, com 307.060 visualizações, 237 curtidas.",
+        "signal": "307.669 visualizações, 237 curtidas · 15,5x a mediana do canal · alcance possivelmente pago",
+        "summary": "Shorts publicado em 12/11, com 307.669 visualizações, 237 curtidas.",
         "origem": "coletor"
       }
     },
@@ -54,8 +54,8 @@
         "title": "Descobriu um DARF atrasado na declaração? 😱",
         "url": "https://www.youtube.com/watch?v=-1Mjb1M7vpU",
         "date": "2026-11-10",
-        "signal": "143.733 visualizações, 187 curtidas · 7,3x a mediana do canal · alcance possivelmente pago",
-        "summary": "Shorts publicado em 10/11, com 143.733 visualizações, 187 curtidas.",
+        "signal": "143.735 visualizações, 187 curtidas · 7,2x a mediana do canal · alcance possivelmente pago",
+        "summary": "Shorts publicado em 10/11, com 143.735 visualizações, 187 curtidas.",
         "origem": "coletor"
       }
     },
@@ -68,17 +68,38 @@
         "kind": "noticia",
         "competitorId": "c2",
         "competitorName": "Gorila",
-        "title": "Músculo: Fisiculturista Gorila Albino sofre AVC e está em coma induzido",
-        "url": "https://www1.folha.uol.com.br/blogs/musculo/2026/12/fisiculturista-gorila-albino-sofre-avc-e-esta-em-coma-induzido.shtml",
+        "title": "Músculo: Quem é Gorila Albino, fisiculturista de 28 anos que está em coma induzido após sofrer AVC",
+        "url": "https://www1.folha.uol.com.br/blogs/musculo/2026/12/quem-e-gorila-albino-fisiculturista-de-28-anos-que-esta-em-coma-induzido-apos-sofrer-avc.shtml",
         "source": "Folha de S.Paulo",
         "date": "2026-12-04",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbllxRVRubV81UWpBSHNyZV95VVpLNTJsRnJQOUlxenNZVjNOVnNoc2VFcHBQVlhscTl3RmRLM2ctb2FNeC1sRmtKWEpmNlYyTURZRk82RmxwS2lHTllEcS1JMGRobU9KTXNBbHBuOUYtTG1WbnVDX08yTEhhb19BWk1GcjREUEtFY0tXMjVQTWI0bzljdjc1N2lOeTRxR0ZmdFBGVnEtTW9jYzRRbW9ub3pJZ3lKSVdLeFZPYw?oc=5"
+        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLTJRdjd2NmJuWUNfU0FfYkpqN3dOZWRrM1daTmJPLTc3VFgtT3RpSFFLbW8yM0M2MzlHcUtXZks3dG5IZGlmNG5HREJoYm1oMEtvY18yYnVJcTkzWEtIZjZtU3NiT0JwY3pBel9KVndPTmdPNHgxbWFCV3RMdWp3b09VeWZDRTRyeTR1WjZKNDk4TXVOd1lQajU2Wk1iUTZ5TmNmT2hKeXJ6NFpwOEg3c2dnVl9Gc2xobjhFNDQyTU1QSkNqY3E5UHRvN0VUVWxnWmFYdTlIYklncjZ5M0xr?oc=5"
       ],
-      "contexto": "Josué Fabiano Monteiro, o Gorila Albino, sofreu um AVC (Acidente Vascular Cerebral), conforme informa uma publicação realizada no final da manhã desta sexta-feira (4) da conta oficial do fisiculturista nas redes sociais. O atleta paulista de 28 anos, \"neste momento, encontra-se internado no hospital, em coma induzido, recebendo os cuidados e a assistência..."
+      "contexto": "A família de Josué Fabiano Monteiro, conhecido como Gorila Albino, informou na manhã desta sexta-feira (4) que o fisiculturista sofreu um AVC (Acidente Vascular Cerebral) e atualmente se encontra em coma induzido. Josué Fabiano, o Gorila Albino, no palco do Olympia 2025 - Jeff Binns/NPC News Online Monteiro é o maior nome da história do fisiculturismo..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "compnews",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "kind": "noticia",
+        "competitorId": "c2",
+        "competitorName": "Gorila",
+        "title": "Fisiculturista Gorila Albino sofre AVC e é internado em coma induzido",
+        "url": "https://www.cnnbrasil.com.br/esportes/fisiculturismo/fisiculturista-gorila-albino-sofre-avc-e-e-internado-em-coma-induzido-em-sp/",
+        "source": "CNN Brasil",
+        "date": "2026-12-05",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaEo3U05nRUJPRS1VVUI1U1lReHhNekh6dTBPNUJRMDlwajRmNFQzYnlJM1piLTVZUEZZUUpBZS1fZUczckFFVFhIZlhZbUJuOElSQkNXY3h6Z2Q4U3Q3YXhicmNEcWM3V3h3SGxlMmVDMlJxZ1FXNUpsaWQ4Q3ZYTGhNSjlYdkUzcTNxdGJxWEJIdjVaRVgwaXZNLVg3bTlLcUJaVkItZHJZY2YtQzBWNXZ1MTFZdjZQLWM1UUh2TW9tOVd2SGRDYg?oc=5"
+      ],
+      "contexto": "Fisiculturista Gorila Albino sofre AVC e é internado em coma induzido Aos 28 anos, Josué Fabiano compete na categoria Wheelchair, voltada a atletas que competem em cadeira de rodas, e já conquistou o terceiro lugar no Mr. Olympia; família divulgou o estado de saúde do atleta nas redes sociais O fisiculturista brasileiro Josué Fabiano, conhecido como Gorila..."
     },
     {
       "brandId": "mycapital",
@@ -117,25 +138,6 @@
         "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRG05WG84THVqYXFfb2RhTWtTWlJ5ekQxZFFXS3NwWTh5QV9qbXExUjh1YTJjMGZCVzV0aWtuSjFHYlk0bEhqX1hRTk9TeWVfcHBaLVMxZ0NuQ3B6dVZqbW1sbE0waDBfbHZwRk93bGxwdlNNUXcxOVN1N2RBXzBmV2p1NExja05RQU9mR0xQUTRjcU00ekdZc0tDUW5JSktuOGRBakVCcFZSSC1zT0EyMU54ZDFqYVJhdDhBOU9aUjhtQWJDUUtZNHN0THZIMVdMdk4zRk1Cd3RwOGPSAeoBQVVfeXFMTlBNdG9INUE2MlhpWTNBN0hSdk1YMWY3RDN3bTMzNDlMVFdkZHc2NzVQZVJnXzRKYkpRMU5IWDEyVVdzNTFXN2lRbUN0NkNfYUVTeHE5TmlVREVXclNkQ1I1ajBXNWxOOGZZaV9VOUdndVlHcUl0RDktUFlFNER4WGxuSmJod0dzcWxpR2o2bFZPR0lHN0dYbXV3aG9QVzRjN0N0X1l1bG91VFV0ZVpXbEk1MlpybVdhZl91V01oNW94c0dQakhLQWFQN2h4MGM4RXBObDMtbm9EWHMyYkFELXFtQmhBQklrVlNn?oc=5"
       ],
       "contexto": "Entenda regras da restituição do IR e investimentos em previdência privada Marcelo d'Agosto responde dúvida sobre taxas relacionadas ao investimento e o IR 03/12/2026 18h30 Atualizado 03/12/2026 18h31 No CBN Dinheiro desta quinta-feira (3), o comentarista Marcelo d'Agosto tira a dúvida do ouvinte Renan. A pergunta está relacionada a restituição do Imposto..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Mais ricos estão trocando LCI por CDB por causa do imposto sobre dividendos; você também deveria?",
-        "url": "https://www.seudinheiro.com/2026/financas-pessoais/mais-ricos-estao-trocando-lci-por-cdb-por-causa-do-imposto-sobre-dividendos-voce-tambem-deveria/",
-        "source": "Seu Dinheiro",
-        "date": "2026-12-01",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMWZyZnBmUjVVRU9FNUhlVkJDTnlwbGJINzdkdEpfMzdMWUpaSlZ4QVFnM2taaGEtdzRibFRSajlfY0Q0R2NyMDdlZ0hTXzZ2clYxSElfVFVjZVVYUmMzemMxd05FN1g2dzBGRUlmSVlMd1MxLVlqbk5fMjFtTklwU1Fyb1FQNDFTRlhNdWZFaVRwNW5Oc0E3TmMtN1lvd1o4dzBXTGhiajlWNnZGaFUxTkM2NTl1aDVMMjRjU1pEZmxxYldzMW9wcnFfcEJQUWJHSG03cmhoSVZMdXg2ZVRGaQ?oc=5"
-      ],
-      "contexto": "Mais ricos estão trocando LCI por CDB por causa do imposto sobre dividendos; você também deveria? No SD Explica desta semana, destrinchamos a nova estratégia usada por quem fica sujeito ao imposto de renda mínimo sobre os \"super-ricos\" Pagar menos imposto nem sempre é a melhor estratégia."
     },
     {
       "brandId": "mycapital",
@@ -200,18 +202,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Imposto de Renda 2027: veja quem ficará isento e o que muda na declaração",
-        "url": "https://istoe.com.br/imposto-de-renda-2027-veja-quem-ficara-isento-e-o-que-muda-na-declaracao",
-        "source": "ISTOÉ Independente",
-        "date": "2026-11-29",
-        "tag": "Dividendos",
+        "title": "ETFs no Brasil e no exterior: entenda as regras do Imposto de Renda",
+        "url": "https://investnews.com.br/investimentos/imposto-sobre-etf-bdr-exterior/",
+        "source": "InvestNews",
+        "date": "2026-11-30",
+        "tag": "IR",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWmZFN05SWVhySjAxT1NabFNLWHpaMi1OMTJUUUFZblJpSVhNajU0Q2syRGNJMmxBWERNb0NINGNBWjlGU1dBWThIUUJtT2VXeWJYcVYwUDB0aG5qMnpZR3g4MlEzMl81OFpCd2lGcU43Nng0eDY2a244RV9rYWd1eWlxXzNRTE9HYlhJU1lNWm9SUG51cDlnZQ?oc=5"
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtSGplYkkyWUpZc1piQXZpU3JGOGZXZUMyWGZzTUJQZGtXa1VFbFp3VVNIYjRtSGZvQUdwTEx0clV3aHFpRG9WcTE5NUhQaHNaSGF5bklUQmdvT0cteFgyR3ItT0twUW1rejhqSmwzUmNEVFdaNnhDejBDY9IBgAFBVV95cUxOeUs3VEM5NkRKVHNhNEZPb1VIa0kyYmU3cDJKZnBCdXVTZDN6c0Z4VkVkRElHWUhMdW1oZktBTFU4VDZlMW5TVFNOTVFBU1hudDJxMFB6bTJ6VXJJSl9SVzZXMUFyWVc0RXdwcTRVc1p5dWhVbUJrVTBaXzJPUmJoag?oc=5"
       ],
-      "contexto": ""
+      "contexto": "Em cada caso, mudam a alíquota do imposto de renda, o momento de pagar e o tratamento dos proventos. Como funciona o imposto de renda de ETF negociado na B3 Para a Receita Federal, os ETFs listados na bolsa brasileira se dividem em dois grupos, renda variável e renda fixa."
     },
     {
       "brandId": "mycapital",
@@ -231,25 +233,6 @@
         "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oSGFrUjVHYkdRRHdUNkl4NzVJZzhfTnZNZDItbGZfMUZURlRmMmRNV1l4cUZvZjByRnFfR3h3N3k4VzJ1OHdxWHUtQmFqREhZd00taHFyTnQ?oc=5"
       ],
       "contexto": "30 nov 2026 - IR / Contribuições A Secretaria Especial da Receita Federal do Brasil submete à consulta pública a minuta de Instrução Normativa que regulamenta a tributação mínima do Imposto sobre a Renda das Pessoas Físicas (IRPF) aplicável às altas rendas e a tributação de lucros e dividendos distribuídos a beneficiários no País e no exterior. Como..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "ETFs no Brasil e no exterior: entenda as regras do Imposto de Renda",
-        "url": "https://investnews.com.br/investimentos/imposto-sobre-etf-bdr-exterior/",
-        "source": "InvestNews",
-        "date": "2026-11-30",
-        "tag": "Dividendos",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtSGplYkkyWUpZc1piQXZpU3JGOGZXZUMyWGZzTUJQZGtXa1VFbFp3VVNIYjRtSGZvQUdwTEx0clV3aHFpRG9WcTE5NUhQaHNaSGF5bklUQmdvT0cteFgyR3ItT0twUW1rejhqSmwzUmNEVFdaNnhDejBDY9IBgAFBVV95cUxOeUs3VEM5NkRKVHNhNEZPb1VIa0kyYmU3cDJKZnBCdXVTZDN6c0Z4VkVkRElHWUhMdW1oZktBTFU4VDZlMW5TVFNOTVFBU1hudDJxMFB6bTJ6VXJJSl9SVzZXMUFyWVc0RXdwcTRVc1p5dWhVbUJrVTBaXzJPUmJoag?oc=5"
-      ],
-      "contexto": "Em cada caso, mudam a alíquota do imposto de renda, o momento de pagar e o tratamento dos proventos. Como funciona o imposto de renda de ETF negociado na B3 Para a Receita Federal, os ETFs listados na bolsa brasileira se dividem em dois grupos, renda variável e renda fixa."
     },
     {
       "brandId": "mycapital",
@@ -306,6 +289,44 @@
         "https://news.google.com/rss/articles/CBMiogJBVV95cUxQTVNoSzZpeFZDeGVYT190OHduWW95UVQ3TGdNQjcwQ1JZY1pDTjBXVlJtakF1R0tPYm1FTWtHVTYwNVdXdW1RVXZ6TW81aDRtSm52b3dBV0VEV0VNWW5MYjJJNXNzVlQ0OXo1ZDB1a2ZvLVVRUUZfRlBMY2czMTBSQlFiY05nVnFQVV8xYUQ2bG5KbEt0LWx6cU1GY1F0VXRIM0toc29aeU9HSEZrd3dER3I0YkVJb3N0RG41VEtpMXh6b3ZCRlFlSzFyN0I3am5XNUVORFp6RTMxbVN0QjgyLXE5UmtBVm8zaEV4Ry1iV1pkMi16cm9CYU9wVTRXRHRreW91M09oV0tUYXdtRHRBcGNpTzJCX2VYMTVXQS1SeFBqZ9IBsAJBVV95cUxNRTFLbzR6bF9JTHQwb2tDZnlVSmJ6QUh0VDNyYi0zZVpQbXhfNENaM1FqNHNqLXpRMXNqYVdkdWVBR25fQURzRlVlUVFRODlDYXpwM2NQc0pDclcwTUNlMXVFbEFMMS1tWmVoUGRMRXhXQUlKVkRqT3h6NC1Wd0cxclVXYmFmV19QbDdTUVl6SmI3NEZmdlFwNU1samJIT0szY1FXS3pIb1JZYjRXX0c1S1ZPeFY3M3hWRk5iRXZNRUtqekdDd0FqN1ZXR0lpVU90dVdHUktVbXdKWXRUY2lhODA0c1VQMEs5bWwteXZOOUJSbUQteXA2T3lhZmFHU3lMLUJoX0hvSWF4V2lEdW10VFRWTUpNVzItWHFqdGl6S2FVbTFuVmdMbHpvRUpvc3Vi?oc=5"
       ],
       "contexto": "Notícias exclusivas, análises e bastidores para entender a economia e a política Tributação sobre dividendos pode arrecadar R$ 12 bi neste ano, calcula grupo que prepara proposta para tributação da renda no Brasil Liderado pela tributarista e ex-diretora do Ministério da Fazenda Vanessa Canado e com a participação de Marcos Lisboa, 'Gerir' quer ser o 'CCiF..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Reforma da renda muda tributação de dividendos e holdings",
+        "url": "https://www.clickpb.com.br/economia/reforma-renda-tributacao-dividendos.html",
+        "source": "ClickPB",
+        "date": "2026-12-01",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdkpmQXJXU1VtUUxwNmhnRmpZS2wxRlotaEtCVHgwWVZfc3VFUFN4N3hqOFF1VDNzaWJFMGNrd3c3U045U0tkSjEzV0xrVGRIb3NpUzlKMEhEOWt1TE9ZVDZlaHF5ZGNEdjRxRWZId20wV1Q4cjgzVlpvMHRPX3dqUzNB?oc=5"
+      ],
+      "contexto": "Reforma da renda muda tributação de dividendos e holdings A reforma da renda, instituída pela Lei 15.270/2025, isenta salários até R$ 5 mil e retém 10% sobre dividendos, gerando corrida às holdings e ações no STF."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Tributação de lucros e dividendos remodela governança financeira corporativa e impõe cautela no encerramento de 2026",
+        "url": "https://brasilinovador.com.br/tributacao-de-lucros-e-dividendos-remodela-governanca-financeira-corporativa-e-impoe-cautela-no-encerramento-de-2026/",
+        "source": "Brasil Inovador",
+        "date": "2026-12-01",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRnBwc0JraFVzMmExdDJMVnowUmQ4YTJnV0FKQlpEcmZ4WlZnZmxFY0kwSTNFMDhiaWdEY01vMk96TWhmcG02elhpOWdZcDJ0MHF6RUhXa290RV9uSUdta1FfX2xjXzZHVC1scWdCVEczV3U1dFdKM2haU2tjMGQ4ZVhSdkhSRUhjNUVkRWZyLU9FaDdya0RmS1YxaTN3SEVFd1lqTzB6dUF6UXE1V2hVbV93SUZEdVUwSkdWeTNpNVNJcjFIYUFRTHkyS0Z0X2RjQXNkcFkzcVJhVVpKRURHUA?oc=5"
+      ],
+      "contexto": "A implementação das diretrizes fiscais trazidas pela Lei nº 15.270/2025, em vigor desde janeiro de 2026, alterou a sistemática de distribuição de resultados empresariais no Brasil ao instituir a retenção na fonte de 10% de Imposto de Renda sobre repasses mensais de lucros e dividendos superiores a R$ 50 mil para pessoas físicas residentes no país. De acordo..."
     },
     {
       "brandId": "mycapital",
@@ -387,25 +408,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Imposto de Renda 2027: sócio que recebe lucros de mais de uma empresa sem desconto mensal pode ter surpresa na declaração",
-        "url": "https://www.nsctotal.com.br/colunista/antonio-noboa/imposto-de-renda-2027-socio-que-recebe-lucros-de-mais-de-uma-empresa-sem-desconto-mensal-pode-ter-surpresa-na-declaracao",
-        "source": "NSC Total",
-        "date": "2026-12-04",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiggJBVV95cUxOT3I3ckN1dzdYb2VyaGNmeHY3RnkxSVR2RExfeTZJVzBJanZrSWxzQ3lLMWxBdkdqOWtYbFY3NzAtVkl3ZzF0NERNbktHeUJHMTRMUXVOSVRnYzZFby1sRld2LUVOaTFZeEQzS3hHTThDWkl4bEY4U3dLd0hIbkdOOHZobDZzSFdMd0k3dWo1UGhwWXpJR0lPQ2tJNjh3eUlBV0s3MjBZQmp1WFlIRnItVW12cVUwcFhad00xWG5tVnkxOFh4a3BsS0RlNUtxU0VNd0d6UGpIRDZXLUFyNERtUUxxQ0lleE1ObWNtYkZRR1FFZndrRUNnOWxJQ2MzUjZDakE?oc=5"
-      ],
-      "contexto": "Um empresário de Criciúma, em Santa Catarina, é dono de uma fábrica de embalagens plásticas e da transportadora que faz as entregas dela. Cada empresa deposita R$ 45 mil de lucro por mês na conta dele, e nenhuma desconta um centavo de Imposto de Renda."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "Reforma Tributária: Receita publica regras cobradas pelas empresas para o início do novo regime de impostos, em 2027. Entenda",
         "url": "https://oglobo.globo.com/economia/noticia/2026/12/02/reforma-tributaria-receita-publica-novo-regulamento-do-cbs-lista-do-ipi-e-programa-de-conformidade.ghtml",
         "source": "O GLOBO",
@@ -425,18 +427,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Estrangeiros retomam compras de FIIs na B3",
-        "url": "https://www.spacemoney.com.br/investimentos/fundos-imobiliarios/estrangeiros-retomam-compras-fii-b3/",
-        "source": "SpaceMoney",
-        "date": "2026-12-02",
-        "tag": "Mercado",
+        "title": "Diaristas podem ter que abrir CNPJ, emitir nota e pagar impostos da reforma tributária",
+        "url": "https://www.gazetadopovo.com.br/economia/diaristas-reforma-tributaria-cnpj-nota-fiscal/",
+        "source": "Gazeta do Povo",
+        "date": "2026-11-30",
+        "tag": "Declaração",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV3I2VFN0Wlp1RWRISkhrLWpsbS1YUDlGUk5xYVhaTUpabnUtMzJiODU0Y2MtcGxCd216NEFGc2h2UXlxSEF2Rng3T1dud3BXeld4WGl4ejlabFAyaWszdHFDanV2UkZ6Y1ZuMHBHMUJucWVOaXdPeHJuSmgxUktCenFGR3ZvZXBlM0Q4STYxa2s4cVdUNnFkRnd1b3pDaGliTWc?oc=5"
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTGk3Qm5pbEIxTWZLUU84d0RqVC1rYmVlOTJyLXpfQWlmNkZUNXdTRk8wNTF6eG5Zek02TktVSmRUei1ONjhGQTNrLVI5ZlFXQzN1eVVFaUNnUWJwSXBSSXF1R3haclpGRnRiRk5LZlg3U0FSQTJYcUowUDNLcm5talVORnVtR2FsSzMtREI3NW4?oc=5"
       ],
-      "contexto": "FUNDOS IMOBILIÁRIOS Estrangeiros retomam compras de FIIs na B3 Estrangeiros compram R$ 84,4 mi líquidos em FIIs após quatro semanas de saídas. A Suno Notícias informou que investidores estrangeiros voltaram a comprar fundos imobiliários na B3 no intervalo de 23 a 27 de novembro, registrando saldo líquido positivo de R$ 84,4 milhões."
+      "contexto": "Ouça este conteúdo Com o avanço da implementação da reforma tributária, uma diarista que recebe R$ 230 por dia e presta serviços cinco vezes por semana para diferentes famílias ao longo do ano poderá ter de se inscrever no Cadastro Nacional da Pessoa Jurídica (CNPJ), emitir documentos fiscais e recolher os novos tributos sobre o consumo a partir de janeiro..."
     },
     {
       "brandId": "mycapital",
@@ -463,25 +465,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Americanos nunca estiveram tão expostos à bolsa, e queda das ações de IA põe esse dinheiro à prova",
-        "url": "https://exame.com/invest/mercados/americanos-nunca-estiveram-tao-expostos-a-bolsa-e-queda-das-acoes-de-ia-poe-esse-dinheiro-a-prova/",
-        "source": "Exame",
-        "date": "2026-11-28",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLTRGdkVVT1l0cGg4eFoxY2cwTHJFYVBXb242aWsyNnpmOG9VWnpsVGZCS0FjU1VBY1M5N0NnRU0yYnhra1NJZ2d2QWtpSHFqUExMTWZoSUo3T05tX2hZOVpHSzIyZUJjUG5zN2x0V1MtMk94Z1c5ZHFYMmxXYXl0LUswbVlMSHpsNVp5dnFBNlVZVVRLNlI4TDhnblZ1NUdqU3Z0Y01mMlJzSTZyZU8xWWh6NG81VjVPWVQzazdsYkNNTGlLVy1BS0Vac0c?oc=5"
-      ],
-      "contexto": ""
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "Melhores ações para investir hoje",
         "url": "https://br.investing.com/academy/stocks/melhores-acoes-para-investir/",
         "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
@@ -493,6 +476,25 @@
       "aliases": [
         "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PWHBHemlLTnVYQkUwdDZIZG5UR0ItR3NQWm9VM3V0WC1Da1dwZVVtbTVidGR1VXZpMEZnUEhETkN0VXVfQzRBWUZkODg1M2dpMkRtTWs4bldZVlFRc2FWaFJCLTVsaXoxYko5M0stS3JoVVdNektxMg?oc=5"
       ]
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Investidores estrangeiros retiram R$ 8,9 bilhões da Bolsa em novembro; veja o saldo de 2026",
+        "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/investidores-estrangeiros-retiram-r-89-bilhoes-da-bolsa-em-novembro-veja-o-saldo-de-2026/",
+        "source": "Estadão",
+        "date": "2026-12-02",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQVdETEJFRzhINjNERG1HSWpReERmTjJFeHZIeE9oOGtvU0Z3VjZHRkpQY1BrYzhFLTZHUmJnZHo5LXpUV0xrYWlDUjJKWWFTamhKaXVXMW5HVVVFV1Q2VmNwLVFOc1o4bllIcUpyTlRrbDRGR284WFdKVVg3WjdXWkZJekdZTTZoclRSZFhGYi1RYS1ScGU2TWpKTnZiYnJwREhaMDBfelhyQjhZb2NmaFNzVXRDT3haVjFRNkd5LXpSNzJURWRnQS15bVRUSmZJVlpPU3ZLNnhIdmhvZDJpNtIB5gFBVV95cUxNYzdjWW9GMVVBYUI0cnV2QVBEUHUxSUtiZFhSYnQwRTgtbUFSckxMTTFhV19mZUZaMlR6Y0xBX1pHYmU1NElzT2FkQ0ltbHBPelhFV3BFNHBORVVZNG9RRk1jLXlJNE5Na2k5RnZiWkR4aFZxR0ptcVAzZ0RQV1E4aUV4SDc2UUE5bG5HMDZhcFBkU1FOT2pHMXdKWkhTcU9CcDl3WFVsNDVkU0RfNHIwb0hpZERLX05hLVk0clJ1Z1ZCV2RkNzluY1d3bmhxTmJYeGRGclFrUk5PUXF1M3BOMlB6OWJpZw?oc=5"
+      ],
+      "contexto": "Gerando resumo Os investidores estrangeiros retiraram R$ 431,088 milhões da B3 na sessão de segunda-feira, 30. Naquele dia, o Ibovespa fechou em alta de 1,01%, aos 178.348,24 pontos, e o giro financeiro foi de R$ 33 bilhões."
     },
     {
       "brandId": "mycapital",

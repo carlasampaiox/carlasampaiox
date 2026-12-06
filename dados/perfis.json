@@ -1,6 +1,12 @@
 {
-  "falhas": {},
-  "geradoEm": "2026-12-05T17:55:27+00:00",
+  "falhas": {
+    "4nez93j2qfthdrtwl4ri:instagram": "https://www.instagram.com/myprofitweb/embed/ facebookexternalhi: número não encontrado; https://www.instagram.com/myprofitweb/embed/ Mozilla/5.0 (compa: número não encontrado; https://www.instagram.com/myprofitweb/embed/ Mozilla/5.0 (Windo: número não encontrado; https://www.instagram.com/myprofitwe",
+    "bs2fj7391bo4wovt5nrw:instagram": "https://www.instagram.com/grana.capital/embed/ facebookexternalhi: número não encontrado; https://www.instagram.com/grana.capital/embed/ Mozilla/5.0 (compa: número não encontrado; https://www.instagram.com/grana.capital/embed/ Mozilla/5.0 (Windo: número não encontrado; https://www.instagram.com/gran",
+    "c1:instagram": "https://www.instagram.com/kinvoapp/embed/ facebookexternalhi: número não encontrado; https://www.instagram.com/kinvoapp/embed/ Mozilla/5.0 (compa: número não encontrado; https://www.instagram.com/kinvoapp/embed/ Mozilla/5.0 (Windo: número não encontrado; https://www.instagram.com/kinvoapp/ facebooke",
+    "c2:instagram": "https://www.instagram.com/gorilainvest/embed/ facebookexternalhi: número não encontrado; https://www.instagram.com/gorilainvest/embed/ Mozilla/5.0 (compa: número não encontrado; https://www.instagram.com/gorilainvest/embed/ Mozilla/5.0 (Windo: número não encontrado; https://www.instagram.com/gorilai",
+    "c3:instagram": "https://www.instagram.com/investidor10br/embed/ facebookexternalhi: número não encontrado; https://www.instagram.com/investidor10br/embed/ Mozilla/5.0 (compa: número não encontrado; https://www.instagram.com/investidor10br/embed/ Mozilla/5.0 (Windo: número não encontrado; https://www.instagram.com/i"
+  },
+  "geradoEm": "2026-12-06T17:49:23+00:00",
   "perfis": {
     "4nez93j2qfthdrtwl4ri": {
       "instagram": {
@@ -11,13 +17,13 @@
       },
       "linkedin": {
         "aprox": false,
-        "em": "2026-12-05",
-        "n": 5406,
+        "em": "2026-12-06",
+        "n": 5407,
         "url": "https://www.linkedin.com/company/myprofitweb"
       },
       "youtube": {
         "aprox": true,
-        "em": "2026-12-05",
+        "em": "2026-12-06",
         "n": 9570,
         "url": "https://www.youtube.com/channel/UC9dVD0WmrrzyB7cez_IQtNQ"
       }
@@ -31,13 +37,13 @@
       },
       "linkedin": {
         "aprox": false,
-        "em": "2026-12-05",
-        "n": 47726,
+        "em": "2026-12-06",
+        "n": 47730,
         "url": "https://www.linkedin.com/company/grana-capital"
       },
       "youtube": {
         "aprox": true,
-        "em": "2026-12-05",
+        "em": "2026-12-06",
         "n": 122000,
         "url": "https://www.youtube.com/@grana.capital"
       }
@@ -51,13 +57,13 @@
       },
       "linkedin": {
         "aprox": false,
-        "em": "2026-12-05",
-        "n": 4846,
+        "em": "2026-12-06",
+        "n": 4847,
         "url": "https://www.linkedin.com/company/kinvoapp"
       },
       "youtube": {
         "aprox": true,
-        "em": "2026-12-05",
+        "em": "2026-12-06",
         "n": 5810,
         "url": "https://www.youtube.com/@kinvoapp"
       }
@@ -71,13 +77,13 @@
       },
       "linkedin": {
         "aprox": false,
-        "em": "2026-12-05",
-        "n": 22715,
+        "em": "2026-12-06",
+        "n": 22714,
         "url": "https://www.linkedin.com/company/gorila"
       },
       "youtube": {
         "aprox": true,
-        "em": "2026-12-05",
+        "em": "2026-12-06",
         "n": 2910,
         "url": "https://www.youtube.com/channel/UCYJiIU0DqDLiPcq8tWecjdw"
       }
@@ -91,14 +97,14 @@
       },
       "linkedin": {
         "aprox": false,
-        "em": "2026-12-05",
-        "n": 23760,
+        "em": "2026-12-06",
+        "n": 23762,
         "url": "https://www.linkedin.com/company/investidor10"
       },
       "youtube": {
         "aprox": true,
-        "em": "2026-12-05",
-        "n": 7950,
+        "em": "2026-12-06",
+        "n": 7960,
         "url": "https://www.youtube.com/channel/UCOcosY44MPuUsSMvAFrsAjQ"
       }
     }
