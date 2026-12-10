@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T21:18:43+00:00",
+  "geradoEm": "2026-12-10T00:00:38+00:00",
   "fonte": "coletor (GitHub Actions)",
   "itens": [
     {
@@ -16,8 +16,8 @@
         "title": "Investe na bolsa e trava na hora de fazer o imposto de renda? 🤯",
         "url": "https://www.youtube.com/watch?v=W9aDDVz5ieQ",
         "date": "2026-11-12",
-        "signal": "307.633 visualizações, 238 curtidas · 15,5x a mediana do canal · alcance possivelmente pago",
-        "summary": "Shorts publicado em 12/11, com 307.633 visualizações, 238 curtidas.",
+        "signal": "307.634 visualizações, 238 curtidas · 15,5x a mediana do canal · alcance possivelmente pago",
+        "summary": "Shorts publicado em 12/11, com 307.634 visualizações, 238 curtidas.",
         "origem": "coletor"
       }
     },
@@ -103,6 +103,27 @@
     },
     {
       "brandId": "mycapital",
+      "colecao": "compnews",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "kind": "noticia",
+        "competitorId": "c2",
+        "competitorName": "Gorila",
+        "title": "O fisiculturista brasileiro Josué Fabiano, conhecido como Gorila Albino, de 28 anos, sofreu um acidente vascular cerebral (AVC) e está internado em coma induzido. A informação foi divulgada nesta sexta-feira (4) pela família do atleta. Em comunicado, os fa",
+        "url": "https://www.instagram.com/reel/Dgid9NlSDTH/",
+        "source": "Instagram",
+        "date": "2026-12-04",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ULUtOb0owMTNvY01PYUR4cUFhdUl2R2VaRG1LelVwdXkzaTVtb2pvQ2Z3MHdwRkVoMVdQSmk3SklIRWpnenlKcl9MdGw5U0F5ejBWT0pn?oc=5"
+      ],
+      "contexto": "© 2026 Instagram from Meta"
+    },
+    {
+      "brandId": "mycapital",
       "colecao": "news",
       "arquivo": "",
       "mediaType": "",
@@ -145,6 +166,25 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
+        "title": "Ajuste fiscal: Cajado preserva renda rural de novo imposto, mas mantém tributação de LCAs e CRAs",
+        "url": "https://www.moneytimes.com.br/ajuste-fiscal-cajado-preserva-renda-rural-de-novo-imposto-mas-mantem-tributacao-de-lcas-e-cras/",
+        "source": "Money Times",
+        "date": "2026-12-09",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTEVqTHNLSDdCbU5xX3JtTGItcTE5YVF6ODhfQmNXZHgwSUxvbVBpNEhzdGRlb0RmdTJ1MGJIVFhTS0xJOEZhRHdaRWFKdEYySjBTOFN1bU90N0JPbGhzRVlaX3dlYm83YXI3RzhkdlpjOWVtRDRSRHB6OGZGMm1fams3bm93N0RtSjh5dXZWdUR3dFkwMi15cF9PUG9ZbFBQZU1rYlV5a1Bmd25nNjlyblpGNGNNZkVrZnBMTVpfMzB4eVk?oc=5"
+      ],
+      "contexto": "Ajuste fiscal: Cajado preserva renda rural de novo imposto, mas mantém tributação de LCAs e CRAs O relator do projeto de lei do ajuste fiscal, deputado Cláudio Cajado (PP-BA), retirou do texto a inclusão dos rendimentos da atividade rural de pessoas físicas na base de cálculo do imposto de renda mínimo para grandes contribuintes, atendendo a uma demanda do..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
         "title": "Governo prepara decreto para tributar investimentos hoje isentos de Imposto de Renda",
         "url": "https://guaiba.com.br/governo-prepara-decreto-para-tributar-investimentos-hoje-isentos-de-imposto-de-renda/",
         "source": "Rádio Guaíba",
@@ -164,18 +204,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Governo prepara imposto sobre investimentos antes isentos de IR",
-        "url": "https://www.tvguararapes.com.br/politica/2026/12/07/governo-prepara-imposto-sobre-investimentos-antes-isentos-de-ir.html",
-        "source": "TV Guararapes",
-        "date": "2026-12-07",
+        "title": "Relator de ajuste na Câmara vai poupar agro de imposto maior e fixar IR de 5% para LCI e LCA",
+        "url": "https://jornaldebrasilia.com.br/noticias/economia/relator-de-ajuste-na-camara-vai-poupar-agro-de-imposto-maior-e-fixar-ir-de-5-para-lci-e-lca/",
+        "source": "Jornal de Brasília",
+        "date": "2026-12-09",
         "tag": "IR",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLUpuVmhrbFpiaXdEZmJXaENRdDZCQUJDZlhCNmhQb0dIbzdxbFBrcGJFVXNfcWVoXzBrZ01WeU1BN2NFNGx0MnM3cEFIQjcxTWgtVGM1ME9uVTk5NDl6QS1pa3RuemtfR3kzVER6Y1l6bXplcFpBSm1IYmVqSXZEVWsxQ3o0ODVmckZVMk1Kd19zRlY4dU5hdHhfZFZ1LTNxdUpPQlMxRWJjLXo1N09ERW1EaHdIZ1p5VzFJUw?oc=5"
+        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY2J0S0JoTDMwVWRlNjdVU19lM1d5V0I4SDRweHFuRDRaSXRXTi1oYUxNU3FQd3BNdlNla0pPLVpXcThKNVVQZDJSZGtpNVRmSzNzazNLZkhtQUxmZjREaTJDN1RnUTY0akZrS0FMemJfYkNqTTFnY2lERGI2cXRXbXZ2c0dUaU5SZGVRNDBHY1V2M0llZWx3R0J5TFdfV1lka3FENnZxQXhLcGx4Sm1aNGpfbWZ3cWUydjhnUDEyUEttOWR4dFJrM0IwQi1PZVA1LUwydVpfcWpsUQ?oc=5"
       ],
-      "contexto": "Política Governo prepara imposto sobre investimentos antes isentos de IR Proposta prevê cobrança equivalente a 5% de Imposto de Renda sobre novas aplicações em títulos como LCI, LCA e debêntures incentivadas. O governo federal prepara um decreto para tributar investimentos que atualmente são isentos de Imposto de Renda, como as Letras de Crédito Imobiliário..."
+      "contexto": "FERNANDA BRIGATTI E RAPHAEL DI CUNTO FOLHAPRESS O relator do pacote de ajuste fiscal na Câmara, deputado federal Claudio Cajado (PP-BA), vai retirar de seu relatório a inclusão da renda rural no cálculo do imposto mínimo de 10%. O governo de Luiz Inácio Lula da Silva (PT) previa arrecadar R$ 6 bilhões com essa cobrança em 2027."
     },
     {
       "brandId": "mycapital",
@@ -183,37 +223,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Governo quer tributar LCI, LCA e demais títulos incentivados com IOF equivalente a 5% de IR",
-        "url": "https://www.moneytimes.com.br/governo-quer-tributar-lci-lca-e-demais-titulos-incentivados-com-iof-equivalente-a-5-de-ir-jcav/",
-        "source": "Money Times",
-        "date": "2026-12-07",
+        "title": "Governo prepara cobrança de IOF sobre LCI, LCA e outros investimentos atualmente isentos de Imposto de Renda",
+        "url": "https://ultimasnoticias.inf.br/noticia/governo-iof-lca-lci/",
+        "source": "Últimas Notícias",
+        "date": "2026-12-08",
         "tag": "IR",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUGdaOUlLWl96QTFFeFJNMS1OeTBOaE9Ld1BtaEJFaXY4eVN6SHVwWF9rc2M0M092cXZSUnBLVHNRS2F3NVZFY21mU1c3TjZkcXcxVV9FS0FQWFhoNTdfVlZaaHVfMVdFOVpROTB4X3JQUk9IY0hTYVdpeTlIeXRTTWpMZ3d4eGp0eENnMVVaZEZlcmpmclp3MFluSzFYdWEzRWJRbm9BQjdBQko0QTFLWmhRYzR1QWRQQy1LYlhTX3hia0U?oc=5"
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VRUdYSzFPdk9URjNySVdsUXVaYkYtV18zTTlVeFM1WXNuSDFTRWhYekRiNkxrSGI2bmNRRWhDUHJCM2pmTXlGZks1VTRudnM5ZS1yRXZvdkV0RDVsdjk1NFZLRTNjWHFIdmRV?oc=5"
       ],
-      "contexto": "Governo quer tributar LCI, LCA e demais títulos incentivados com IOF equivalente a 5% de IR O governo do presidente Luiz Inácio Lula da Silva voltou à carga contra a isenção tributária dos investimentos de renda fixa. Desta vez, a equipe econômica pretende utilizar o Imposto sobre Operações Financeiras (IOF) para estabelecer uma cobrança equivalente a 5% de..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "IR de ETF: o que muda na B3, em BDR e no exterior",
-        "url": "https://investnews.com.br/web-stories/imposto-de-renda-de-etf-o-que-muda-na-b3-em-bdr-e-no-exterior/",
-        "source": "InvestNews",
-        "date": "2026-12-07",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdlVkWXdOZWlScjNZUkxnSW5md2xGZmVlbm5EMkdOdmpHU3BtZmhSakJydERvS0lDYlJtN3M0MG1VdUhRUE15VDNjak9JNnRscnJnZWM4c1FEX2tpU0NDd3lmeXF1T1NSOXZ0d1RKWU1PUk1XV2FWcXlJNklXY21hZVhhbHl2N1VNTllEN1p1cmY5ejREYm1NT1NzMUsxaHVvb2fSAaIBQVVfeXFMT3ZVZFl3TmVpUnIzWVJMZ0luZndsRmZlZW5uRDJHTnZqR1NwbWZoUmpCcnREb0tJQ2JSbTdzNDBtVXVIUVBNeVQzY2pPSTZ0bHJyZ2VjOHNRRF9raVNDQ3d5ZnlxdU9TUjl2dHdUSllNT1JNV1dhVnF5STZJV2NtYWVYYWx5djdVTU5ZRDdadXJmOXo0RGJtTU9TczFLMWh1b29n?oc=5"
-      ],
-      "contexto": "O investidor pode comprar ETFs listados na B3, BDRs de ETFs estrangeiros ou fundos direto no exterior. Em cada caso, mudam a alíquota do IR, o momento de pagar e a regra dos dividendos."
+      "contexto": "O governo federal pretende instituir a cobrança do Imposto sobre Operações Financeiras (IOF) sobre títulos de investimento que atualmente são isentos de Imposto de Renda da Pessoa Física (IRPF), como Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA), Certificados de Recebíveis Imobiliários (CRI), Certificados de Recebíveis do..."
     },
     {
       "brandId": "mycapital",
@@ -240,6 +261,59 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
+        "title": "Receita Federal prorroga prazo da consulta pública sobre a regulamentação da tributação das altas rendas e dos lucros e dividendos",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
+        "source": "Governo Federal",
+        "date": "2026-12-08",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOdXotZnZjeTZJTW0ybThLemE4Q00tZzlQUEVyRXQwWGZVS2VDRTBPaWFMNUpISmJkYVlON1hLNWpMYmROdHJULXZZZ3FCVjhVT0FUenZiR2dvTU1xT3BGSlR0aDdOb2s2MkFjSFFZNzZIdzFFREpmSmVHNWh0a1ExTjhacHlVYmo3RTFDUUhBTGd5QWl2a1NzVUJ1TDBQcjBITFA3NzM1ZE9TUHAyTzFETklneEljZDczN1ZQemZzSVV1YXBKYUxqX3J4eFhXSVU5Q2IyM2RGd0t2OFVpZUJXYVFrMUdHYlJkRHVPVllMWF9VX3o0Z0sySG5QbXhRdnpBc1pEV1AzVGl1R1JRcWozSjh4UGRYNmZVdmx4TjFSeFJsdkZWQlFSZklR?oc=5"
+      ],
+      "contexto": "Notícias Institucional Receita Federal prorroga prazo da consulta pública sobre a regulamentação da tributação das altas rendas e dos lucros e dividendos A Secretaria Especial da Receita Federal do Brasil informa a prorrogação do prazo para o envio de contribuições à consulta pública sobre a minuta de Instrução Normativa que regulamenta a tributação mínima..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Nova tributação da alta renda exige revisão de investimentos e dividendos ainda em 2026",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdlM2T3dxczFYS2NKVmR0b19VbGtsanZwRzhRU2NmYm40T2xTbEhqcW9qWkhrU1BscnV2dEV2SDh4VGNuM2xOQWx4SmlDOWpwd3I1V3ozU2FjVGloQWVsZmJzbnFudXVTX2xKLTVzRmlxdzM4THd4dmMzQ0MwZHQ0NkhRVVVLUkhka2NXV0xQTFRsNFU2LS1aSEg0SncwcWdma1QyN0ZreUFxbTFTRGV0TWViYUZmbTNjMW43dW8xRnJjSktLVG5nUEotdVNydUJBT0kw?oc=5",
+        "source": "Fator Brasil",
+        "date": "2026-12-09",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      }
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "FPA contesta pacote fiscal e foca tributação de LCAs",
+        "url": "https://www.spacemoney.com.br/politica/fpa-pacote-fiscal-lcas/",
+        "source": "SpaceMoney",
+        "date": "2026-12-08",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5QjB1ZGpzZ0ZvYVNqWlFURWY0eFctbVFiM004TXFWUW9ZNlpXY0dCNU9tbjNqSkpXSkxaemczVEVkR1JEN2VyYXozV0xpQXoxZ19uRE51UUVqc0hFRGgtNk85SEYyNFNqYm1MdDdoUQ?oc=5"
+      ],
+      "contexto": "POLÍTICA AGRÍCOLA FPA contesta pacote fiscal e foca tributação de LCAs FPA reage a medidas fiscais que afetam LCAs, IR rural e caixa de agroindústrias A Frente Parlamentar da Agropecuária (FPA) declarou, no dia 8, oposição ao pacote fiscal que o governo federal apresentou no dia 7. A bancada afirma que as medidas pressionam o custeio da produção, mudam a..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
         "title": "PETR4, SUZB3 e mais 2 ações pagam proventos essa semana",
         "url": "https://melhorinvestimento.net/noticias/dividendos-da-semana-petrobras-suzano-rd-saude-mitre",
         "source": "melhorinvestimento.net",
@@ -259,75 +333,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "IR mínimo e dividendos: o que ainda é minuta na consulta que fecha em 9/12",
-        "url": "https://www.contabeis.com.br/noticias/81589/ir-minimo-e-dividendos-o-que-ainda-e-minuta-na-consulta-que-fecha-em-9-12/",
-        "source": "Portal Contabeis",
-        "date": "2026-12-08",
+        "title": "Imposto sobre dividendos: prazo é ampliado e há mais tempo para contribuições",
+        "url": "https://jornalcontabil.com.br/noticia/imposto-sobre-dividendos-prazo-e-ampliado-e-ha-mais-tempo-para-contribuicoes/",
+        "source": "Jornal Contábil",
+        "date": "2026-12-09",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWWNWQ1JMMjZxZW9qaTVWYlBQUkJiTGI1MnhZTTk4NW9JVEJMcHd3NVZVWmN1S2h0Vk1STE9PVEItU0xVOWpKYy1OXzgyeHZvaTNCVDR5YTZKR21IWDVDUFlxbHd2QlNNZE9jNDBOMi1qYmh3UVBQbzdNdWFXWnhqZjVOakMtYTNnbnRWazFVZi1Cc05rM0VRN0hqX0VzZGUwdGJUcHBvZHRZRDFMbUxGMlFkQ3R2Njg0UlE?oc=5"
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYTlRX0t6OEN2YU9iRE1YblZ5WjNhS3JmUTcxb0tzSUdTOHowY1ZhRk1XUjRZY3FOOWlvbVRHSXI5a3pxTmdHVDVUWXRpUm5OaEM0OXY1b2tQdXo3WEtBYTl2T1VodlRTZVVNNkdubV8yWlpqanJJSThqbkIzNXNPb0ktZHF4N1g3cGhZQ2xfT1N6QjdoZ1F2ODVldGpUYkdtenhsTExzeVRNYWU3S3hrWFNvT09qUdIBuwFBVV95cUxNcDJwZmFqc19KVmpIT2x2WjhWWWQ2QzhJT3Q1M2FxQmR1OGhucEJDeHV5aFI5ZVJiY1FsZ1ZhS3RhM0N3eEJzVTVfZG1US1dKZTNvVHlRQUQ1My1DdXJIRHk4ckctRzJBcXE5TnBac2JxNEJ3c2dzelZwdnBJb25LSExBWU5wb0M0OWd6R2hrU3Z3NzM4ZFFiMlN3bTdhLUxfNU1zMV9Ea0ZpbUNwem5nV3E4LXhBa1MtVURN?oc=5"
       ],
-      "contexto": "A Receita Federal recebe até esta quarta-feira (9) contribuições à minuta que regulamenta o IR mínimo das altas rendas e a tributação de lucros e dividendos. Para quem fecha a contabilidade de 2026, dois pontos merecem atenção: o texto propõe que o ato societário discrimine de qual exercício veio o lucro distribuído e que a empresa informe ao beneficiário..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Receita recebe sugestões sobre IR nos dividendos",
-        "url": "https://valor.globo.com/legislacao/noticia/2026/12/08/receita-recebe-sugestoes-sobre-ir-nos-dividendos.ghtml",
-        "source": "Valor Econômico",
-        "date": "2026-12-08",
-        "tag": "Dividendos",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbDY1V1pIcFh3T0FCUVFkRklIX3dCYVJwbXhKblNIZFFPN3VZZzQySFh0dXpURXE2XzgyTmV6MTc3VlFFQXV3TjJ3ZDR5MGFTOGNhVnZCUEZyenBwd1BJRU9VUy1hWENqWlpMNnlzaTdyZ2N2M0daRVhLWXZhZUNTZktnLU9odTR4UzRKWGppQlc2YkNoMExfcTY3UkhRTHc2bDI1bTk4eUNnMHRw0gG7AUFVX3lxTFBNS19PeEV1RTdSck9NTlRZQkJERHpzUU9ibUdtM0RHSlVuTnRXbjN3aUxNaXVnMjdnelFSVzBCMGNTRE1VbkJyVTRaSmhMZ2RLcVRrZ0dQTFZjTmxTbG1wbzFScHpPeGZwa25Zb1p0b205dGJjNmpDdjlQMVFPdy1kZFhSa1k4M2prWUhKc0VJTTAtNjVhZk1VWVBhTzNTRU42MFZ2R0hiQzRmSEM0WnZJNldreTBueU5yZGM?oc=5"
-      ],
-      "contexto": "Receita recebe sugestões sobre IR nos dividendos Prazo para contribuintes se manifestarem na consulta pública termina nesta quarta-feira Contribuintes podem, até amanhã, participar da consulta pública aberta pela Receita Federal para a regulamentação da incidência de Imposto de Renda sobre lucros e dividendos distribuídos a beneficiários no país e no..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Novos projetos de lei propõe tributação de dividendos",
-        "url": "https://folhadecuritiba.com.br/novos-projetos-de-lei-propoe-tributacao-de-dividendos/",
-        "source": "Folha de Curitiba",
-        "date": "2026-12-08",
-        "tag": "Dividendos",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMkdYbmdCdE9LZ3E1YXM1dVhxQ04xaXNhNWFHM3o3YkMzelIxc3QzaTg5dHhUd0tpMEtHZm5hQkVXZXo1M3JjRU9Hc1UzY29hTUMzdDJIYVlUOVpFUHFlUVd3WV9Sc01hWXdzc2NUSXRRZHNZRTBNNDYwRTFXMWJqY3o0Mk14MjRIN2F1eVNn?oc=5"
-      ],
-      "contexto": "Destaques Novos projetos de lei propõe tributação de dividendos Por Marina Di Nardo Silva Em mais um fim de ano, a tributação de dividendos volta ao centro do debate legislativo. Menos de um ano após a aprovação da Lei nº 15.270/2025, que instituiu a retenção de 10% de Imposto de Renda sobre os dividendos pagos em valores acima de R$ 50 mil mensais, dois..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Os impactos da reforma tributária nas holdings imobiliárias e no setor de locações",
-        "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/os-impactos-da-reforma-tributaria-nas-holdings-imobiliarias-e-no-setor-de-locacoes",
-        "source": "JOTA Info",
-        "date": "2026-12-07",
-        "tag": "Dividendos",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQjdkeHVKQUFlNG1vVnlUZ3FrbVE3cndNTnl1aVpKMkVLYWhSNEN1b090aDZ6VlAzUm9iT2pOQ1J3YzdJRmVmb0xVaEkwVU9LVUZtcW94YzJHc05SSVhHQzg5QVVBaFVTZ09MTFNRZHVHZENQd2lqS25qcWI4eXFxaWpQeE1kTmVDZmJsMWFfTmRleWRwOGVGMlNuYks2dlRMbjNxQW5ISE9XV2dFQU1wSGpPOVF5NWpyYXRiQTUtNEFmNUJVWjI5Yk5qU1FmVG0tYW1zdE9Na3F6Zw?oc=5"
-      ],
-      "contexto": "InícioCoberturas EspeciaisPulso da Reforma Novas regras Os impactos da reforma tributária nas holdings imobiliárias e no setor de locações Análise deverá considerar patrimônio, operações, aproveitamento de créditos e necessidade de distribuição de lucros ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌"
+      "contexto": "Imposto de Renda Imposto sobre dividendos: prazo é ampliado e há mais tempo para contribuições Contadores, empresários e investidores podem enviar sugestões até domingo (13) sobre as regras de tributação das altas rendas e da distribuição de lucros e dividendos A Receita Federal prorrogou até domingo (13 de dezembro) o prazo para receber contribuições sobre..."
     },
     {
       "brandId": "mycapital",
@@ -372,18 +389,55 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Reforma Tributária: Receita publica regras cobradas pelas empresas para o início do novo regime de impostos, em 2027. Entenda",
-        "url": "https://oglobo.globo.com/economia/noticia/2026/12/02/reforma-tributaria-receita-publica-novo-regulamento-do-cbs-lista-do-ipi-e-programa-de-conformidade.ghtml",
-        "source": "O GLOBO",
-        "date": "2026-12-02",
+        "title": "A renda proveniente do aluguel de imóveis de até 1 bilhão de VND é isenta de impostos, com prazo de notificação até 31 de janeiro de 2027.",
+        "url": "https://www.vietnam.vn/pt/cho-thue-bat-dong-san-doanh-thu-tu-1-ty-dong-tro-xuong-khong-phai-nop-thue-han-thong-bao-truoc-ngay-31-1-2027",
+        "source": "Vietnam.vn",
+        "date": "2026-12-09",
         "tag": "Declaração",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZUJrMXM4eHpZUUdyMjVmcmY4ZTNwT2F4Smx3bnBUNHZTMGhPMW83R3NhM0JadHZvTkE5WDlWNlB4dTBxZkY5NEtiUVh4WUJaYzhmVFpyVFlXLTU3MUNPRU5VUUZnVE5iOHgtUXI1VFBCNm9kZm1RLUJ0MXFEZXJkYXF6ekNHbkhKRC1YVXNFdkxTbmphaVZGTUlPbEQyRU5nTzFFVFNQT095Y2FPV3BXb09CaU5vVDVZSjRXQ3gxSWg5bzN4VmM5NEc2cS02U1UyYzUwa0ZKcExfV3oyZ0lsemI2Y2JqMmRid1lxZmpn0gH8AUFVX3lxTE9JSVdPZi1jVF85ZUR3cWVTbDAxUkVseFVoSkV5elBwaFM5ei1UYzRGdm9XUngybVBmY0NOMkY5akVOLTJzMzlKZVhMWm9wdWxOc0JBcElOZjhKZWM5TW83NE9MY0ZUbndPV0ZRcUxnUmNHdzdOWVpXaGYzV2c5ZWdvNVNxN1JsLTNMa3VtMVJwUWZfT2lPUVYxWXozN3ZmR1VsWlZXOHdUeWRCQ1ZqV2ZhUlp4R051RWJnUVRUMXJyNDVIT01vZUI0ZEIxNm9hYk1tLTVwLThwX0pfempObHRNSjk3dlROUlJqQ2NMdXV3WHhhcWY2T284UVdpYw?oc=5"
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeHhXS1lSTnFFVDVRaWhNTDZXdlNNaUluT2ItQ21uY1lBaUtZN3Q3Rzg4dUdxeHgwNVpBSWZqS3NmYkdLZ1k2NmRJZm9DVVIwTDUzckFkTHZ6YzB3V2pkb1QxSmdrNnAzeEQyWURhSkdzY1pBXzc0T0QzR0hXUzhUbW91ZThFWTBPZGxMWUFYa1BxRE9hLWJvMDZESTQyWFhSQVl1UWNFTmpMY3BNN0tTRFhmY096QWpWSDJuTEtuVXJmMEhzdW93X1B6TWlCbVRQ?oc=5"
       ],
-      "contexto": "Reforma Tributária: Receita publica regras cobradas pelas empresas para o início do novo regime de impostos, em 2027. Entenda Documentos eram aguardados pelo setor produtivo para iniciar transição em 2027."
+      "contexto": "Consolide a receita por ano civil e reporte através do Formulário 01/TKN-CNKD. A renda proveniente do aluguel de imóveis de até 1 bilhão de VND é isenta de impostos, com prazo de notificação até 31 de janeiro de 2027."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Receita Federal alerta que adiamento da reforma tributária pode gerar perda de R$ 65,5 bilhões",
+        "url": "https://boca.com.br/economia/receita-federal-adverte-perda-reforma-tributaria",
+        "source": "boca.com.br",
+        "date": "2026-12-09",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM2RudmZET0RjSS03VjNoOG1MXzFaazVXbGFmNzlSNENkelVOS01HUGkyUnZ5ZUVUdjRrQjRsWXFQeXl6dXpsUnNjVDFPYmZDNGF1ckpiS2UwWUxqaEdJSVoyeWszeG9vWjR3RzJZTVVpUy1SUFhjUDhLelB4ejR1QjB5Zw?oc=5"
+      ]
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Imposto de Renda mínimo pode atingir doações e elevar custo do planejamento sucessório",
+        "url": "https://gazetamercantil.com/imposto-de-renda-minimo-doacoes-planejamento-sucessorio",
+        "source": "Gazeta Mercantil",
+        "date": "2026-12-09",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORGNpWTk3aG5xWUpXeGotOF84aFl3d3llX180U3BZcVIwWDNYaTR2bUI5Y0VSYmdYbXhza0YwUThyczVHNTBjSi15SFlLemhVNWR1Z3p4YXhyYW9DWUtDLW03d25Nbm1HN0JQbmJEUU1RUnk4ZTIxR01JTTRGeHp4REpjN0h0a0JYLVhZ?oc=5"
+      ],
+      "contexto": "A regulamentação do Imposto de Renda mínimo das altas rendas abriu uma nova frente de preocupação para famílias, empresários e gestores de grandes patrimônios. A minuta de instrução normativa apresentada pela Receita Federal admite a exclusão de determinadas modalidades de doação da base de cálculo do tributo, mas não estende expressamente esse tratamento a..."
     },
     {
       "brandId": "mycapital",
@@ -410,43 +464,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Doações de Natal: recibo de entidade beneficente garante desconto no Imposto de Renda?",
-        "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/07/doacoes-de-natal-recibo-de-entidade-beneficente-garante-desconto-no-imposto-de-renda.html",
-        "source": "Contadores.cnt.br",
-        "date": "2026-12-07",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdElKZHhzaWFvTm93elFOQ0IyQTJKempTSHU1TkJGNENJVGtEYm9mdU9PaVJ3YUZDaEMyc0QxSXhMTG9wa1ZfcFlPZ01rd0xLS0hMdDIwTzJCQmhDZG5wdjZnajkyNnRZVTlvbmhrbU04UmRXRW1YZ2ZsQTdPSEg5VWRuOW56eTZiT2l0T0MyeXZEZjAzQjJxQzBXaXMwMDNJWVdvaWhQVFhNZ2hfWmFId2dEQTFxUFE5OWx5Nmg5a0pXLVRmMmdqT1loaW9pUHFodDNjS1JXbGxLVWlPV0NnbzNB?oc=5"
-      ]
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Reforma tributária 2027: veja mudanças em notas fiscais e créditos",
-        "url": "https://istoedinheiro.com.br/reforma-tributaria-2027-notas-fiscais-creditos-cbs-ibs",
-        "source": "ISTOÉ DINHEIRO",
-        "date": "2026-12-03",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWnJvZ2dORDN5ZHVHT1VnUGxJUnpJTTNGeWVKM015RTlyOFdpeWhFNXlRY0NzT2R1VWFKakt2amFnbGJVMnVxai1obTY2TnR6UFRhY1lYN0lOSVp3RTA1VjRTcFk1aE9CUlNzZ3dmeDhxTF9JYkoxSFZYVUl0SzNaa3VTbFY4ZEdFdktr?oc=5"
-      ],
-      "contexto": "03/12/2026 - 10:15 As regras de notas fiscais e créditos tributários da CBS e do IBS foram atualizadas na preparação para a reforma tributária em 2027. Parte das mudanças já produz efeitos desde a publicação, em 2 de dezembro de 2026."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "B3 passa a aceitar FIIs como garantia em operações a partir desta segunda-feira, 11",
         "url": "https://www.nordinvestimentos.com.br/blog/fiis-como-garantia/",
         "source": "Nord Investimentos",
@@ -466,17 +483,37 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Dólar sobe e Ibovespa cai após novo pacote fiscal",
-        "url": "https://seucreditodigital.com.br/dolar-sobe-ibovespa-cai-pacote-fiscal/",
-        "source": "Seu Crédito Digital",
-        "date": "2026-12-08",
+        "title": "Professor Mira: IOF na LCI e LCA; entenda como a pressa pode custar mais que o imposto",
+        "url": "https://borainvestir.b3.com.br/colunistas/professor-mira/iof-na-lci-e-lca-entenda-como-a-pressa-pode-custar-mais-que-o-imposto/",
+        "source": "Bora Investir B3",
+        "date": "2026-12-09",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zS1RaMXVOMVlnXzFyMy1fTXEwU0RZaU5pOG8xdmhHd1lBTXFnWkx5QUJOc0dLZVpWY3Iyc084NThjNTBacHpZMzNsRTVYRl9QMTY2Z0FFcGs4dU5QQUhfSzl4enJldEVnMjJaWnFBZXlpWTRDTnc2Z2tydw?oc=5"
-      ]
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdW9Xb1NDVlh3djUxdW5FckhWSEZpQXVIeFNLZjltdl9aMXZrWnllQ2dTTkk1cnJ0WEM5RmcwYWFHWmZIbGk5ZkFacXF2NnNiUC1SR1M5bklMOEtyOG1USXlpRUwtNF9SeExSRGUxQmIzQmlTTW9YekF3Y0xkajdaeHdBb3Jta3dYbXk0VTNRS3VhR1dRVUFXSk5tRGtaQzdvUU9QWFZ3V25qODM5QXdfVmdLdzlkS1VuX0VWVVBSR2xTc2wwMVE?oc=5"
+      ],
+      "contexto": "LCI, LCA e LC Professor Mira: IOF na LCI e LCA; entenda como a pressa pode custar mais que o imposto O ministro da Fazenda, Dario Durigan, anunciou um IOF com peso equivalente a 5% de IR sobre a LCI, LCA e outros papéis incentivados Professor Mira Investidor profissional, Analista CNPI-T (Apimec), mestrando em Economia, com MBAs em Gestão de Investimentos,..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Agência de Comunicação - Opções flexíveis da bolsa passam a aceitar FII como referência? Passam, e a ID CTVM explica o que isso pede do registro",
+        "url": "https://bluestudio.estadao.com.br/agencia-de-comunicacao/saftec-digital/opcoes-flexiveis-da-bolsa-passam-a-aceitar-fii-como-referencia-passam-e-a-id-ctvm-explica-o-que-isso-pede-do-registro/",
+        "source": "Estadão Blue Studio",
+        "date": "2026-12-09",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMimgJBVV95cUxPTl9wR3EwalpOczhfczVaWnJwNkQ3UnpSQkNxSl9POVd4YXVHQzhScy1aTV91MlE5YlJ0SnlBcXBrLXVKaF8tTVlwRlo1SmFXc2w5WnJwc0tudVpCRndIc2lIdkhZU0MxRkV6VTRGQ29vM3pncnJhT1NrM3doUWZuQV92c01RZXJvTF9fNkw0RWZieTk5dDBGWlY3dDJUTzZFNE9PcmJjX0taSkFadFRrS19YLTRweU85UUlJc0RVS3RadWFPeF90NmNaT19JQjVaeW1YR0hhaFQzdktOODNrSEFUZEwzWjRiZkdCSE9HRlk5T3pqVUNUMlY2VHgyNHBhUEZEc01YWjZjeDFMMzhyTHdEYzlKYlVEeFE?oc=5"
+      ],
+      "contexto": "Opções flexíveis da bolsa passam a aceitar FII como referência? Passam, e a ID CTVM explica o que isso pede do registro AGÊNCIA DE COMUNICAÇÃO Conteúdo de responsabilidade da empresa 9 de dezembro de 2026 Novo módulo de opções flexíveis sem contraparte central inclui a classe “Fundos”, e a ID CTVM avalia o efeito sobre escrituração e custódia de cotas de..."
     },
     {
       "brandId": "mycapital",
@@ -503,37 +540,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Melhores ações para investir hoje",
-        "url": "https://br.investing.com/academy/stocks/melhores-acoes-para-investir/",
-        "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-        "date": "2026-12-03",
+        "title": "Voto a distância da B3 chega aos cotistas de ETFs em 15/12",
+        "url": "https://www.letsmoney.com.br/noticias/b3-voto-distancia-assembleias-etfs/",
+        "source": "Let's Money",
+        "date": "2026-12-09",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PWHBHemlLTnVYQkUwdDZIZG5UR0ItR3NQWm9VM3V0WC1Da1dwZVVtbTVidGR1VXZpMEZnUEhETkN0VXVfQzRBWUZkODg1M2dpMkRtTWs4bldZVlFRc2FWaFJCLTVsaXoxYko5M0stS3JoVVdNektxMg?oc=5"
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tbDdPYS00ZTQ2ZlVXSUpGS2tKVTcxaGpVcTQyVTR4VDJmSDg4MVZHa25aQjAyVE9WbjJfRjdGaE5COHF0bjJtZTJpTHZRS3Z2TXQwQXhNWlJSRHBfb3c3bzMtOXVKcV9oVWstTTA3UTFiM2ZLQ3B1Y2N2OXo2Zw?oc=5"
       ],
-      "contexto": "Neste artigo, analisamos as melhores ações para investir em 2026 no Brasil. Esta recomendação é baseada em avaliações de diversos parâmetros e filtros usados na ferramenta financeira avançada do InvestingPro."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Investidores estrangeiros retiram R$ 8,9 bilhões da Bolsa em novembro; veja o saldo de 2026",
-        "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/investidores-estrangeiros-retiram-r-89-bilhoes-da-bolsa-em-novembro-veja-o-saldo-de-2026/",
-        "source": "Estadão",
-        "date": "2026-12-02",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQVdETEJFRzhINjNERG1HSWpReERmTjJFeHZIeE9oOGtvU0Z3VjZHRkpQY1BrYzhFLTZHUmJnZHo5LXpUV0xrYWlDUjJKWWFTamhKaXVXMW5HVVVFV1Q2VmNwLVFOc1o4bllIcUpyTlRrbDRGR284WFdKVVg3WjdXWkZJekdZTTZoclRSZFhGYi1RYS1ScGU2TWpKTnZiYnJwREhaMDBfelhyQjhZb2NmaFNzVXRDT3haVjFRNkd5LXpSNzJURWRnQS15bVRUSmZJVlpPU3ZLNnhIdmhvZDJpNtIB5gFBVV95cUxNYzdjWW9GMVVBYUI0cnV2QVBEUHUxSUtiZFhSYnQwRTgtbUFSckxMTTFhV19mZUZaMlR6Y0xBX1pHYmU1NElzT2FkQ0ltbHBPelhFV3BFNHBORVVZNG9RRk1jLXlJNE5Na2k5RnZiWkR4aFZxR0ptcVAzZ0RQV1E4aUV4SDc2UUE5bG5HMDZhcFBkU1FOT2pHMXdKWkhTcU9CcDl3WFVsNDVkU0RfNHIwb0hpZERLX05hLVk0clJ1Z1ZCV2RkNzluY1d3bmhxTmJYeGRGclFrUk5PUXF1M3BOMlB6OWJpZw?oc=5"
-      ],
-      "contexto": "Gerando resumo Os investidores estrangeiros retiraram R$ 431,088 milhões da B3 na sessão de segunda-feira, 30. Naquele dia, o Ibovespa fechou em alta de 1,01%, aos 178.348,24 pontos, e o giro financeiro foi de R$ 33 bilhões."
+      "contexto": "Voto a distância da B3 chega aos cotistas de ETFs em 15/12 De janeiro a outubro de 2026, a Área do Investidor da B3 coletou 100.487 votos em assembleias, 58% do total. Em 15/12, o voto chega aos cotistas de ETFs."
     }
   ],
   "avisos": [
