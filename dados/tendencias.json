@@ -3,50 +3,357 @@
   "periodo": "today 1-m",
   "termos": [
     {
+      "termo": "imposto de renda",
+      "subindo": [
+        {
+          "busca": "lula declarou o triplex no imposto de renda",
+          "valor": "+2,650%"
+        },
+        {
+          "busca": "lula declarou triplex no imposto de renda",
+          "valor": "+950%"
+        },
+        {
+          "busca": "tabela imposto de renda 2027",
+          "valor": "+130%"
+        },
+        {
+          "busca": "imposto de renda 2027",
+          "valor": "+110%"
+        },
+        {
+          "busca": "declaração de imposto de renda 2027",
+          "valor": "+100%"
+        },
+        {
+          "busca": "lci e lca tem imposto de renda",
+          "valor": "+60%"
+        },
+        {
+          "busca": "pgbl imposto de renda",
+          "valor": "+50%"
+        }
+      ],
+      "top": [
+        {
+          "busca": "imposto de renda 2026",
+          "valor": 100
+        },
+        {
+          "busca": "declaração de imposto de renda",
+          "valor": 79
+        },
+        {
+          "busca": "declaração imposto de renda",
+          "valor": 77
+        },
+        {
+          "busca": "meu imposto de renda",
+          "valor": 72
+        },
+        {
+          "busca": "declarar imposto de renda",
+          "valor": 55
+        },
+        {
+          "busca": "imposto de renda restituição",
+          "valor": 55
+        },
+        {
+          "busca": "restituição de imposto de renda",
+          "valor": 55
+        },
+        {
+          "busca": "isenção de imposto de renda",
+          "valor": 40
+        }
+      ],
+      "interesse": [
+        {
+          "data": "2026-12-04T00:00:00+00:00",
+          "valor": 65
+        },
+        {
+          "data": "2026-12-05T00:00:00+00:00",
+          "valor": 39
+        },
+        {
+          "data": "2026-12-06T00:00:00+00:00",
+          "valor": 34
+        },
+        {
+          "data": "2026-12-07T00:00:00+00:00",
+          "valor": 68
+        },
+        {
+          "data": "2026-12-08T00:00:00+00:00",
+          "valor": 69
+        },
+        {
+          "data": "2026-12-09T00:00:00+00:00",
+          "valor": 67
+        },
+        {
+          "data": "2026-12-10T00:00:00+00:00",
+          "valor": 71
+        },
+        {
+          "data": "2026-12-11T00:00:00+00:00",
+          "valor": 45
+        }
+      ]
+    },
+    {
+      "termo": "darf",
+      "subindo": [
+        {
+          "busca": "2 via darf imposto de renda",
+          "valor": "Breakout"
+        },
+        {
+          "busca": "darf 6912",
+          "valor": "Breakout"
+        },
+        {
+          "busca": "darf online sicalc",
+          "valor": "Breakout"
+        },
+        {
+          "busca": "emitir darf para pagamento de tributos federais",
+          "valor": "Breakout"
+        },
+        {
+          "busca": "emissão de darf pessoa física",
+          "valor": "+4,600%"
+        },
+        {
+          "busca": "darf 6015",
+          "valor": "+250%"
+        },
+        {
+          "busca": "www.patrimoniodetodos.gov.br darf",
+          "valor": "+170%"
+        },
+        {
+          "busca": "darf 5952",
+          "valor": "+110%"
+        }
+      ],
+      "top": [
+        {
+          "busca": "pagar darf",
+          "valor": 100
+        },
+        {
+          "busca": "emitir darf",
+          "valor": 92
+        },
+        {
+          "busca": "darf imposto de renda",
+          "valor": 76
+        },
+        {
+          "busca": "pagamento darf",
+          "valor": 68
+        },
+        {
+          "busca": "darf receita federal",
+          "valor": 64
+        },
+        {
+          "busca": "darf mei",
+          "valor": 50
+        },
+        {
+          "busca": "darf inss",
+          "valor": 46
+        },
+        {
+          "busca": "gerar darf",
+          "valor": 46
+        }
+      ],
+      "interesse": [
+        {
+          "data": "2026-12-04T00:00:00+00:00",
+          "valor": 38
+        },
+        {
+          "data": "2026-12-05T00:00:00+00:00",
+          "valor": 13
+        },
+        {
+          "data": "2026-12-06T00:00:00+00:00",
+          "valor": 10
+        },
+        {
+          "data": "2026-12-07T00:00:00+00:00",
+          "valor": 38
+        },
+        {
+          "data": "2026-12-08T00:00:00+00:00",
+          "valor": 37
+        },
+        {
+          "data": "2026-12-09T00:00:00+00:00",
+          "valor": 37
+        },
+        {
+          "data": "2026-12-10T00:00:00+00:00",
+          "valor": 38
+        },
+        {
+          "data": "2026-12-11T00:00:00+00:00",
+          "valor": 14
+        }
+      ]
+    },
+    {
+      "termo": "dividendos",
+      "subindo": [
+        {
+          "busca": "taxar dividendos",
+          "valor": "Breakout"
+        },
+        {
+          "busca": "petrobras dividendos extraordinários",
+          "valor": "Breakout"
+        },
+        {
+          "busca": "governo taxar dividendos",
+          "valor": "+400%"
+        },
+        {
+          "busca": "taxação de dividendos",
+          "valor": "+300%"
+        },
+        {
+          "busca": "ivvb11 paga dividendos",
+          "valor": "+100%"
+        },
+        {
+          "busca": "tributação de dividendos",
+          "valor": "+80%"
+        },
+        {
+          "busca": "lucros e dividendos",
+          "valor": "+70%"
+        },
+        {
+          "busca": "imposto sobre dividendos",
+          "valor": "+60%"
+        }
+      ],
+      "top": [
+        {
+          "busca": "petrobras",
+          "valor": 100
+        },
+        {
+          "busca": "dividendos petrobras",
+          "valor": 100
+        },
+        {
+          "busca": "lucros e dividendos",
+          "valor": 89
+        },
+        {
+          "busca": "dividendos petr4",
+          "valor": 88
+        },
+        {
+          "busca": "petr4",
+          "valor": 88
+        },
+        {
+          "busca": "o que é dividendos",
+          "valor": 85
+        },
+        {
+          "busca": "dividendos mxrf11",
+          "valor": 80
+        },
+        {
+          "busca": "mxrf11",
+          "valor": 80
+        }
+      ],
+      "interesse": [
+        {
+          "data": "2026-12-04T00:00:00+00:00",
+          "valor": 63
+        },
+        {
+          "data": "2026-12-05T00:00:00+00:00",
+          "valor": 41
+        },
+        {
+          "data": "2026-12-06T00:00:00+00:00",
+          "valor": 38
+        },
+        {
+          "data": "2026-12-07T00:00:00+00:00",
+          "valor": 66
+        },
+        {
+          "data": "2026-12-08T00:00:00+00:00",
+          "valor": 70
+        },
+        {
+          "data": "2026-12-09T00:00:00+00:00",
+          "valor": 63
+        },
+        {
+          "data": "2026-12-10T00:00:00+00:00",
+          "valor": 60
+        },
+        {
+          "data": "2026-12-11T00:00:00+00:00",
+          "valor": 50
+        }
+      ]
+    },
+    {
       "termo": "ir ações",
       "subindo": [],
       "top": [],
       "interesse": [
         {
-          "data": "2026-12-02T00:00:00+00:00",
-          "valor": 49
-        },
-        {
-          "data": "2026-12-03T00:00:00+00:00",
-          "valor": 51
-        },
-        {
           "data": "2026-12-04T00:00:00+00:00",
-          "valor": 48
+          "valor": 35
         },
         {
           "data": "2026-12-05T00:00:00+00:00",
-          "valor": 27
+          "valor": 20
         },
         {
           "data": "2026-12-06T00:00:00+00:00",
-          "valor": 36
+          "valor": 28
         },
         {
           "data": "2026-12-07T00:00:00+00:00",
-          "valor": 59
+          "valor": 43
         },
         {
           "data": "2026-12-08T00:00:00+00:00",
-          "valor": 51
+          "valor": 38
         },
         {
           "data": "2026-12-09T00:00:00+00:00",
-          "valor": 47
+          "valor": 37
+        },
+        {
+          "data": "2026-12-10T00:00:00+00:00",
+          "valor": 33
+        },
+        {
+          "data": "2026-12-11T00:00:00+00:00",
+          "valor": 0
         }
       ]
     }
   ],
   "emAlta": [],
-  "avisos": [
-    "Google Trends (imposto de renda): Google rate-limited the Explore data request; stop and back off.",
-    "Google Trends (darf): Google rate-limited the Explore data request; stop and back off.",
-    "Google Trends (dividendos): Google rate-limited the Explore data request; stop and back off."
-  ],
-  "geradoEm": "2026-12-10T00:01:53+00:00"
+  "avisos": [],
+  "geradoEm": "2026-12-11T02:33:40+00:00"
 }
