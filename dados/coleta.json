@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-12T02:23:10+00:00",
+  "geradoEm": "2026-12-13T01:05:58+00:00",
   "fonte": "coletor (GitHub Actions)",
   "itens": [
     {
@@ -16,27 +16,8 @@
         "title": "Investe na bolsa e trava na hora de fazer o imposto de renda? 🤯",
         "url": "https://www.youtube.com/watch?v=W9aDDVz5ieQ",
         "date": "2026-11-12",
-        "signal": "307.639 visualizações, 238 curtidas · 15,5x a mediana do canal · alcance possivelmente pago",
-        "summary": "Shorts publicado em 12/11, com 307.639 visualizações, 238 curtidas.",
-        "origem": "coletor"
-      }
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "compnews",
-      "arquivo": "74bcfe367de33726.jpg",
-      "mediaType": "image",
-      "doc": {
-        "kind": "conteudo",
-        "competitorId": "bs2fj7391bo4wovt5nrw",
-        "competitorName": "Grana Capital",
-        "channel": "youtube",
-        "format": "Shorts",
-        "title": "IR dos seus investimentos por menos de R$ 20/mês 💸 #Shorts",
-        "url": "https://www.youtube.com/watch?v=LxdeJG370Qk",
-        "date": "2026-11-11",
-        "signal": "76.401 visualizações, 71 curtidas · 3,8x a mediana do canal · alcance possivelmente pago",
-        "summary": "Shorts publicado em 11/11, com 76.401 visualizações, 71 curtidas.",
+        "signal": "307.640 visualizações, 238 curtidas · 15,5x a mediana do canal · alcance possivelmente pago",
+        "summary": "Shorts publicado em 12/11, com 307.640 visualizações, 238 curtidas.",
         "origem": "coletor"
       }
     },
@@ -62,23 +43,21 @@
     {
       "brandId": "mycapital",
       "colecao": "compnews",
-      "arquivo": "",
-      "mediaType": "",
+      "arquivo": "84e1bbd0fb4b21a3.jpg",
+      "mediaType": "image",
       "doc": {
-        "kind": "noticia",
-        "competitorId": "c2",
-        "competitorName": "Gorila",
-        "title": "Fisiculturista Gorila Albino sofre AVC e é internado em coma induzido",
-        "url": "https://www.cnnbrasil.com.br/esportes/fisiculturismo/fisiculturista-gorila-albino-sofre-avc-e-e-internado-em-coma-induzido-em-sp/",
-        "source": "CNN Brasil",
-        "date": "2026-12-05",
-        "summary": "",
+        "kind": "conteudo",
+        "competitorId": "bs2fj7391bo4wovt5nrw",
+        "competitorName": "Grana Capital",
+        "channel": "youtube",
+        "format": "Shorts",
+        "title": "Investe na bolsa? Então você tem uma obrigação mensal",
+        "url": "https://www.youtube.com/watch?v=iN1UsMRIlH8",
+        "date": "2026-11-12",
+        "signal": "21.598 visualizações, 6 curtidas · alcance possivelmente pago",
+        "summary": "Shorts publicado em 12/11, com 21.598 visualizações, 6 curtidas.",
         "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaEo3U05nRUJPRS1VVUI1U1lReHhNekh6dTBPNUJRMDlwajRmNFQzYnlJM1piLTVZUEZZUUpBZS1fZUczckFFVFhIZlhZbUJuOElSQkNXY3h6Z2Q4U3Q3YXhicmNEcWM3V3h3SGxlMmVDMlJxZ1FXNUpsaWQ4Q3ZYTGhNSjlYdkUzcTNxdGJxWEJIdjVaRVgwaXZNLVg3bTlLcUJaVkItZHJZY2YtQzBWNXZ1MTFZdjZQLWM1UUh2TW9tOVd2SGRDYg?oc=5"
-      ],
-      "contexto": "Fisiculturista Gorila Albino sofre AVC e é internado em coma induzido Aos 28 anos, Josué Fabiano compete na categoria Wheelchair, voltada a atletas que competem em cadeira de rodas, e já conquistou o terceiro lugar no Mr. Olympia; família divulgou o estado de saúde do atleta nas redes sociais O fisiculturista brasileiro Josué Fabiano, conhecido como Gorila..."
+      }
     },
     {
       "brandId": "mycapital",
@@ -256,37 +235,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Era uma vez o isento: Senado aprova IR de 5% sobre LCA e CRA, até dentro do Fiagro",
-        "url": "https://www.theagribiz.com/credito-rural/era-uma-vez-o-isento-senado-aprova-ir-de-5-sobre-lca-e-cra-ate-dentro-do-fiagro/",
-        "source": "The AgriBiz",
-        "date": "2026-12-10",
+        "title": "Receita aplica retenção de 10% do IR a lucros do Simples Nacional, e a isenção da LC 123 é questionada",
+        "url": "https://www.folhavitoria.com.br/economia/simples-nacional-a-isencao-que-a-lei-ordinaria-nao-pode-apagar/",
+        "source": "Folha Vitória",
+        "date": "2026-12-12",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ2ZkQzZMbGdCM1c2R2lCMGxDZGxRbElWWU5LQ2d6VmlFLXIyZGxfSF9YN05uaVlmWHFOTklFazhCSEJEOHNEdlVYMlZEb3hLSDlpUlhrblFEc2Zhaks2cmE5TWhPMHRkdmZRcDUwaEFXZTdScmdtdlJVZEZYVjR3aXU2WEpSRHZjcjlpbGJPNHpWWk9sZi03MVo0MlktMDRiSnVMbXNkWUZOeEZTMVpTZDE1Mno1Q2d4OVF2azlB?oc=5"
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU05BZkltRnNkd3lybDVjS2JFLWxQekFLU0VWTkk2VGlleTZPWC1OOWNsTU42SDFHblZCb1dZNENOUEJBQ1M3LUdVc3F3QVBTR3JUX1ZFdnJDR0FXSXZxTlJQQTRKNmFRc1M5RWRXM09tNXlzbmJrSjFnMHpxQWtYSkNvWElxLW9EQUZuSE9KRUVsYzZ4U3c1TWp5cERFUHN2UjBycVVUMA?oc=5"
       ],
-      "contexto": "Os títulos isentos estão perdendo o adjetivo. Depois de tanto tentar, o governo federal está perto de emplacar a tributação de LCAs, CRAs e papéis do mercado imobiliário, como LCIs e CRIs."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "R$ 50 mil por mês: como a tributação de dividendos mudou a rotina da holding familiar",
-        "url": "https://www.migalhas.com.br/depeso/469317/como-a-tributacao-de-dividendos-mudou-a-rotina-da-holding-familiar",
-        "source": "Migalhas",
-        "date": "2026-12-11",
-        "tag": "Dividendos",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQmFmTFlVNzUxbXlMU3gyZXA1VVhZZnhaY3U4cUQ1anNJOTFMc1ZZbjAwVzJ1S0xhWUUxclg4Y3l5bV9BUkk2V1ZPdzRWenRVSkxGeVFzUnpsT1BPOW9OcTBNekdZLVhqUmFIWXVYeUw0d191RTV4cjIybjJoUExsVEEwcGlPOG84YzI4ZFBTc0VldWFzZFg0OXRVOHhVOEo2eGNsbXcxTjhDNy1z?oc=5"
-      ],
-      "contexto": "R$ 50 mil por mês: como a tributação de dividendos mudou a rotina da holding familiar Passou de R$ 50 mil no mês, a retenção de 10% alcança o dividendo inteiro. Entenda como a lei 15.270 muda a rotina da holding familiar e o que revisar na política de distribuição."
+      "contexto": "Favorite o Folha Vitória no Google Veja notícias confiáveis em destaque nas suas buscas Veja o resumo da notícia - Lei nº 15.270/2025 exige retenção de 10% de IR sobre lucros e dividendos acima de R$ 50 mil mensais. - Norma também criou tributação mínima anual para pessoas físicas com rendimentos superiores a R$ 600 mil."
     },
     {
       "brandId": "mycapital",
@@ -306,6 +266,44 @@
         "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSHRZeU9jZHZlNUhhb2hoY0t3UTBvak5aNHRDNFFVQ1NDTFMxVnFhN3lpSXY2cHlWMWgyLWk2UG9fNTBLemtteFlFM2hjMGVDc2R3NGphRmVLUlExdUU2M0doUThOYUFUdThsdnFKX0pKSkp6a3lFTHpXaEJ3Y0RYYVNfVVc3M3hKUnR3MVh3Z0VrUmxNTHowLVljdGN2RjdlWGJmXy1WWDdJRjZnUWs1SjI3akpBb2RyWXUxMnEzbXRwTVJ4bjNwWlRKdnMya19kMnlYWG03UGc5MVB5MGpjTlRHT096Z3ZOMzRNWk5CbGVxUVdUeUZ2d3M4REd2dWpqX3YxWHpiOGtkQ3RsRFY5dkQtNF93Z9IBpAJBVV95cUxPblJ0MnNrclBTV1NoMGVGbWVNczgwcW0xOHdER2xaTXo3NGZwRk5yT3BadDRQVEFndk84RXdOYXpNa0hqRjNHTXRyM3hfTUxYSlB2Tk1lZUJ5VkpXaXVSaXExRFVjV21pbDU0VkVQelhUMlNVbkk4cnhDUmt1N2VGUHRXTzQtWEE0Z0d3TlgyUFoxaXItVTU4bjY4dXczenNFOGVrcllZOG8ySnEwRjZDZzREYWZsLWRTWVh4WXVKVkdIeU5VNnBUekpHSmtvRzBmb3lvV1JlaWlkUkFrZWcxajRVYTZhSF9iMUt0bW5YU3VtRlBUaFBhVG0zRWFQQnNpeTV3TnJ6QTlaU180WC1nUTYxR1NEcDVWZ2swS3hqQ1htZC0w?oc=5"
       ],
       "contexto": "Imposto de 5% em fundos imobiliários e Fiagros: o que acontece com os dividendos a partir de 2027? Proventos pagos ao investidor continuam isentos de IR, mas novos CRIs e CRAs nas carteiras serão tributados na fonte; analistas explicam quando e como o efeito chega aos cotistas A aprovação do projeto de lei do ajuste fiscal pelo Congresso, concluída na..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Novas regras de tributação de lucros e dividendos obrigam advogados a reorganizar a contabilidade",
+        "url": "https://www.bra1.com.br/economia/id-743521/novas_regras_de_tributacao_de_lucros_e_dividendos_obrigam_advogados_a_reorganizar_a_contabilidade",
+        "source": "bra1.com.br",
+        "date": "2026-12-11",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRmlUNFpyU0lZdE8yWXZhbVJfNXJnTDF4NzFUZG5aTE1vbFN2SGVXNGF3RUNGTmx2UXJFdVF0TXdoSjlyeGxBbnhad1RSc255LWh5QjdCR0k3R0N0bDEzQjZwNlNYeWF3OE9rdjBzUWxUN2xQN2I3RmstckU2Mm5wZUxZaGNmNWVBZ1lWNC1NS2lkdlpiQ3ZPWWhIV2s4VG5NTjlPZmV0ekZYV01iSnZRWnlTaUNMb2ZZVEVHWVhkVm5wbWxTRnR4cXR3VzJ1UkRjWEtVZ3Z1RQ?oc=5"
+      ],
+      "contexto": "Desde janeiro de 2026, distribui��es de lucros acima de R$ 50 mil por m�s est�o sujeitas a 10% de Imposto de Renda. Entenda como escrit�rios de advocacia devem se adaptar �s novas regras e diferenciar pr�-labore de dividendos."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Reforma tributária e ajuste fiscal: o que muda nos impostos em 2027",
+        "url": "https://www.band.com.br/economia/reforma-tributaria-e-ajuste-fiscal-o-que-muda-nos-impostos-em-2027",
+        "source": "Band",
+        "date": "2026-12-10",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzk4N3FLaXhLdFp0TGttUXpndEEtUEFya2UyOGZuYnl2UXhFb0lnYkFZM29tRFR6clBMSUtDaHNlYm80bDZ3ZDZ1N3YweDJTTHY1MjRaMnprV1BVYmtMdkhTU2xqODViNTlfallRTjVCa1puVzVqVktlSTJVOXhrZ1VULXhBMkNISmlYVzAwV0tQSm5GaFlsdjB2NmJkMVpT?oc=5"
+      ],
+      "contexto": "Reforma tributária e ajuste fiscal: o que muda nos impostos em 2027 CBS e fim de PIS/Cofins já têm data para começar em janeiro, mas pacote com Cide-Digital e CSLL depende do Senado O planejamento tributário das empresas para 2027 exige separar duas frentes distintas que avançaram nesta quarta-feira (9) no Congresso Nacional. De um lado estão as regras da..."
     },
     {
       "brandId": "mycapital",
@@ -408,25 +406,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Reforma tributária e ajuste fiscal: o que muda para as empresas em 2027?",
-        "url": "https://www.migalhas.com.br/quentes/470228/reforma-tributaria-e-ajuste-fiscal-o-que-muda-para-empresas-em-2027",
-        "source": "Migalhas",
-        "date": "2026-12-10",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNTVRbHVxeUhOQ0VRYk5PSXdBa3NSTWtMMTRMeXdsU1p6azdVOW5pakdkNzRUVWRUaEtZTGE4Ml8yN1pfckFJeWk4dE5zNnNXWFhlckFzSWRjcUtEUllibmNxczRILUFkSkNmUzdDM0o1dlA0Q2V2SVMyVF9haVVhMlhDTGNNVjB4MFVLRjV4cWZ4OE9XVUZlRXhEb2hLTUFVZjF0YXhwY2I2a3BUekFR?oc=5"
-      ],
-      "contexto": "Reforma tributária e ajuste fiscal: o que muda para as empresas em 2027? Fim do PIS e da Cofins, redução de benefícios fiscais e propostas de tributação de bancos e plataformas digitais compõem o cenário tributário do próximo ano."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "CPR pública soma R$ 11,4 bi na B3 e fica fora do IR de 5% que atinge LCA e CRA",
         "url": "https://melhorinvestimento.net/noticias/cpr-publica-b3-isenta-ir",
         "source": "melhorinvestimento.net",
@@ -485,55 +464,50 @@
       "mediaType": "",
       "doc": {
         "title": "Professor Mira: IOF na LCI e LCA; entenda como a pressa pode custar mais que o imposto",
-        "url": "https://borainvestir.b3.com.br/colunistas/professor-mira/iof-na-lci-e-lca-entenda-como-a-pressa-pode-custar-mais-que-o-imposto/",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdW9Xb1NDVlh3djUxdW5FckhWSEZpQXVIeFNLZjltdl9aMXZrWnllQ2dTTkk1cnJ0WEM5RmcwYWFHWmZIbGk5ZkFacXF2NnNiUC1SR1M5bklMOEtyOG1USXlpRUwtNF9SeExSRGUxQmIzQmlTTW9YekF3Y0xkajdaeHdBb3Jta3dYbXk0VTNRS3VhR1dRVUFXSk5tRGtaQzdvUU9QWFZ3V25qODM5QXdfVmdLdzlkS1VuX0VWVVBSR2xTc2wwMVE?oc=5",
         "source": "Bora Investir",
+        "date": "2026-12-09",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      }
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Dólar sobe e Ibovespa cai após novo pacote fiscal",
+        "url": "https://seucreditodigital.com.br/dolar-sobe-ibovespa-cai-pacote-fiscal/",
+        "source": "Seu Crédito Digital",
+        "date": "2026-12-08",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zS1RaMXVOMVlnXzFyMy1fTXEwU0RZaU5pOG8xdmhHd1lBTXFnWkx5QUJOc0dLZVpWY3Iyc084NThjNTBacHpZMzNsRTVYRl9QMTY2Z0FFcGs4dU5QQUhfSzl4enJldEVnMjJaWnFBZXlpWTRDTnc2Z2tydw?oc=5"
+      ]
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "CPR na B3: R$ 11,4 bi e o que muda na renda fixa",
+        "url": "https://www.ativovirtual.com.br/avnews/artigos/cpr-na-b3-r-114-bi-e-o-que-muda-na-renda-fixa",
+        "source": "ativovirtual.com.br",
         "date": "2026-12-09",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdW9Xb1NDVlh3djUxdW5FckhWSEZpQXVIeFNLZjltdl9aMXZrWnllQ2dTTkk1cnJ0WEM5RmcwYWFHWmZIbGk5ZkFacXF2NnNiUC1SR1M5bklMOEtyOG1USXlpRUwtNF9SeExSRGUxQmIzQmlTTW9YekF3Y0xkajdaeHdBb3Jta3dYbXk0VTNRS3VhR1dRVUFXSk5tRGtaQzdvUU9QWFZ3V25qODM5QXdfVmdLdzlkS1VuX0VWVVBSR2xTc2wwMVE?oc=5"
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaEZZN1FkMGlPcDFibDhQaXpLdktVaWg3SWllQklSaERBSlRVNUU1M01BeEdzc0c0cy0yZ1VqRHBVbmVBUHpRUjEzd0VIU1ctUVg0TkhEa1NzU0FMT0hTWVpuVXJsUTJyQktOX3VpYVE3bXlaQjdGOUthVXlfNEdwTUgyZ09ybjNJaDRzaEdHaVUtMllDOS0w?oc=5"
       ],
-      "contexto": "LCI, LCA e LC Professor Mira: IOF na LCI e LCA; entenda como a pressa pode custar mais que o imposto O ministro da Fazenda, Dario Durigan, anunciou um IOF com peso equivalente a 5% de IR sobre a LCI, LCA e outros papéis incentivados Professor Mira Investidor profissional, Analista CNPI-T (Apimec), mestrando em Economia, com MBAs em Gestão de Investimentos,..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Deputados pedem explicações da CVM, Banco Central, B3 e Ministério da Fazenda sobre mercados preditivos no Brasil",
-        "url": "https://bitnoticias.com.br/regulacao/cvm-dois-votos-mercados-preditivos/",
-        "source": "BitNotícias",
-        "date": "2026-12-07",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmYXliT0owRWNlbTViaW9MNTBFdk5wWmZZQldXVXBWbmxoclNFcGZZbzFjRDQ2amNsRHRZa2gyVU5sMlN1NmVZX1Qxdldza2ZzdENtYzRBNzgxdDF2UjRtMlg1ckZwMUYtV0pKMmk3dkJNY1Nnek1pZUhjQno?oc=5"
-      ],
-      "contexto": "- CVM tem dois votos favoráveis à liberação de mercados preditivos - Deputado pede audiência pública após reportagem do BitNotícias - Material disponível não informa decisão final nem data para audiência A possibilidade de a Comissão de Valores Mobiliários (CVM) autorizar a negociação de contratos de eventos, conhecidos internacionalmente como mercados..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Volume de CPRs públicas na B3 cresce 90% e alcança R$ 11,4 bilhões",
-        "url": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-fixa/volume-de-cprs-publicas-na-b3-cresce-90-e-alcanca-r-114-bilhoes/",
-        "source": "Bora Investir",
-        "date": "2026-12-11",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWXBLUW5CSHQtUXkycXV5dFMtYllsZ2VFclVaR21wektodl9NZGd4STdnWkxIenpNb3ZtVFRFdGpCd2lLTHVvWndNcjRmY3dKelZFN0JqWFJTaFUzU1FMVXgtZ3dtRWlUWWtQZ3hZWXdxeVo1MUtuMGYwYU1fTmpGY0U0a0p3ZTVLeUh2QWthV19DemFGSW1Ra2VTSU4zOUpLVkpPcDRiRXA1ZWRIZ1BVSWNOVlhfcnFNTi1tZGFKNHpkTUY5aXNrbA?oc=5"
-      ],
-      "contexto": "Volume de CPRs públicas na B3 cresce 90% e alcança R$ 11,4 bilhões Em 2026, foram realizadas 20 emissões de CPRs, que permite às empresas captar recursos diretamente no mercado de capitais As emissões públicas de CPRs (Cédulas de Produto Rural) na B3 alcançaram R$ 11,4 bilhões em 2026, volume 90% superior aos R$ 6 bilhões registrados no ano passado. O..."
+      "contexto": "R$ 11,4 bilhões em CPRs e o encosto nos CRAs As ofertas públicas de Cédula de Produto Rural (CPR) movimentaram R$ 11,4 bilhões na B3 em 2026, alta de 90% sobre os R$ 6 bilhões de 2025, conforme dados da bolsa. O montante ficou logo atrás dos R$ 12,3 bilhões captados por meio de Certificados de Recebíveis do Agronegócio (CRA) no mesmo intervalo, distância..."
     }
   ],
   "avisos": [
@@ -541,7 +515,7 @@
   ],
   "arquivos": [
     "1830a1ea2734e6ab.jpg",
-    "74bcfe367de33726.jpg",
+    "84e1bbd0fb4b21a3.jpg",
     "a62b31d2fe75bf2a.jpg"
   ]
 }
