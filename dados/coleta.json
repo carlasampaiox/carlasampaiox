@@ -1,64 +1,7 @@
 {
-  "geradoEm": "2026-12-13T01:05:58+00:00",
+  "geradoEm": "2026-12-14T00:46:02+00:00",
   "fonte": "coletor (GitHub Actions)",
   "itens": [
-    {
-      "brandId": "mycapital",
-      "colecao": "compnews",
-      "arquivo": "1830a1ea2734e6ab.jpg",
-      "mediaType": "image",
-      "doc": {
-        "kind": "conteudo",
-        "competitorId": "bs2fj7391bo4wovt5nrw",
-        "competitorName": "Grana Capital",
-        "channel": "youtube",
-        "format": "Shorts",
-        "title": "Investe na bolsa e trava na hora de fazer o imposto de renda? 🤯",
-        "url": "https://www.youtube.com/watch?v=W9aDDVz5ieQ",
-        "date": "2026-11-12",
-        "signal": "307.640 visualizações, 238 curtidas · 15,5x a mediana do canal · alcance possivelmente pago",
-        "summary": "Shorts publicado em 12/11, com 307.640 visualizações, 238 curtidas.",
-        "origem": "coletor"
-      }
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "compnews",
-      "arquivo": "a62b31d2fe75bf2a.jpg",
-      "mediaType": "image",
-      "doc": {
-        "kind": "conteudo",
-        "competitorId": "bs2fj7391bo4wovt5nrw",
-        "competitorName": "Grana Capital",
-        "channel": "youtube",
-        "format": "Shorts",
-        "title": "Investe na bolsa? Então todo mês você precisa apurar seus resultados",
-        "url": "https://www.youtube.com/watch?v=FCjWgPDvfWM",
-        "date": "2026-11-12",
-        "signal": "41.094 visualizações, 154 curtidas · 2,1x a mediana do canal · alcance possivelmente pago",
-        "summary": "Shorts publicado em 12/11, com 41.094 visualizações, 154 curtidas.",
-        "origem": "coletor"
-      }
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "compnews",
-      "arquivo": "84e1bbd0fb4b21a3.jpg",
-      "mediaType": "image",
-      "doc": {
-        "kind": "conteudo",
-        "competitorId": "bs2fj7391bo4wovt5nrw",
-        "competitorName": "Grana Capital",
-        "channel": "youtube",
-        "format": "Shorts",
-        "title": "Investe na bolsa? Então você tem uma obrigação mensal",
-        "url": "https://www.youtube.com/watch?v=iN1UsMRIlH8",
-        "date": "2026-11-12",
-        "signal": "21.598 visualizações, 6 curtidas · alcance possivelmente pago",
-        "summary": "Shorts publicado em 12/11, com 21.598 visualizações, 6 curtidas.",
-        "origem": "coletor"
-      }
-    },
     {
       "brandId": "mycapital",
       "colecao": "news",
@@ -77,25 +20,6 @@
         "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSFZUeXpFZ3pKUFVSUVZNdXM5OGgzclIzNU1ZV0RoNHFRU1VSeXhnM1lZTTBqaS1vWnM4cGNOcjFqRkY2Zmt2RnQ2QW9zSUZJUWVKZ1hkS3VjRUdiTmZsRDUxN1c3RWp1ZVpqU0EzSUQwcURhRXQzanlxSDMzMXJDWnVWb2tDd04xb293V0RLaXo4QlF1SDMtcjZEbVJlR3JUUDVvTm9DT3RYQ3dTVU1Kdk1tLXhiR2k4Tk1uZFlJeTg1OHVaOTlab3hTSEVIYXh1ajFseERONkRrMzZWbnhLY2hvbm5sMmktRFNCTdIB-wFBVV95cUxOVlplbTRNWmhTWjZGRURaTF9XWGhMc3JZeTVKODJkdmtEaVV2QU16UGNJaG9YeHMzc3hNWjA1Z0NxakFpZDZhcGZ3d0lXN3F3Q0duY2ItSXB3VDdRdDM3cGxKOXdWeWloMWVnS0MxVDQtRXIxZFdxa1NJN2FyUTVPOEg4bXNoVklpZkZZVll6bE81UFpxbGo3aWE2Y0thcGY5LXZWVmE0Rkg3bnRpdDNYTzhNS2dRZmJoZm0xT3djX0hvR3c2SVlCd1R3dXFZX1FocmNtTllhWkRXXzVTM2UtdTM3bUpzQUNOYTctTXJoRXVpbGVNeHBRSlZaUQ?oc=5"
       ],
       "contexto": "Pacote fiscal: Relator derruba cobrança de imposto rural e muda IOF por IR para investimentos isentos O parlamentar acrescenta medidas relativas à tributação ao Sistema S, aos estoques de bebidas e aos produtos à base de nicotina, incluindo cigarros eletrônicos 09/12/2026 19h00 Atualizado 09/12/2026 19h22 O relator do projeto que prevê taxação de bets, big..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Governo quer cobrar imposto sobre LCI e LCA, hoje isentas de IR",
-        "url": "https://www.bra1.com.br/economia/id-740207/governo_quer_cobrar_imposto_sobre_lci_e_lca__hoje_isentas_de_ir",
-        "source": "bra1.com.br",
-        "date": "2026-12-07",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX2dnWV92ZVlhNWpFNzJRTGRfZlY1Q0pJZHR0ZmNvbUhEUHVXclREcW5sYjR2X05xMmFrcEJPaEZ5YW1JRDJyeXNOWmhESGk3cXVEZnRYaVVtWHI4WkU0S2MzN3JBOVBVTXpXMnBfUktnLU9tcEJ1YmN6VFJXdFlFbUUxNEFUWG5jUXRiWEZpWEQ5T3VOQ0tfeUMxZFU4UDJKdGltWUlTZnBSUQ?oc=5"
-      ],
-      "contexto": "Novo pacote de ajuste fiscal prev� decreto para cobrar IOF sobre novas aplica��es em t�tulos incentivados, como LCI e LCA. A al�quota ser� equivalente a 5% do Imposto de Renda, segundo o ministro da Fazenda, Dario Durigan."
     },
     {
       "brandId": "mycapital",
@@ -179,6 +103,25 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
+        "title": "Investimentos populares entre brasileiros, como LCI e LCA, poderão perder isenção do Imposto de Renda a partir de 2027",
+        "url": "https://portal6.com.br/2026/12/12/investimentos-populares-entre-brasileiros-como-lci-e-lca-poderao-perder-isencao-do-imposto-de-renda-a-partir-de-2027/",
+        "source": "Portal 6",
+        "date": "2026-12-12",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZFRRNk1GRloyakhpWW5aQ0s3NldaSk9HRFRnWTdFZDZYUnY2QXBuVFR1ZmtiR2dodlJSZlVzeUJzWElBbXZoNWZmVWdZLXdBbWJBa01tLThNZkNwZ241MHVJMGpDNXdSR0Uta3JDUy1SQWl0WVRrSXVnd3JtSGFjdWNfU3NKMVZpVGFScEstUU5tYzRGSHZueFgzemExeXpHYl9VbFFkVUFFcVdVWnFHQ1FjMDBwZGhYekdCdzUtemV2N2tDWlQwUHY5a0J4YUhsNGthT09FekNUWFhHdUdRWG9PWUlZZw?oc=5"
+      ],
+      "contexto": "Investimentos populares entre brasileiros, como LCI e LCA, poderão perder isenção do Imposto de Renda a partir de 2027 Projeto enviado à sanção prevê imposto de 5% em novas aplicações e preserva a isenção de títulos emitidos e integralizados até o fim de 2026 As Letras de Crédito Imobiliário (LCI) e as Letras de Crédito do Agronegócio (LCA) poderão perder a..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
         "title": "IOF nas LCIs e LCAs, mas FIIs e Fiagros de fora: como o mercado está vendo a tributação nos isentos",
         "url": "https://www.moneytimes.com.br/iof-nas-lcis-e-lcas-mas-fiis-e-fiagros-de-fora-como-o-mercado-esta-vendo-a-tributacao-nos-isentos-mlim/",
         "source": "Money Times",
@@ -235,37 +178,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Receita aplica retenção de 10% do IR a lucros do Simples Nacional, e a isenção da LC 123 é questionada",
-        "url": "https://www.folhavitoria.com.br/economia/simples-nacional-a-isencao-que-a-lei-ordinaria-nao-pode-apagar/",
-        "source": "Folha Vitória",
-        "date": "2026-12-12",
-        "tag": "Dividendos",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU05BZkltRnNkd3lybDVjS2JFLWxQekFLU0VWTkk2VGlleTZPWC1OOWNsTU42SDFHblZCb1dZNENOUEJBQ1M3LUdVc3F3QVBTR3JUX1ZFdnJDR0FXSXZxTlJQQTRKNmFRc1M5RWRXM09tNXlzbmJrSjFnMHpxQWtYSkNvWElxLW9EQUZuSE9KRUVsYzZ4U3c1TWp5cERFUHN2UjBycVVUMA?oc=5"
-      ],
-      "contexto": "Favorite o Folha Vitória no Google Veja notícias confiáveis em destaque nas suas buscas Veja o resumo da notícia - Lei nº 15.270/2025 exige retenção de 10% de IR sobre lucros e dividendos acima de R$ 50 mil mensais. - Norma também criou tributação mínima anual para pessoas físicas com rendimentos superiores a R$ 600 mil."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Imposto de 5% em fundos imobiliários e Fiagros: o que acontece com os dividendos a partir de 2027?",
-        "url": "https://valorinveste.globo.com/produtos/fundos-imobiliarios/noticia/2026/12/11/imposto-de-5percent-em-fundos-imobiliarios-e-fiagros-o-que-acontece-com-os-dividendos-a-partir-de-2027.ghtml",
-        "source": "Valor Investe",
+        "title": "Renda fixa, dólar e Bolsa seletiva: o mapa de 2027 traçado no Onde Investir InfoMoney",
+        "url": "https://www.infomoney.com.br/onde-investir/renda-fixa-dolar-e-bolsa-seletiva-o-mapa-de-2027-tracado-no-onde-investir-infomoney/",
+        "source": "InfoMoney",
         "date": "2026-12-11",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSHRZeU9jZHZlNUhhb2hoY0t3UTBvak5aNHRDNFFVQ1NDTFMxVnFhN3lpSXY2cHlWMWgyLWk2UG9fNTBLemtteFlFM2hjMGVDc2R3NGphRmVLUlExdUU2M0doUThOYUFUdThsdnFKX0pKSkp6a3lFTHpXaEJ3Y0RYYVNfVVc3M3hKUnR3MVh3Z0VrUmxNTHowLVljdGN2RjdlWGJmXy1WWDdJRjZnUWs1SjI3akpBb2RyWXUxMnEzbXRwTVJ4bjNwWlRKdnMya19kMnlYWG03UGc5MVB5MGpjTlRHT096Z3ZOMzRNWk5CbGVxUVdUeUZ2d3M4REd2dWpqX3YxWHpiOGtkQ3RsRFY5dkQtNF93Z9IBpAJBVV95cUxPblJ0MnNrclBTV1NoMGVGbWVNczgwcW0xOHdER2xaTXo3NGZwRk5yT3BadDRQVEFndk84RXdOYXpNa0hqRjNHTXRyM3hfTUxYSlB2Tk1lZUJ5VkpXaXVSaXExRFVjV21pbDU0VkVQelhUMlNVbkk4cnhDUmt1N2VGUHRXTzQtWEE0Z0d3TlgyUFoxaXItVTU4bjY4dXczenNFOGVrcllZOG8ySnEwRjZDZzREYWZsLWRTWVh4WXVKVkdIeU5VNnBUekpHSmtvRzBmb3lvV1JlaWlkUkFrZWcxajRVYTZhSF9iMUt0bW5YU3VtRlBUaFBhVG0zRWFQQnNpeTV3TnJ6QTlaU180WC1nUTYxR1NEcDVWZ2swS3hqQ1htZC0w?oc=5"
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcnF6WjN2djF3OExURzB1b0k1bWF2NmIwa3BySE9MbWEtOGRydXNoQ2Y1U3Q2cEVSX3dubFB5RkRDcG1DeGFldGJUOWFGWG1yR0tJRWtMekJDUk9KdWJDa3ltUDk0b0lHNXpTTzEyVlBCRU9oekd6WUJic2F6REE5bXhDbnZwVEVKSFRZY0Z1RUdldV9TcGNhYVVmRnpaTElWeG1QeGFONGFHYlY2OXZtWkJhOFNTSFh5TEtpT0pDNnRpMW5fR1HSAcsBQVVfeXFMUGVYUktDUTh4cUF0b3FEZzZMNUhxQkhnTmJIZlNnQklPLU4yNGg2dFZIYktUQTU4YzlqdnVzT2RDaHo2ODNMRmlNSTljeXhKcjQ1UFQ2blFtQlc5M3VMTzJZY21hampjLTR0eHJUMnlqNzEtYUxRYUNYUVBmZFhVRUxVTzJJTXQ5RE54Uml6MU9td2FsQm9PWm1jSFBXdlRMVEU0cS13dEJvUml1bnhGSXFTQ29hVmYzN2N5dXZrVlRiT2ZLbXNXMk52RzA?oc=5"
       ],
-      "contexto": "Imposto de 5% em fundos imobiliários e Fiagros: o que acontece com os dividendos a partir de 2027? Proventos pagos ao investidor continuam isentos de IR, mas novos CRIs e CRAs nas carteiras serão tributados na fonte; analistas explicam quando e como o efeito chega aos cotistas A aprovação do projeto de lei do ajuste fiscal pelo Congresso, concluída na..."
+      "contexto": "Economia perto da estagnação, inflação pressionada, juros altos por mais tempo e um ajuste fiscal visto como insuficiente. Esse foi o cenário desenhado pelos convidados do Onde Investir InfoMoney 2027, evento online e gratuito realizado de 7 a 11 de dezembro."
     },
     {
       "brandId": "mycapital",
@@ -273,18 +197,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Novas regras de tributação de lucros e dividendos obrigam advogados a reorganizar a contabilidade",
-        "url": "https://www.bra1.com.br/economia/id-743521/novas_regras_de_tributacao_de_lucros_e_dividendos_obrigam_advogados_a_reorganizar_a_contabilidade",
-        "source": "bra1.com.br",
-        "date": "2026-12-11",
+        "title": "Era uma vez o isento: Senado aprova IR de 5% sobre LCA e CRA, até dentro do Fiagro",
+        "url": "https://www.theagribiz.com/credito-rural/era-uma-vez-o-isento-senado-aprova-ir-de-5-sobre-lca-e-cra-ate-dentro-do-fiagro/",
+        "source": "The AgriBiz",
+        "date": "2026-12-10",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRmlUNFpyU0lZdE8yWXZhbVJfNXJnTDF4NzFUZG5aTE1vbFN2SGVXNGF3RUNGTmx2UXJFdVF0TXdoSjlyeGxBbnhad1RSc255LWh5QjdCR0k3R0N0bDEzQjZwNlNYeWF3OE9rdjBzUWxUN2xQN2I3RmstckU2Mm5wZUxZaGNmNWVBZ1lWNC1NS2lkdlpiQ3ZPWWhIV2s4VG5NTjlPZmV0ekZYV01iSnZRWnlTaUNMb2ZZVEVHWVhkVm5wbWxTRnR4cXR3VzJ1UkRjWEtVZ3Z1RQ?oc=5"
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ2ZkQzZMbGdCM1c2R2lCMGxDZGxRbElWWU5LQ2d6VmlFLXIyZGxfSF9YN05uaVlmWHFOTklFazhCSEJEOHNEdlVYMlZEb3hLSDlpUlhrblFEc2Zhaks2cmE5TWhPMHRkdmZRcDUwaEFXZTdScmdtdlJVZEZYVjR3aXU2WEpSRHZjcjlpbGJPNHpWWk9sZi03MVo0MlktMDRiSnVMbXNkWUZOeEZTMVpTZDE1Mno1Q2d4OVF2azlB?oc=5"
       ],
-      "contexto": "Desde janeiro de 2026, distribui��es de lucros acima de R$ 50 mil por m�s est�o sujeitas a 10% de Imposto de Renda. Entenda como escrit�rios de advocacia devem se adaptar �s novas regras e diferenciar pr�-labore de dividendos."
+      "contexto": "Os títulos isentos estão perdendo o adjetivo. Depois de tanto tentar, o governo federal está perto de emplacar a tributação de LCAs, CRAs e papéis do mercado imobiliário, como LCIs e CRIs."
     },
     {
       "brandId": "mycapital",
@@ -292,37 +216,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Reforma tributária e ajuste fiscal: o que muda nos impostos em 2027",
-        "url": "https://www.band.com.br/economia/reforma-tributaria-e-ajuste-fiscal-o-que-muda-nos-impostos-em-2027",
-        "source": "Band",
-        "date": "2026-12-10",
-        "tag": "Declaração",
+        "title": "Consulta sobre imposto de dividendos acaba hoje",
+        "url": "https://realnews.com.br/receita-consulta-imposto-dividendos-altas-rendas-13-dezembro-2026/",
+        "source": "Real News",
+        "date": "2026-12-13",
+        "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzk4N3FLaXhLdFp0TGttUXpndEEtUEFya2UyOGZuYnl2UXhFb0lnYkFZM29tRFR6clBMSUtDaHNlYm80bDZ3ZDZ1N3YweDJTTHY1MjRaMnprV1BVYmtMdkhTU2xqODViNTlfallRTjVCa1puVzVqVktlSTJVOXhrZ1VULXhBMkNISmlYVzAwV0tQSm5GaFlsdjB2NmJkMVpT?oc=5"
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbVQ1OTA3ZHdwU25tV2l5UFptN1RDSHFVUEo3OUJ2LXc4amYzTjkzLUdfMDhEVG80WDJmLXo2R1dGeTVDd3FWQThoUWV1elZIOWFPTzFqZmJpNnNheVZrWVBIX056ZkFmUExnZDA3V2tNa3BVeGZZYko5Smt5bUdVUEJKNUpseHc2Vm1ic2o1bDNVNEp6?oc=5"
       ],
-      "contexto": "Reforma tributária e ajuste fiscal: o que muda nos impostos em 2027 CBS e fim de PIS/Cofins já têm data para começar em janeiro, mas pacote com Cide-Digital e CSLL depende do Senado O planejamento tributário das empresas para 2027 exige separar duas frentes distintas que avançaram nesta quarta-feira (9) no Congresso Nacional. De um lado estão as regras da..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Isencao do Imposto de Renda ate R$ 5 mil veja como funciona a tabela e a declaracao de 2027",
-        "url": "https://imprensa24h.com.br/isencao-imposto-de-renda-ate-5-mil-tabela-e-declaracao-2027/",
-        "source": "Imprensa 24h",
-        "date": "2026-12-10",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMTRGOVcxQUhUYVJ2c0lfNHpZRmR2MGZoSkRNb2pHdDF6VFJ1WW90bFc0dFMzNlJ0T3NINk9QRnFoZVpkSGVHVG5NeURELWMweHBBRTdGWWhLSEpnYVBhVExGcy1kWWJjbU52Y0E0bm92b1J5UDN5eDA5M0hRTFowMGthT0FwNF9hZmVQSThSV1k?oc=5"
-      ],
-      "contexto": "A reforma da tabela do Imposto de Renda Pessoa Fisica (IRPF) consolidou a isencao total para quem ganha ate R$ 5.000 por mes (R$ 60 mil por ano) e um mecanismo de reducao gradual para rendimentos entre R$ 5.000,01 e R$ 7.350 mensais (ate R$ 88,2 mil anuais). Na declaracao de ajuste anual de 2027, entram tambem as primeiras apuracoes praticas do Imposto de..."
+      "contexto": "A Receita Federal encerra neste domingo (13) o prazo para sugestões sobre a regulamentação do Imposto de Renda mínimo das altas rendas e da cobrança sobre lucros e dividendos. Quem quiser sugerir mudanças ainda pode enviar contribuições."
     },
     {
       "brandId": "mycapital",
@@ -406,6 +311,63 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
+        "title": "Reforma tributária e ajuste fiscal: o que muda para as empresas em 2027?",
+        "url": "https://www.migalhas.com.br/quentes/470228/reforma-tributaria-e-ajuste-fiscal-o-que-muda-para-empresas-em-2027",
+        "source": "Migalhas",
+        "date": "2026-12-10",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNTVRbHVxeUhOQ0VRYk5PSXdBa3NSTWtMMTRMeXdsU1p6azdVOW5pakdkNzRUVWRUaEtZTGE4Ml8yN1pfckFJeWk4dE5zNnNXWFhlckFzSWRjcUtEUllibmNxczRILUFkSkNmUzdDM0o1dlA0Q2V2SVMyVF9haVVhMlhDTGNNVjB4MFVLRjV4cWZ4OE9XVUZlRXhEb2hLTUFVZjF0YXhwY2I2a3BUekFR?oc=5"
+      ],
+      "contexto": "Reforma tributária e ajuste fiscal: o que muda para as empresas em 2027? Fim do PIS e da Cofins, redução de benefícios fiscais e propostas de tributação de bancos e plataformas digitais compõem o cenário tributário do próximo ano."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Ajuste fiscal: Câmara aprova novos impostos para 2027",
+        "url": "https://jornalcontabil.com.br/noticia/ajuste-fiscal-camara-aprova-novos-impostos-para-2027/",
+        "source": "Jornal Contábil",
+        "date": "2026-12-10",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOE9pZTBWUFNvMjN5ZjJRN0dhMjVLLWpOREV5R3ZaX2JwN0lDLXFUU2M0WnB4RWNHSWhOaC1Fbks2akc5aHlobXRZczRjbjRjZzlNLVBVMzZJczc5N2hQQXZaTThIbVc0VWJWVzBzX0xDNmNSb1JHWVREWXE4ZnFIRk8yZnAtTVhIb3pfOWk4M29UMGhhYlHSAZsBQVVfeXFMTzBsMmZVRnYtMkZQeXFseDBTaFEtemk0a1dXa1pQQlJPT1ZFM2t3ckdVc1dHUDZYWm90cEVOV2dQRmlEeVNaY20tMEZLSzg5cEszTkhqeExQUWg2Nk04ZHJzYkFXaFBiUkRqSXRldnVwblplM1hPZ0VHalkzX1N6cmZYaUJpUG9RUThMYTJCalpXd3NhRnlzMFE3UDQ?oc=5"
+      ],
+      "contexto": "Reforma Tributária Ajuste fiscal: Câmara aprova novos impostos para 2027 Projeto prevê tributação de grandes empresas de tecnologia, aumenta cobrança sobre bancos e títulos hoje isentos e altera regras de arrecadação A Câmara dos Deputados aprovou o Projeto de Lei 6.155/2026, que integra a segunda fase do pacote de ajuste fiscal do governo federal. A..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Ibovespa B3 cai, segue exterior e fecha semana com -3%; dólar cai a R$ 5,75",
+        "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575/",
+        "source": "Bora Investir",
+        "date": "2026-12-11",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeDBPb1BCVFRwSWh2VUhHTklSMUZxcWczeENTNFhxLTdsWVk1Umh1R0FjWlJ6aXptbUdqQ0RldmVuVkI1TGFIdUw3bWp4LUY5TFdlT1phdjQ5M1lQX19qTy00RVpTVTZLbXk2QmVSSnNMbFFwbzhRQVZENThZX2dnb1gtdmR0eFVjMGJCS0dRTUUybjhvcGRzQkhIZVpLTFY2ekN6XzNod2YwVERNT0p6dG1TM2h0MDhzbVE?oc=5"
+      ],
+      "contexto": "Ibovespa B3 cai, segue exterior e fecha semana com -3%; dólar cai a R$ 5,75 Veja como se comportaram o Ibovespa B3 e o dólar nesta sexta-feira (11) e o que movimentou os ativos Em pregão com oscilações entre a valorização e a baixa, o Ibovespa B3 não conseguiu se desvencilhar do exterior e fechou a semana em queda de 3%. Nesta sexta-feira (11), a principal..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
         "title": "CPR pública soma R$ 11,4 bi na B3 e fica fora do IR de 5% que atinge LCA e CRA",
         "url": "https://melhorinvestimento.net/noticias/cpr-publica-b3-isenta-ir",
         "source": "melhorinvestimento.net",
@@ -463,31 +425,16 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Professor Mira: IOF na LCI e LCA; entenda como a pressa pode custar mais que o imposto",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdW9Xb1NDVlh3djUxdW5FckhWSEZpQXVIeFNLZjltdl9aMXZrWnllQ2dTTkk1cnJ0WEM5RmcwYWFHWmZIbGk5ZkFacXF2NnNiUC1SR1M5bklMOEtyOG1USXlpRUwtNF9SeExSRGUxQmIzQmlTTW9YekF3Y0xkajdaeHdBb3Jta3dYbXk0VTNRS3VhR1dRVUFXSk5tRGtaQzdvUU9QWFZ3V25qODM5QXdfVmdLdzlkS1VuX0VWVVBSR2xTc2wwMVE?oc=5",
-        "source": "Bora Investir",
-        "date": "2026-12-09",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      }
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Dólar sobe e Ibovespa cai após novo pacote fiscal",
-        "url": "https://seucreditodigital.com.br/dolar-sobe-ibovespa-cai-pacote-fiscal/",
-        "source": "Seu Crédito Digital",
-        "date": "2026-12-08",
+        "title": "IR de 5% sobre LCI e LCA vale só para emissões de 2027",
+        "url": "https://www.spacemoney.com.br/investimentos/renda-fixa/tributacao-lci-lca-cri-cra-fii-fiagro-2027/",
+        "source": "SpaceMoney",
+        "date": "2026-12-11",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zS1RaMXVOMVlnXzFyMy1fTXEwU0RZaU5pOG8xdmhHd1lBTXFnWkx5QUJOc0dLZVpWY3Iyc084NThjNTBacHpZMzNsRTVYRl9QMTY2Z0FFcGs4dU5QQUhfSzl4enJldEVnMjJaWnFBZXlpWTRDTnc2Z2tydw?oc=5"
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOREpfMVhyb01aV2tpaU5SZGpCX1VrVXhINl84aF9NNnhnZWFsSHpKak81X3p5UHM2SXVEbngwV2poSGJBYVliQlZmSTVDcXlxWXVqcnlFMTR0LUhubzRidDR6Uy01SDhILUxOV2d5WlJQMDFfZHM4ZmgzakFsS1g1RUZMSmxtb0E4N3RiLVF0WGQ2NEhPb0tJZG5vWU1wRXM?oc=5"
       ]
     },
     {
@@ -496,26 +443,22 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "CPR na B3: R$ 11,4 bi e o que muda na renda fixa",
-        "url": "https://www.ativovirtual.com.br/avnews/artigos/cpr-na-b3-r-114-bi-e-o-que-muda-na-renda-fixa",
-        "source": "ativovirtual.com.br",
+        "title": "Professor Mira: IOF na LCI e LCA; entenda como a pressa pode custar mais que o imposto",
+        "url": "https://borainvestir.b3.com.br/colunistas/professor-mira/iof-na-lci-e-lca-entenda-como-a-pressa-pode-custar-mais-que-o-imposto/",
+        "source": "Bora Investir",
         "date": "2026-12-09",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaEZZN1FkMGlPcDFibDhQaXpLdktVaWg3SWllQklSaERBSlRVNUU1M01BeEdzc0c0cy0yZ1VqRHBVbmVBUHpRUjEzd0VIU1ctUVg0TkhEa1NzU0FMT0hTWVpuVXJsUTJyQktOX3VpYVE3bXlaQjdGOUthVXlfNEdwTUgyZ09ybjNJaDRzaEdHaVUtMllDOS0w?oc=5"
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdW9Xb1NDVlh3djUxdW5FckhWSEZpQXVIeFNLZjltdl9aMXZrWnllQ2dTTkk1cnJ0WEM5RmcwYWFHWmZIbGk5ZkFacXF2NnNiUC1SR1M5bklMOEtyOG1USXlpRUwtNF9SeExSRGUxQmIzQmlTTW9YekF3Y0xkajdaeHdBb3Jta3dYbXk0VTNRS3VhR1dRVUFXSk5tRGtaQzdvUU9QWFZ3V25qODM5QXdfVmdLdzlkS1VuX0VWVVBSR2xTc2wwMVE?oc=5"
       ],
-      "contexto": "R$ 11,4 bilhões em CPRs e o encosto nos CRAs As ofertas públicas de Cédula de Produto Rural (CPR) movimentaram R$ 11,4 bilhões na B3 em 2026, alta de 90% sobre os R$ 6 bilhões de 2025, conforme dados da bolsa. O montante ficou logo atrás dos R$ 12,3 bilhões captados por meio de Certificados de Recebíveis do Agronegócio (CRA) no mesmo intervalo, distância..."
+      "contexto": "LCI, LCA e LC Professor Mira: IOF na LCI e LCA; entenda como a pressa pode custar mais que o imposto O ministro da Fazenda, Dario Durigan, anunciou um IOF com peso equivalente a 5% de IR sobre a LCI, LCA e outros papéis incentivados Professor Mira Investidor profissional, Analista CNPI-T (Apimec), mestrando em Economia, com MBAs em Gestão de Investimentos,..."
     }
   ],
   "avisos": [
     "Grana Capital (blog https://blog.grana.capital/feed/): HTTP 404"
   ],
-  "arquivos": [
-    "1830a1ea2734e6ab.jpg",
-    "84e1bbd0fb4b21a3.jpg",
-    "a62b31d2fe75bf2a.jpg"
-  ]
+  "arquivos": []
 }
