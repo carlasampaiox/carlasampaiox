@@ -1,26 +1,7 @@
 {
-  "geradoEm": "2026-12-14T00:46:02+00:00",
+  "geradoEm": "2026-12-15T06:31:16+00:00",
   "fonte": "coletor (GitHub Actions)",
   "itens": [
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Pacote fiscal: Relator derruba cobrança de imposto rural e muda IOF por IR para investimentos isentos",
-        "url": "https://cbn.globo.com/economia/noticia/2026/12/09/pacote-fiscal-relator-derruba-cobranca-de-imposto-rural-e-muda-iof-por-ir-para-investimentos-isentos.ghtml",
-        "source": "CBN",
-        "date": "2026-12-09",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSFZUeXpFZ3pKUFVSUVZNdXM5OGgzclIzNU1ZV0RoNHFRU1VSeXhnM1lZTTBqaS1vWnM4cGNOcjFqRkY2Zmt2RnQ2QW9zSUZJUWVKZ1hkS3VjRUdiTmZsRDUxN1c3RWp1ZVpqU0EzSUQwcURhRXQzanlxSDMzMXJDWnVWb2tDd04xb293V0RLaXo4QlF1SDMtcjZEbVJlR3JUUDVvTm9DT3RYQ3dTVU1Kdk1tLXhiR2k4Tk1uZFlJeTg1OHVaOTlab3hTSEVIYXh1ajFseERONkRrMzZWbnhLY2hvbm5sMmktRFNCTdIB-wFBVV95cUxOVlplbTRNWmhTWjZGRURaTF9XWGhMc3JZeTVKODJkdmtEaVV2QU16UGNJaG9YeHMzc3hNWjA1Z0NxakFpZDZhcGZ3d0lXN3F3Q0duY2ItSXB3VDdRdDM3cGxKOXdWeWloMWVnS0MxVDQtRXIxZFdxa1NJN2FyUTVPOEg4bXNoVklpZkZZVll6bE81UFpxbGo3aWE2Y0thcGY5LXZWVmE0Rkg3bnRpdDNYTzhNS2dRZmJoZm0xT3djX0hvR3c2SVlCd1R3dXFZX1FocmNtTllhWkRXXzVTM2UtdTM3bUpzQUNOYTctTXJoRXVpbGVNeHBRSlZaUQ?oc=5"
-      ],
-      "contexto": "Pacote fiscal: Relator derruba cobrança de imposto rural e muda IOF por IR para investimentos isentos O parlamentar acrescenta medidas relativas à tributação ao Sistema S, aos estoques de bebidas e aos produtos à base de nicotina, incluindo cigarros eletrônicos 09/12/2026 19h00 Atualizado 09/12/2026 19h22 O relator do projeto que prevê taxação de bets, big..."
-    },
     {
       "brandId": "mycapital",
       "colecao": "news",
@@ -39,63 +20,6 @@
         "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZXFyWkZ4TWp1T093X0hubnBaUG5VTUVIc25jRk9DcG8tOWtvbTNIR2VxeHFPa2J4Y1A1TmM0LW5pTlJHeXo5M3dYOVNaZS1zcE9wV1NQUy02S1haeWgyTGkwaHM4NEhiYlE1UzUyZWZTcmgzVmV0aHpkNUJaeU9DMUNDaVIxcTFQckplN1lWYWlLYVdiM3EycUJtbGoyUjcwNFgtTWp6VWVkYVRZLU54NU9xT05tTmVzanlGa2U0cHLSAcYBQVVfeXFMTXJsZDh1TVY3LWY5Yk5HSjBWa3NYQXNSTGZNQXdlOVhjZ1U4Qm90Mi1UWFhSM2J6dk9xS1BLN0FoaUlMN0tWbm9MNmJhQnVoVkhHZWIyd21Ya3JTUVZkY3M5QkswWjltekxCbG5LLTRtS1NYU1BsY1pzblZkYjdZR1lUSkZjMEI1M1JWMWFzYmxyTnlBMmt0bEk1aVZWTllhaTcxZExxWjNmOVEzQXZ0aDN3QmFCVTZxek1PTU94YkRkRkJWZkNR?oc=5"
       ],
       "contexto": "O projeto do pacote fiscal, que o Congresso terminou de votar na madrugada desta sexta-feira (11) e que ainda depende de sanção presidencial, cria uma alíquota de 5% de Imposto de Renda sobre os rendimentos de novas emissões de LCI, LCA, CRI, CRA e LIG a partir de 2027. A cobrança também passa a valer para os rendimentos que fundos imobiliários e Fiagros..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Câmara aprova projeto do ajuste fiscal que cria imposto de 5% sobre big techs e aumenta tributação de bancos e investimentos",
-        "url": "https://abcagora.com.br/2026/12/11/camara-aprova-ajuste-fiscal-big-techs/",
-        "source": "ABC Agora",
-        "date": "2026-12-11",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XMUpONFZDUlZQTndyQnl5QXVEdDZnTzdpeDNXOHlyYUtQRkFmaERQTm9MSzVhUUp4Sl9HX1lvT2ppXzJiV3BtR1pyckpXUjlRQUlES1hSaFFSOVZsSTc3dXZuMlhIQ2VfWFA3M0NaY09IcnI5NzBHVWhSVG5YUQ?oc=5"
-      ],
-      "contexto": "A Câmara dos Deputados concluiu, na madrugada desta sexta-feira (11), a votação do projeto de lei do ajuste fiscal (PL 6155/26), que institui a taxação sobre gigantes da tecnologia (big techs), eleva a carga tributária dos bancos e altera regras de isenção para aplicações financeiras. Com a análise finalizada após o retorno do texto do Senado, a proposta..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "FIIs e Fiagros perdem isenção em CRIs e CRAs no Senado; imposto de 5% pode pesar nos dividendos",
-        "url": "https://www.suno.com.br/noticias/fiis-fiagros-taxacao-cris-cras-dividendos/",
-        "source": "Suno - Investimentos Inteligentes",
-        "date": "2026-12-10",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYnpxNkZYUnVsR2xvX3JYa0pHTm1GUGRGUjQzQVRxYnFsbHp4X3Rodno0dU1DdU4tZzBmSDM4clZ0Sk9hUmJhV1ltR2hnVlJDQmxmSXVUVURSS09rOW82TkN0dzlPR0JEUWNTZDBubk11TDdjak5uLVBwVWhBak8wR9IBhgFBVV95cUxQa19nc3FUV3RwbE1nT1NkNE5yZXllRHZnVEtnLVdkSmFRQ1Vrd3pmSE1HcWc2bk0wN2NHVElVYzEwdjJrWnZEV1hmYkVlZHJaa1RxYUowNzd6a0NfR3ZPTE05MlF0bk4tQWNZeW1jbkQwWlJIYzNzNWFhd1JSS29ZZFZyYmZfQQ?oc=5"
-      ],
-      "contexto": "Agro FIIs e Fiagros perdem isenção em CRIs e CRAs no Senado; imposto de 5% pode pesar nos dividendos O que parecia um alívio para os investidores de fundos imobiliários durou menos de 24 horas. O Senado aprovou nesta quinta-feira (10) mudanças no pacote de ajuste fiscal que incluem a cobrança de 5% de Imposto de Renda (IR) sobre os rendimentos de títulos..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Governo prepara decreto para tributar investimentos hoje isentos de Imposto de Renda",
-        "url": "https://noticias.r7.com/brasilia/governo-prepara-decreto-para-tributar-investimentos-hoje-isentos-de-imposto-de-renda-07122026/",
-        "source": "R7",
-        "date": "2026-12-07",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDJsUGlfejMtNENzTVlTalhHSFJpNlEwRkxhdlFkdDFjLVhDMm5wR1hjTFdIc3pwWHZBdXRSLXpWZlNxaFB3S0U2SzVpN2lwRjN6WmJjWkpvOExEbm9sSHhjMXBVbE9lUXQ5TzBCcU9xLUdYTHFrOWJuMzZDVWl2dDFhZTNTcmQzeTlEeW92Y0haOTlwSXdHZWRvQjlpcGxYTmFPWkZqaTJqYUNIU2NLWFl6d25lUl9xZG1fanpjaHotR2xyb1E?oc=5"
-      ],
-      "contexto": "Governo prepara decreto para tributar investimentos hoje isentos de Imposto de Renda Equipe econômica pretende cobrar IOF equivalente a uma alíquota de 5% do IR e arrecadar R$ 4 bilhões em 2027 Brasília|Amanda Garcia, do R7, em Brasília LEIA AQUI O RESUMO DA NOTÍCIA Produzido pela Ri7a - a Inteligência Artificial do R7 O governo prepara um decreto para..."
     },
     {
       "brandId": "mycapital",
@@ -122,6 +46,100 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
+        "title": "Dividendos de FIIs podem cair com IR de 5% sobre fundos; entenda os impactos para o investidor",
+        "url": "https://www.estadao.com.br/einvestidor/onde-investir/dividendos-de-fiis-podem-cair-com-ir-de-5-sobre-fundos-entenda-os-impactos-para-o-investidor/",
+        "source": "Estadão",
+        "date": "2026-12-11",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZFhMaGtOQmVfT0tTZnNzN2owZ0JFN1pJSVQ5bzF6RW9XZ3lOSmNsZGxkVklqYThxSEFOY1B4VE9RU0lWLTU2eGNsaFd6LW05T1ZKRzUyVkREMjVpY0RvOXZQWHZXMGV6ZDdrTmpVQWNNb1dPQzFWYnZuaENGcEVyTmc2Q3JjM2VhTFhyNHo3d21pWGFjcDFjRG1zR29tMU8yYlJUWDFCc0QycDZwYVhhUHBpcnpLVnpZbGtvTWxaVXMwX2Eya2pnYWRaNzhOdHhuMVpoU0cyT1gwV3hidzQ40gHkAUFVX3lxTE96N291MUhlb3JoZHIwVHFUeG4zakZ2RGZJb1Nld09mV3dBdVNqdzZuR0xtNFdZRzV6Qmw1b3lJNTdTMHVrZXBhQ3kySnZqdzQyU0l0RUFWbXpFMFl3ekpvX1RSZG5FR2pxLXZPTFhrLTJ4Ym1OYWJfN2pqYWVmYWVwN1g2ZUZ1NTlrYUZNd2JJdDdzMGlmeWR3SFNVeTI2WGNBWkFoTDlWcEZ4WXBuZ2FZRG5DV3Zlc0VscGRMSnpqQm9FTU5RY0FmWVhIZ20tTXMzTkFjZ1pGYm5MTlNGYVkyeUhqWA?oc=5"
+      ],
+      "contexto": "Gerando resumo Um projeto aprovado no Congresso Nacional prevê que Fundos de Investimento Imobiliário (FIIs) passarão a pagar 5% de Imposto de Renda (IR) sobre os rendimentos que receberem de títulos de renda fixa atualmente isentos. O texto aguarda sanção presidencial."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Senado aprova imposto de 5% sobre LCI, LCA e outros investimentos hoje isentos",
+        "url": "https://spdiario.com.br/noticias/economia/senado-aprova-imposto-de-5-sobre-lci-lca-e-outros-investimentos-hoje-isentos.html",
+        "source": "Diário de São Paulo",
+        "date": "2026-12-10",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTnBWQzF0aFZBb200SWRqbmJZYmZLZHpoQ3hUVUhFNHNvb2xGYXgxaElCNWVGVDBwZG9OZDVQaXFJRlRsdDBxYXoxdE0yZkpzWFlEbTV2SjducEJDRmoyVldGSDdxMGVQeTZ2Y1o1WnowNkI5bVhobjVLN005OEZFUnNHRElURlUxcGY0MGR2RmFhRWV6cFlJb1RnME5WR2Z4SjFXc2hoN0d0ZTFXdmJXeHdJMnByaXhqVFpLdEJjZDXSAcYBQVVfeXFMTnBXdkFCSGVvU3NBVHdoUy1PN05jZHFEcnE3N0lDaThJR0ZxTWpXTFdSS21BTWI4NEZfSmlhdkVFcVQzYWRaVGlxQmVVOWxNaGxxRGNRT0NJWTM4eFA5YU1fMm5ZekJwV05JWG9GdzY3LUMxeThmQnVlWGlUYmRxU2N6MVVpN2tqTl9MM2tYZjFpMHpaNDVQUk9ldHRDRmVCbC1mNm1Xc1c0VW8tMTFpZ2RyR1dJN2NPNWllRFNteVFBWVVEdHRB?oc=5"
+      ],
+      "contexto": "Projeto prevê cobrança sobre os rendimentos de títulos de renda fixa e altera regras para fundos imobiliários e do agronegócio; texto retorna à Câmara após mudanças Raissa Oliveira Publicado em 10/12/2026, às 17h47 O Senado Federal aprovou nesta quinta-feira (10) a cobrança de Imposto de Renda (IR) de 5% sobre os rendimentos de aplicações financeiras que..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Câmara aprova tributação de big techs e alta de impostos sobre bancos e investimentos",
+        "url": "https://conexaomarilia.com.br/2026/12/14/camara-aprova-tributacao-de-big-techs-e-alta-de-impostos-sobre-bancos-e-investimentos/",
+        "source": "Conexão Marília",
+        "date": "2026-12-14",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcE5VcnFfMHJRb3NQZURrNlM1MHhGQWR0aEFkbkRNNHpkN1dtbkthZnN3UW1JYTlaT0FwZzFnNXg3SzFjczlDem9HSzFNbnZIODJyZEl2NzVBZkNqN2M2OTZsU1VLUm9ubVNSUW5qcmZwckVBeEFZcVI4SDlUSmZ3cnJOcDdaMEZ4RnRsM1dsbjFrMFREYlBPQ1dXZXFSUkVHWVRsejZ4NC1MMnFEVXFvQnZnYVVObEd5VWxXZ2xHSWhFODFvd3c?oc=5"
+      ],
+      "contexto": "Câmara aprova tributação de big techs e alta de impostos sobre bancos e investimentos Concluiu a Câmara dos Deputados, na madrugada desta sexta-feira (11), a votação do Projeto de Lei 6155/26, que tributa as big techs e eleva impostos sobre bancos e investimentos. Prevê o pacote, segunda fase do ajuste fiscal do governo, economia de cerca de R$ 78 bilhões..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Adeus à isenção: aplicações antes livres de IR serão taxadas; entenda",
+        "url": "https://economia.uol.com.br/mais/ultimas-noticias/2026/12/12/adeus-a-isencao-lca-lci-lig-cra-e-cri-pagarao-5-de-ir-a-partir-de-2027.htm",
+        "source": "UOL Economia",
+        "date": "2026-12-12",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX3QzdzNicjRaMnNfM0dINXBGWnVfakoyZnVUZXNiS2pnZ2sxV3pPbHhEOUJkR1lGMEhnZ2JlcFp4bm8xbWZleUtiNUw1LUNkYmEzWG5WWHAyZ1NwVUdFd3Z4UmxJSXJYREt0Vmt5X1ZYVTVia2o1eVctYkJrOURYaXc1c1FzeXhHVFlhZVNiRWtKLWh2YzFWclFrYkpLcUxOZ1Zpd0FSTXR2WFpIaklQRVdBV2xlRXc4VVBZbmhjZlVwMGViTFdRYmJ4Q0dYVi1F?oc=5"
+      ]
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "FIIs e Fiagros perdem isenção em CRIs e CRAs no Senado; imposto de 5% pode pesar nos dividendos",
+        "url": "https://www.suno.com.br/noticias/fiis-fiagros-taxacao-cris-cras-dividendos/",
+        "source": "Suno - Investimentos Inteligentes",
+        "date": "2026-12-10",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYnpxNkZYUnVsR2xvX3JYa0pHTm1GUGRGUjQzQVRxYnFsbHp4X3Rodno0dU1DdU4tZzBmSDM4clZ0Sk9hUmJhV1ltR2hnVlJDQmxmSXVUVURSS09rOW82TkN0dzlPR0JEUWNTZDBubk11TDdjak5uLVBwVWhBak8wR9IBhgFBVV95cUxQa19nc3FUV3RwbE1nT1NkNE5yZXllRHZnVEtnLVdkSmFRQ1Vrd3pmSE1HcWc2bk0wN2NHVElVYzEwdjJrWnZEV1hmYkVlZHJaa1RxYUowNzd6a0NfR3ZPTE05MlF0bk4tQWNZeW1jbkQwWlJIYzNzNWFhd1JSS29ZZFZyYmZfQQ?oc=5"
+      ],
+      "contexto": "Agro FIIs e Fiagros perdem isenção em CRIs e CRAs no Senado; imposto de 5% pode pesar nos dividendos O que parecia um alívio para os investidores de fundos imobiliários durou menos de 24 horas. O Senado aprovou nesta quinta-feira (10) mudanças no pacote de ajuste fiscal que incluem a cobrança de 5% de Imposto de Renda (IR) sobre os rendimentos de títulos..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
         "title": "IOF nas LCIs e LCAs, mas FIIs e Fiagros de fora: como o mercado está vendo a tributação nos isentos",
         "url": "https://www.moneytimes.com.br/iof-nas-lcis-e-lcas-mas-fiis-e-fiagros-de-fora-como-o-mercado-esta-vendo-a-tributacao-nos-isentos-mlim/",
         "source": "Money Times",
@@ -134,25 +152,6 @@
         "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc3pzUU1OYTFjZ0pPWUNrdGxIUE5rWTdjTmxNVk5LQXJJVENoVC1Zanh6azR1OU9TUW9PekpDQjhzOVF4SVUtaE5pWUl3R0o4LTdtMkc2WVJNM0llVHFicXUzZk92a2NnZjhNWElUZ1pZUjBXenJYU3lKUkR3bVZXSU1walZVQ2N5N0wtWUxBaEp5bTgySy1KXzZ6dGJSd1dyajU0NzYtQlFBb09naEhvbDZaNjNlQ0hXWjlOSlhjdzVWSDBRODNyOXExUFY5dw?oc=5"
       ],
       "contexto": "IOF nas LCIs e LCAs, mas FIIs e Fiagros de fora: como o mercado está vendo a tributação nos isentos A proposta do governo de cobrar IOF (Imposto sobre Operações Financeiras) sobre títulos incentivados a partir de 2027 ainda carece de detalhes, mas os agentes financeiros já trabalham com algumas hipóteses sobre como a medida será implementada. A principal..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Dividendos de FIIs podem cair com IR de 5% sobre fundos; entenda os impactos para o investidor",
-        "url": "https://www.estadao.com.br/einvestidor/onde-investir/dividendos-de-fiis-podem-cair-com-ir-de-5-sobre-fundos-entenda-os-impactos-para-o-investidor/",
-        "source": "Estadão",
-        "date": "2026-12-11",
-        "tag": "Dividendos",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZFhMaGtOQmVfT0tTZnNzN2owZ0JFN1pJSVQ5bzF6RW9XZ3lOSmNsZGxkVklqYThxSEFOY1B4VE9RU0lWLTU2eGNsaFd6LW05T1ZKRzUyVkREMjVpY0RvOXZQWHZXMGV6ZDdrTmpVQWNNb1dPQzFWYnZuaENGcEVyTmc2Q3JjM2VhTFhyNHo3d21pWGFjcDFjRG1zR29tMU8yYlJUWDFCc0QycDZwYVhhUHBpcnpLVnpZbGtvTWxaVXMwX2Eya2pnYWRaNzhOdHhuMVpoU0cyT1gwV3hidzQ40gHkAUFVX3lxTE96N291MUhlb3JoZHIwVHFUeG4zakZ2RGZJb1Nld09mV3dBdVNqdzZuR0xtNFdZRzV6Qmw1b3lJNTdTMHVrZXBhQ3kySnZqdzQyU0l0RUFWbXpFMFl3ekpvX1RSZG5FR2pxLXZPTFhrLTJ4Ym1OYWJfN2pqYWVmYWVwN1g2ZUZ1NTlrYUZNd2JJdDdzMGlmeWR3SFNVeTI2WGNBWkFoTDlWcEZ4WXBuZ2FZRG5DV3Zlc0VscGRMSnpqQm9FTU5RY0FmWVhIZ20tTXMzTkFjZ1pGYm5MTlNGYVkyeUhqWA?oc=5"
-      ],
-      "contexto": "Gerando resumo Um projeto aprovado no Congresso Nacional prevê que Fundos de Investimento Imobiliário (FIIs) passarão a pagar 5% de Imposto de Renda (IR) sobre os rendimentos que receberem de títulos de renda fixa atualmente isentos. O texto aguarda sanção presidencial."
     },
     {
       "brandId": "mycapital",
@@ -178,18 +177,33 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Renda fixa, dólar e Bolsa seletiva: o mapa de 2027 traçado no Onde Investir InfoMoney",
-        "url": "https://www.infomoney.com.br/onde-investir/renda-fixa-dolar-e-bolsa-seletiva-o-mapa-de-2027-tracado-no-onde-investir-infomoney/",
-        "source": "InfoMoney",
-        "date": "2026-12-11",
+        "title": "Investimento no exterior: prejuízo pode fazer contribuinte pagar menos IR",
+        "url": "https://sbtnews.sbt.com.br/noticia/economia/investimento-no-exterior-prejuizo-pode-fazer-contribuinte-pagar-menos-ir",
+        "source": "SBT News",
+        "date": "2026-12-14",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcnF6WjN2djF3OExURzB1b0k1bWF2NmIwa3BySE9MbWEtOGRydXNoQ2Y1U3Q2cEVSX3dubFB5RkRDcG1DeGFldGJUOWFGWG1yR0tJRWtMekJDUk9KdWJDa3ltUDk0b0lHNXpTTzEyVlBCRU9oekd6WUJic2F6REE5bXhDbnZwVEVKSFRZY0Z1RUdldV9TcGNhYVVmRnpaTElWeG1QeGFONGFHYlY2OXZtWkJhOFNTSFh5TEtpT0pDNnRpMW5fR1HSAcsBQVVfeXFMUGVYUktDUTh4cUF0b3FEZzZMNUhxQkhnTmJIZlNnQklPLU4yNGg2dFZIYktUQTU4YzlqdnVzT2RDaHo2ODNMRmlNSTljeXhKcjQ1UFQ2blFtQlc5M3VMTzJZY21hampjLTR0eHJUMnlqNzEtYUxRYUNYUVBmZFhVRUxVTzJJTXQ5RE54Uml6MU9td2FsQm9PWm1jSFBXdlRMVEU0cS13dEJvUml1bnhGSXFTQ29hVmYzN2N5dXZrVlRiT2ZLbXNXMk52RzA?oc=5"
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN1Exb2swMGVnWFBLWjJhcm5yQm9HUmtqb0cyQjZhSnA5QWxzSEhfd3E5THMySVo5ZExUVms0YnFnRjZuS3VHYXBNeW4yR2lQaTZudHI4b3NPak9jOFZ0cWJFZFN5X0NrMngyTUZzWVo3S1VJR1FnT0hlSUFQM0dlQW5WTnNycEgzWVppdGcyWDg3Zi0xZG5mZGJuMU1OcDYzWVk3ZmJfMGtuVGM1MnJWZWJRSERLTlU?oc=5"
       ],
-      "contexto": "Economia perto da estagnação, inflação pressionada, juros altos por mais tempo e um ajuste fiscal visto como insuficiente. Esse foi o cenário desenhado pelos convidados do Onde Investir InfoMoney 2027, evento online e gratuito realizado de 7 a 11 de dezembro."
+      "contexto": "Investimento no exterior: prejuízo pode fazer contribuinte pagar menos IR Investidores podem usar perdas com ações, ETFs e outros ativos internacionais para reduzir o imposto sobre ganhos e dividendos recebidos fora do Brasil Declaração do Imposto de Renda na Receita Federal | Divulgação Quem investe no exterior e teve prejuízo com ações, fundos ou outros..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Renda fixa, dólar e Bolsa seletiva: o mapa de 2027 traçado no Onde Investir InfoMoney",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcnF6WjN2djF3OExURzB1b0k1bWF2NmIwa3BySE9MbWEtOGRydXNoQ2Y1U3Q2cEVSX3dubFB5RkRDcG1DeGFldGJUOWFGWG1yR0tJRWtMekJDUk9KdWJDa3ltUDk0b0lHNXpTTzEyVlBCRU9oekd6WUJic2F6REE5bXhDbnZwVEVKSFRZY0Z1RUdldV9TcGNhYVVmRnpaTElWeG1QeGFONGFHYlY2OXZtWkJhOFNTSFh5TEtpT0pDNnRpMW5fR1HSAcsBQVVfeXFMUGVYUktDUTh4cUF0b3FEZzZMNUhxQkhnTmJIZlNnQklPLU4yNGg2dFZIYktUQTU4YzlqdnVzT2RDaHo2ODNMRmlNSTljeXhKcjQ1UFQ2blFtQlc5M3VMTzJZY21hampjLTR0eHJUMnlqNzEtYUxRYUNYUVBmZFhVRUxVTzJJTXQ5RE54Uml6MU9td2FsQm9PWm1jSFBXdlRMVEU0cS13dEJvUml1bnhGSXFTQ29hVmYzN2N5dXZrVlRiT2ZLbXNXMk52RzA?oc=5",
+        "source": "InfoMoney",
+        "date": "2026-12-11",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      }
     },
     {
       "brandId": "mycapital",
@@ -216,18 +230,14 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Consulta sobre imposto de dividendos acaba hoje",
-        "url": "https://realnews.com.br/receita-consulta-imposto-dividendos-altas-rendas-13-dezembro-2026/",
-        "source": "Real News",
-        "date": "2026-12-13",
-        "tag": "Dividendos",
+        "title": "Isencao do Imposto de Renda ate R$ 5 mil veja como funciona a tabela e a declaracao de 2027",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMTRGOVcxQUhUYVJ2c0lfNHpZRmR2MGZoSkRNb2pHdDF6VFJ1WW90bFc0dFMzNlJ0T3NINk9QRnFoZVpkSGVHVG5NeURELWMweHBBRTdGWWhLSEpnYVBhVExGcy1kWWJjbU52Y0E0bm92b1J5UDN5eDA5M0hRTFowMGthT0FwNF9hZmVQSThSV1k?oc=5",
+        "source": "Imprensa 24h",
+        "date": "2026-12-10",
+        "tag": "Declaração",
         "summary": "",
         "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbVQ1OTA3ZHdwU25tV2l5UFptN1RDSHFVUEo3OUJ2LXc4amYzTjkzLUdfMDhEVG80WDJmLXo2R1dGeTVDd3FWQThoUWV1elZIOWFPTzFqZmJpNnNheVZrWVBIX056ZkFmUExnZDA3V2tNa3BVeGZZYko5Smt5bUdVUEJKNUpseHc2Vm1ic2o1bDNVNEp6?oc=5"
-      ],
-      "contexto": "A Receita Federal encerra neste domingo (13) o prazo para sugestões sobre a regulamentação do Imposto de Renda mínimo das altas rendas e da cobrança sobre lucros e dividendos. Quem quiser sugerir mudanças ainda pode enviar contribuições."
+      }
     },
     {
       "brandId": "mycapital",
@@ -235,18 +245,33 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "IRPF 2027: como funcionará a declaração com a nova isenção e o risco para quem teve duas rendas em 2026",
-        "url": "https://diariodorio.com/economia/2026/12/07/irpf-2027-como-funcionara-a-declaracao-com-a-nova-isencao-e-o-risco-para-quem-teve-duas-rendas-em-2026.html",
-        "source": "Diário do Rio",
-        "date": "2026-12-07",
+        "title": "Quem ganha até R$ 5 mil terá de declarar Imposto de Renda em 2027? Entenda as regras",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6S096UGxrWHFzOGZ6NnA2c1pZVDRVTm8wZWdrdVppOVB6REFkbEpUWnJPNkFXNzRoOE9Rb0poS092elVETHEwRGNoVEd1ZExjQjlVallzcDRWdGFkT2U1M1J0bkhleDBPR3ludTNCRF81YTdUaDA5TW1vNDQ?oc=5",
+        "source": "NCNews",
+        "date": "2026-12-14",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      }
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Isenção de IR por doença grave: quem tem direito e laudo",
+        "url": "https://imprensa24h.com.br/isencao-imposto-renda-doenca-grave-aposentado-pensionista-laudo-oficial/",
+        "source": "Imprensa 24h",
+        "date": "2026-12-14",
         "tag": "Declaração",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTl9Hamc1Wm5XQWZkS0pHZktheGJiZmxqT1JidTdmbUxNVmVWQmdxcUtIRzVEejRUTDEzenI1Nmx4SGdhdlpib1c0bFpBbC1hTnpuZy12M3owRWtYRUhiTndCQ3lBLXh4RWFDcmVzNzh3UHFWSmprMUE1ZWFqUVNBbVdaTjVHRV9UdDViU1JBeHBTTUpSa1hHbGZvZHEtdzRQd2hxLXFkUjlCVVctNXFKTW1Kbml2eVdPWm1zXzI5MDFGd2E4cDVWR21WaG5XXzJRSUdVMkFLVnZDcGc5U1B2X1dFT0Nrdw?oc=5"
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0cxcHRlUXdRcEFjMkVkaFZiMVo2M0Y4aUs0ZF9SWkhNNUpPZXJCaVRUS29URXZ1eHhOQm1mZzBUZ0NTY0pVaUdwTkNDWjJMQkhORlBtSDdKYUY1SUdTVXJWeDc3Zm96RmdKOVZ5MjIxX0psXzdFbmVvTDBKcjNOencwUVh3SmlKeVZvX29iWVJtX1lybnI1NTlFWVlsRVRG?oc=5"
       ],
-      "contexto": "A entrega do Imposto de Renda Pessoa Física (IRPF) em 2027, referente aos ganhos de 2026, vai inaugurar um cenário novo para milhões de brasileiros. Será o primeiro ajuste anual sob a regra que zerou a cobrança mensal para quem recebeu até R$ 5 mil tributáveis e criou um desconto progressivamente menor para rendas entre R$ 5.000,01 e R$ 7.350."
+      "contexto": "Isenção de IR por doença grave: quem tem direito e laudo Foto: Kristin Hardwick / Wikimedia Commons (CC0 1.0) Aposentados, pensionistas e militares na reserva ou reformados diagnosticados com doença grave prevista na Lei nº 7.713/88 podem obter a isenção do Imposto de Renda sobre o benefício, inclusive sobre o 13º salário, conforme explica a Receita..."
     },
     {
       "brandId": "mycapital",
@@ -255,17 +280,13 @@
       "mediaType": "",
       "doc": {
         "title": "Imposto de Renda terá nova regra em 2027; veja quem poderá ficar isento",
-        "url": "https://www.nsctotal.com.br/economia/imposto-de-renda-tera-nova-regra-em-2027-veja-quem-podera-ficar-isento",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajdjWDZFRWIwM3hzOEtNVDFueXFmTzdoY3FvblBOcE9MemtkLXQ3c0VudHlhNUhtZlZBY2lpdVE4eW9xMDFPbFpBNTIxZ0RtYzIyMWo4cV9MRHJTMnp1Zmw3cHM4bDdrRGZBZUtRekxlcmNMR3VlYV9jekhBbnR0dHhtTnZSaHBYMndvQ3NTR2Q0MWlHYmZ2eGVndVhjdzg3T2pOZThvWm1vWHM?oc=5",
         "source": "NSC Total",
         "date": "2026-12-11",
         "tag": "Declaração",
         "summary": "",
         "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajdjWDZFRWIwM3hzOEtNVDFueXFmTzdoY3FvblBOcE9MemtkLXQ3c0VudHlhNUhtZlZBY2lpdVE4eW9xMDFPbFpBNTIxZ0RtYzIyMWo4cV9MRHJTMnp1Zmw3cHM4bDdrRGZBZUtRekxlcmNMR3VlYV9jekhBbnR0dHhtTnZSaHBYMndvQ3NTR2Q0MWlHYmZ2eGVndVhjdzg3T2pOZThvWm1vWHM?oc=5"
-      ],
-      "contexto": "A declaração do Imposto de Renda de 2027 terá novas regras para milhões de brasileiros. A principal mudança é a isenção do pagamento do tributo para quem recebe até R$ 5 mil por mês."
+      }
     },
     {
       "brandId": "mycapital",
@@ -311,94 +332,14 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Reforma tributária e ajuste fiscal: o que muda para as empresas em 2027?",
-        "url": "https://www.migalhas.com.br/quentes/470228/reforma-tributaria-e-ajuste-fiscal-o-que-muda-para-empresas-em-2027",
-        "source": "Migalhas",
-        "date": "2026-12-10",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNTVRbHVxeUhOQ0VRYk5PSXdBa3NSTWtMMTRMeXdsU1p6azdVOW5pakdkNzRUVWRUaEtZTGE4Ml8yN1pfckFJeWk4dE5zNnNXWFhlckFzSWRjcUtEUllibmNxczRILUFkSkNmUzdDM0o1dlA0Q2V2SVMyVF9haVVhMlhDTGNNVjB4MFVLRjV4cWZ4OE9XVUZlRXhEb2hLTUFVZjF0YXhwY2I2a3BUekFR?oc=5"
-      ],
-      "contexto": "Reforma tributária e ajuste fiscal: o que muda para as empresas em 2027? Fim do PIS e da Cofins, redução de benefícios fiscais e propostas de tributação de bancos e plataformas digitais compõem o cenário tributário do próximo ano."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Ajuste fiscal: Câmara aprova novos impostos para 2027",
-        "url": "https://jornalcontabil.com.br/noticia/ajuste-fiscal-camara-aprova-novos-impostos-para-2027/",
-        "source": "Jornal Contábil",
-        "date": "2026-12-10",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOE9pZTBWUFNvMjN5ZjJRN0dhMjVLLWpOREV5R3ZaX2JwN0lDLXFUU2M0WnB4RWNHSWhOaC1Fbks2akc5aHlobXRZczRjbjRjZzlNLVBVMzZJczc5N2hQQXZaTThIbVc0VWJWVzBzX0xDNmNSb1JHWVREWXE4ZnFIRk8yZnAtTVhIb3pfOWk4M29UMGhhYlHSAZsBQVVfeXFMTzBsMmZVRnYtMkZQeXFseDBTaFEtemk0a1dXa1pQQlJPT1ZFM2t3ckdVc1dHUDZYWm90cEVOV2dQRmlEeVNaY20tMEZLSzg5cEszTkhqeExQUWg2Nk04ZHJzYkFXaFBiUkRqSXRldnVwblplM1hPZ0VHalkzX1N6cmZYaUJpUG9RUThMYTJCalpXd3NhRnlzMFE3UDQ?oc=5"
-      ],
-      "contexto": "Reforma Tributária Ajuste fiscal: Câmara aprova novos impostos para 2027 Projeto prevê tributação de grandes empresas de tecnologia, aumenta cobrança sobre bancos e títulos hoje isentos e altera regras de arrecadação A Câmara dos Deputados aprovou o Projeto de Lei 6.155/2026, que integra a segunda fase do pacote de ajuste fiscal do governo federal. A..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Ibovespa B3 cai, segue exterior e fecha semana com -3%; dólar cai a R$ 5,75",
-        "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575/",
-        "source": "Bora Investir",
-        "date": "2026-12-11",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeDBPb1BCVFRwSWh2VUhHTklSMUZxcWczeENTNFhxLTdsWVk1Umh1R0FjWlJ6aXptbUdqQ0RldmVuVkI1TGFIdUw3bWp4LUY5TFdlT1phdjQ5M1lQX19qTy00RVpTVTZLbXk2QmVSSnNMbFFwbzhRQVZENThZX2dnb1gtdmR0eFVjMGJCS0dRTUUybjhvcGRzQkhIZVpLTFY2ekN6XzNod2YwVERNT0p6dG1TM2h0MDhzbVE?oc=5"
-      ],
-      "contexto": "Ibovespa B3 cai, segue exterior e fecha semana com -3%; dólar cai a R$ 5,75 Veja como se comportaram o Ibovespa B3 e o dólar nesta sexta-feira (11) e o que movimentou os ativos Em pregão com oscilações entre a valorização e a baixa, o Ibovespa B3 não conseguiu se desvencilhar do exterior e fechou a semana em queda de 3%. Nesta sexta-feira (11), a principal..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "CPR pública soma R$ 11,4 bi na B3 e fica fora do IR de 5% que atinge LCA e CRA",
-        "url": "https://melhorinvestimento.net/noticias/cpr-publica-b3-isenta-ir",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rcW1KV3pvT0tMM051RkhKT1Bxak1BYjZfSDBzMDVxVnpUNWZiMFBfYXhNLTgycEYzSVYtS3ZWTHZVMnp3VThNM3dnamFCLXZaS1NzbXQtTzVqOWFCNHhkeEo3RU94UTY4Mzg0c3JWLWtxUQ?oc=5",
         "source": "melhorinvestimento.net",
         "date": "2026-12-11",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMickFVX3lxTE1rcW1KV3pvT0tMM051RkhKT1Bxak1BYjZfSDBzMDVxVnpUNWZiMFBfYXhNLTgycEYzSVYtS3ZWTHZVMnp3VThNM3dnamFCLXZaS1NzbXQtTzVqOWFCNHhkeEo3RU94UTY4Mzg0c3JWLWtxUQ?oc=5"
-      ],
-      "contexto": "CPR pública soma R$ 11,4 bi na B3 e fica fora do IR de 5% que atinge LCA e CRA As emissões de CPR pública na B3 chegaram a R$ 11,4 bilhões em 2026, alta de 90%. O título ficou fora do IR de 5% que o Congresso aprovou para LCA, LCI, CRI e CRA novas."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "B3 passa a aceitar FIIs como garantia em operações a partir desta segunda-feira, 11",
-        "url": "https://www.nordinvestimentos.com.br/blog/fiis-como-garantia/",
-        "source": "Nord Investimentos",
-        "date": "2026-12-07",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZRWhtTFl2WmVXWWgtWVMtQjJZQnRiU0ZTd2dXNHNJNkhHNG9ZVmNoVDN3MDk0UDM4UFpUajBudlB1WUx2SlNxSHc0UXoyWkJ2dFVmcjFfYnQycWtBLWVlUl81UGFObGswR0JJSnhB0gFzQVVfeXFMT1BpQzE0dHdNRFdlSjlVamJaZG9wRkFteE9MTUxJcmN1Y055aE5zclc2V010LVpDWDVzQkVreTVBZ3RSNEl0TFpTaEZPeGVrZU82VVczTWxqTHJEa3hydTBJWjhvV0ZOelR2eDV4MXBfbUN4Yw?oc=5"
-      ],
-      "contexto": "B3 passa a aceitar FIIs como garantia em operações a partir desta segunda-feira, 11 FIIs como garantia passam a ser aceitos pela B3 em operações que exigem margem, mudando a dinâmica do mercado de fundos imobiliários e trazendo novos riscos, e também oportunidades, para investidores. A medida entra em vigor nesta segunda-feira, 11 de maio de 2026."
+      }
     },
     {
       "brandId": "mycapital",
@@ -425,24 +366,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "IR de 5% sobre LCI e LCA vale só para emissões de 2027",
-        "url": "https://www.spacemoney.com.br/investimentos/renda-fixa/tributacao-lci-lca-cri-cra-fii-fiagro-2027/",
-        "source": "SpaceMoney",
-        "date": "2026-12-11",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOREpfMVhyb01aV2tpaU5SZGpCX1VrVXhINl84aF9NNnhnZWFsSHpKak81X3p5UHM2SXVEbngwV2poSGJBYVliQlZmSTVDcXlxWXVqcnlFMTR0LUhubzRidDR6Uy01SDhILUxOV2d5WlJQMDFfZHM4ZmgzakFsS1g1RUZMSmxtb0E4N3RiLVF0WGQ2NEhPb0tJZG5vWU1wRXM?oc=5"
-      ]
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "Professor Mira: IOF na LCI e LCA; entenda como a pressa pode custar mais que o imposto",
         "url": "https://borainvestir.b3.com.br/colunistas/professor-mira/iof-na-lci-e-lca-entenda-como-a-pressa-pode-custar-mais-que-o-imposto/",
         "source": "Bora Investir",
@@ -455,10 +378,71 @@
         "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdW9Xb1NDVlh3djUxdW5FckhWSEZpQXVIeFNLZjltdl9aMXZrWnllQ2dTTkk1cnJ0WEM5RmcwYWFHWmZIbGk5ZkFacXF2NnNiUC1SR1M5bklMOEtyOG1USXlpRUwtNF9SeExSRGUxQmIzQmlTTW9YekF3Y0xkajdaeHdBb3Jta3dYbXk0VTNRS3VhR1dRVUFXSk5tRGtaQzdvUU9QWFZ3V25qODM5QXdfVmdLdzlkS1VuX0VWVVBSR2xTc2wwMVE?oc=5"
       ],
       "contexto": "LCI, LCA e LC Professor Mira: IOF na LCI e LCA; entenda como a pressa pode custar mais que o imposto O ministro da Fazenda, Dario Durigan, anunciou um IOF com peso equivalente a 5% de IR sobre a LCI, LCA e outros papéis incentivados Professor Mira Investidor profissional, Analista CNPI-T (Apimec), mestrando em Economia, com MBAs em Gestão de Investimentos,..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Dólar sobe e Ibovespa cai após novo pacote fiscal",
+        "url": "https://seucreditodigital.com.br/dolar-sobe-ibovespa-cai-pacote-fiscal/",
+        "source": "Seu Crédito Digital",
+        "date": "2026-12-08",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zS1RaMXVOMVlnXzFyMy1fTXEwU0RZaU5pOG8xdmhHd1lBTXFnWkx5QUJOc0dLZVpWY3Iyc084NThjNTBacHpZMzNsRTVYRl9QMTY2Z0FFcGs4dU5QQUhfSzl4enJldEVnMjJaWnFBZXlpWTRDTnc2Z2tydw?oc=5"
+      ]
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Seis índices de renda variável registram valorização acima de 20% em novembro",
+        "url": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/indices/seis-indices-de-renda-variavel-registram-valorizacao-acima-de-20-em-novembro/",
+        "source": "Bora Investir",
+        "date": "2026-12-14",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYUg4bmR5dzhLdVVoVW0zSkhETmJpZ2hkRU96a1lqY1lZYUFYeG5QbFFoc3N5Skd4RkF3Y19Sdks0NXZXMFFLWWZrYWlrNWJUZGFRemRFRXE0endaa0lBSTFGb2ZkcFNMRmV5ZlpJaUlUdkNwcUIxLWs0S3ZtNW5ieE1jcThZdjk1RzJoWHJ2MmdxMEV6U0J2M2hBb2RxemNYU2s5ZXRlMmFDVUJPVm9PeEg2cjROZk03ckh3bW9ZRWtTOGtFZkJOUTFOTUdQdTBSVnpQTE1jekh1YlNMNGpDbzZnQXdhLXRQa1E?oc=5"
+      ],
+      "contexto": "Seis índices de renda variável registram valorização acima de 20% em novembro Indicador Smart High Beta B3 lidera o ranking, com avanço de 35,94% no período O Índice Bovespa Smart High Beta B3 (IBHB), que mede o desempenho médio dos ativos de maior negociabilidade, representatividade e que possuem maior sensibilidade às mudanças nos retornos do mercado, foi..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "CPR na B3: R$ 11,4 bi e o que muda na renda fixa",
+        "url": "https://www.ativovirtual.com.br/avnews/artigos/cpr-na-b3-r-114-bi-e-o-que-muda-na-renda-fixa",
+        "source": "ativovirtual.com.br",
+        "date": "2026-12-11",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaEZZN1FkMGlPcDFibDhQaXpLdktVaWg3SWllQklSaERBSlRVNUU1M01BeEdzc0c0cy0yZ1VqRHBVbmVBUHpRUjEzd0VIU1ctUVg0TkhEa1NzU0FMT0hTWVpuVXJsUTJyQktOX3VpYVE3bXlaQjdGOUthVXlfNEdwTUgyZ09ybjNJaDRzaEdHaVUtMllDOS0w?oc=5"
+      ],
+      "contexto": "R$ 11,4 bilhões em CPRs e o encosto nos CRAs As ofertas públicas de Cédula de Produto Rural (CPR) movimentaram R$ 11,4 bilhões na B3 em 2026, alta de 90% sobre os R$ 6 bilhões de 2025, conforme dados da bolsa. O montante ficou logo atrás dos R$ 12,3 bilhões captados por meio de Certificados de Recebíveis do Agronegócio (CRA) no mesmo intervalo, distância..."
     }
   ],
   "avisos": [
-    "Grana Capital (blog https://blog.grana.capital/feed/): HTTP 404"
+    "Myprofit (YouTube): HTTP 503",
+    "Grana Capital (YouTube): HTTP 503",
+    "Grana Capital (blog https://blog.grana.capital/feed/): HTTP 404",
+    "Kinvo (YouTube): HTTP 503",
+    "Gorila (YouTube): HTTP 503",
+    "Investidor10 (YouTube): HTTP 503"
   ],
   "arquivos": []
 }
