@@ -1,7 +1,26 @@
 {
-  "geradoEm": "2026-12-16T04:17:10+00:00",
+  "geradoEm": "2026-12-16T19:25:07+00:00",
   "fonte": "coletor (GitHub Actions)",
   "itens": [
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Pacote fiscal: Relator derruba cobrança de imposto rural e muda IOF por IR para investimentos isentos",
+        "url": "https://cbn.globo.com/economia/noticia/2026/12/09/pacote-fiscal-relator-derruba-cobranca-de-imposto-rural-e-muda-iof-por-ir-para-investimentos-isentos.ghtml",
+        "source": "CBN",
+        "date": "2026-12-09",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSFZUeXpFZ3pKUFVSUVZNdXM5OGgzclIzNU1ZV0RoNHFRU1VSeXhnM1lZTTBqaS1vWnM4cGNOcjFqRkY2Zmt2RnQ2QW9zSUZJUWVKZ1hkS3VjRUdiTmZsRDUxN1c3RWp1ZVpqU0EzSUQwcURhRXQzanlxSDMzMXJDWnVWb2tDd04xb293V0RLaXo4QlF1SDMtcjZEbVJlR3JUUDVvTm9DT3RYQ3dTVU1Kdk1tLXhiR2k4Tk1uZFlJeTg1OHVaOTlab3hTSEVIYXh1ajFseERONkRrMzZWbnhLY2hvbm5sMmktRFNCTdIB-wFBVV95cUxOVlplbTRNWmhTWjZGRURaTF9XWGhMc3JZeTVKODJkdmtEaVV2QU16UGNJaG9YeHMzc3hNWjA1Z0NxakFpZDZhcGZ3d0lXN3F3Q0duY2ItSXB3VDdRdDM3cGxKOXdWeWloMWVnS0MxVDQtRXIxZFdxa1NJN2FyUTVPOEg4bXNoVklpZkZZVll6bE81UFpxbGo3aWE2Y0thcGY5LXZWVmE0Rkg3bnRpdDNYTzhNS2dRZmJoZm0xT3djX0hvR3c2SVlCd1R3dXFZX1FocmNtTllhWkRXXzVTM2UtdTM3bUpzQUNOYTctTXJoRXVpbGVNeHBRSlZaUQ?oc=5"
+      ],
+      "contexto": "Pacote fiscal: Relator derruba cobrança de imposto rural e muda IOF por IR para investimentos isentos O parlamentar acrescenta medidas relativas à tributação ao Sistema S, aos estoques de bebidas e aos produtos à base de nicotina, incluindo cigarros eletrônicos 09/12/2026 19h00 Atualizado 09/12/2026 19h22 O relator do projeto que prevê taxação de bets, big..."
+    },
     {
       "brandId": "mycapital",
       "colecao": "news",
@@ -27,18 +46,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Investimentos populares entre brasileiros, como LCI e LCA, poderão perder isenção do Imposto de Renda a partir de 2027",
-        "url": "https://portal6.com.br/2026/12/12/investimentos-populares-entre-brasileiros-como-lci-e-lca-poderao-perder-isencao-do-imposto-de-renda-a-partir-de-2027/",
-        "source": "Portal 6",
+        "title": "Fim da isenção em LCI e LCA e pente-fino em benefícios do INSS. O novo pacote econômico prevê imposto de 5% sobre investimentos hoje isentos e revisão permanente de benefícios sociais e do INSS. Você concorda com a mudança ou acha que ela pesa",
+        "url": "https://www.instagram.com/p/Dg2cOsTDgPT/",
+        "source": "Instagram",
         "date": "2026-12-12",
         "tag": "IR",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZFRRNk1GRloyakhpWW5aQ0s3NldaSk9HRFRnWTdFZDZYUnY2QXBuVFR1ZmtiR2dodlJSZlVzeUJzWElBbXZoNWZmVWdZLXdBbWJBa01tLThNZkNwZ241MHVJMGpDNXdSR0Uta3JDUy1SQWl0WVRrSXVnd3JtSGFjdWNfU3NKMVZpVGFScEstUU5tYzRGSHZueFgzemExeXpHYl9VbFFkVUFFcVdVWnFHQ1FjMDBwZGhYekdCdzUtemV2N2tDWlQwUHY5a0J4YUhsNGthT09FekNUWFhHdUdRWG9PWUlZZw?oc=5"
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DZ2xRTnY0TkFIVllCRzN5bkIteXVpTHBNc0dwa29TQ2M1Ty1Wdlp2c01EV1UtNnZGLUVEZlN0R3F6UTVCQVFBbTNyZlVDNFd4Vmc?oc=5"
       ],
-      "contexto": "Investimentos populares entre brasileiros, como LCI e LCA, poderão perder isenção do Imposto de Renda a partir de 2027 Projeto enviado à sanção prevê imposto de 5% em novas aplicações e preserva a isenção de títulos emitidos e integralizados até o fim de 2026 As Letras de Crédito Imobiliário (LCI) e as Letras de Crédito do Agronegócio (LCA) poderão perder a..."
+      "contexto": "© 2026 Instagram from Meta"
     },
     {
       "brandId": "mycapital",
@@ -65,14 +84,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Senado aprova imposto de 5% sobre LCI, LCA e outros investimentos hoje isentos",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTnBWQzF0aFZBb200SWRqbmJZYmZLZHpoQ3hUVUhFNHNvb2xGYXgxaElCNWVGVDBwZG9OZDVQaXFJRlRsdDBxYXoxdE0yZkpzWFlEbTV2SjducEJDRmoyVldGSDdxMGVQeTZ2Y1o1WnowNkI5bVhobjVLN005OEZFUnNHRElURlUxcGY0MGR2RmFhRWV6cFlJb1RnME5WR2Z4SjFXc2hoN0d0ZTFXdmJXeHdJMnByaXhqVFpLdEJjZDXSAcYBQVVfeXFMTnBXdkFCSGVvU3NBVHdoUy1PN05jZHFEcnE3N0lDaThJR0ZxTWpXTFdSS21BTWI4NEZfSmlhdkVFcVQzYWRaVGlxQmVVOWxNaGxxRGNRT0NJWTM4eFA5YU1fMm5ZekJwV05JWG9GdzY3LUMxeThmQnVlWGlUYmRxU2N6MVVpN2tqTl9MM2tYZjFpMHpaNDVQUk9ldHRDRmVCbC1mNm1Xc1c0VW8tMTFpZ2RyR1dJN2NPNWllRFNteVFBWVVEdHRB?oc=5",
-        "source": "Diário de São Paulo",
-        "date": "2026-12-10",
+        "title": "Governo sanciona lei que cria imposto sobre big techs e aumenta tributação de bancos e investimentos",
+        "url": "https://tocantins.jornalopcao.com.br/noticias/governo-sanciona-lei-que-cria-imposto-sobre-big-techs-e-aumenta-tributacao-de-bancos-e-investimentos-606749/",
+        "source": "Jornal Opção | Tocantins",
+        "date": "2026-12-16",
         "tag": "IR",
         "summary": "",
         "origem": "coletor"
-      }
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeW5BNGlDTEpZWjA2WnNfOE5HWVc1STk2M05DSU4xeElSeFZ1WlRWWHR5NzhsaURhbnJRRzREdzdad04yZmpyVVNCR05MYW9wZkxYV3NHdDZRNmdGWDJtSU55THNnTUI0S1RlTDJ0WUxuZXMzMUc2dXZrdjN6dGI4ekRLN2ptSjV2UWpUSjE3ZW43OHpIaTJFV2dCS3J0M2FHT1NJYXduYklSZ1lIUFdkazE3ZHUwVmYyRVdwWHh6a3dkODJKc0hGMWtXZ1RmcDAxSGF2OGdMdkZLMVg1bVVKV0xlRU51MDFqc2c?oc=5"
+      ],
+      "contexto": "Governo sanciona lei que cria imposto sobre big techs e aumenta tributação de bancos e investimentos 16 dezembro 2026 às 10h01 COMPARTILHAR A nova legislação que aumenta a tributação sobre grandes empresas de tecnologia, instituições financeiras e determinados investimentos foi sancionada sem vetos pelo governo federal e publicada no Diário Oficial da União..."
     },
     {
       "brandId": "mycapital",
@@ -92,24 +115,6 @@
         "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMFVUSFRoZkxCczhDbmYtSUZzVVlnTm9Xc1hlSUpUUE8tZFFKek9DakRuVGtzUV9qMXhrbVoyc1dndWRuWE1iVTNtVHU4QXNRUUZ1SkVPc2JtTUp0OGx2dXNGYzRWdWpqaXVyM1IwWGxkZ3F4MlVYZ2ZmX0tERW9TdGxLeFJfcmk0dnZreFNJS1VFZ2lBWWRicU9sLWRfTzM1WmRlMkcwU3RxNVdKTGd1S3FZa2xreXoySmtpcEE4VdIBxAFBVV95cUxOa0JoV1RnWUtMbnlqSENsR3ZwRERYMUZ3Rk1QNjUzUHFYWW1zbjd2Y1czcFJDQ0NWUHBhYks3YTkxdVg3Z20wWVJlZ195UnJxRDBHc2VNZDBVSk92aExsT0lNdWJ4RTNQazZ0cGZqeEVnU19aa1E3MXhVbDVVN1lqX2wzVl96SjdXb05BWW5jTmFxdFZDUnRMeVA1ZmN5QlVHd3JXcFBITi1nWmd6eHZSOEdZbi1ILVFUNWliUFBfeTF2VVdY?oc=5"
       ],
       "contexto": "O investidor brasileiro tem até o fim deste mês para garantir LCIs, LCAs, CRIs, CRAs e LIGs livres de Imposto de Renda. Na sexta-feira (11), a Câmara concluiu a votação do PL 6.155/2026, que cobra 5% de IR na fonte sobre o rendimento dos títulos emitidos a partir de janeiro de 2027."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Adeus à isenção: aplicações antes livres de IR serão taxadas; entenda",
-        "url": "https://economia.uol.com.br/mais/ultimas-noticias/2026/12/12/adeus-a-isencao-lca-lci-lig-cra-e-cri-pagarao-5-de-ir-a-partir-de-2027.htm",
-        "source": "UOL Economia",
-        "date": "2026-12-12",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX3QzdzNicjRaMnNfM0dINXBGWnVfakoyZnVUZXNiS2pnZ2sxV3pPbHhEOUJkR1lGMEhnZ2JlcFp4bm8xbWZleUtiNUw1LUNkYmEzWG5WWHAyZ1NwVUdFd3Z4UmxJSXJYREt0Vmt5X1ZYVTVia2o1eVctYkJrOURYaXc1c1FzeXhHVFlhZVNiRWtKLWh2YzFWclFrYkpLcUxOZ1Zpd0FSTXR2WFpIaklQRVdBV2xlRXc4VVBZbmhjZlVwMGViTFdRYmJ4Q0dYVi1F?oc=5"
-      ]
     },
     {
       "brandId": "mycapital",
@@ -177,7 +182,7 @@
         "title": "Renda fixa, dólar e Bolsa seletiva: o mapa de 2027 traçado no Onde Investir InfoMoney",
         "url": "https://www.infomoney.com.br/onde-investir/renda-fixa-dolar-e-bolsa-seletiva-o-mapa-de-2027-tracado-no-onde-investir-infomoney/",
         "source": "InfoMoney",
-        "date": "2026-12-11",
+        "date": "2026-12-13",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
@@ -212,18 +217,36 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Como ficam os fundos imobiliários e os Fiagros com a nova tributação de isentos?",
-        "url": "https://www.infomoney.com.br/onde-investir/como-ficam-os-fundos-imobiliarios-e-os-fiagros-com-o-fim-dos-papeis-isentos/",
-        "source": "InfoMoney",
-        "date": "2026-12-15",
+        "title": "Nova tributação de lucros e dividendos exige atenção contábil dos escritórios de advocacia",
+        "url": "https://www.contadores.cnt.br/noticias/artigos/2026/12/16/nova-tributacao-de-lucros-e-dividendos-exige-atencao-contabil-dos-escritorios-de-advocacia.html",
+        "source": "Contadores.cnt.br",
+        "date": "2026-12-16",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTDRVWXc1RWdiUzFWdU9LbEZ5Ukw0RFBncWRzazFveXFxNDZ0enBIT0luYVdBaXFKSjE3ZnRuVXluTnFvSjg0YjJLckJKSE5vb3RXZVBHdFNqVTNnSWpmM0ozMjlIdll0WWo3NmJXdXIwb19nVXZ1VGpDRVVVRUdqZnBXek1wSlY5N3Q1NG9UOVFIT1JTZXpiNEk5YTFURUc5TDdDSjRWcjNlN2VzWGFwdG9KTzVXTkhuX1hv0gHAAUFVX3lxTE91QmU2YXpTVXB4S2hPWGZUX3dpdkhBcm1NUm9Dcm5BQzNmMnBmWXZCNDFJNVpiMGRiaDBFRGJuTXJaa0tGSUlELVR4S3VJQ2w1aEwtUUUtU0xjZ2pkNnRYaE9zSjZMZGRQV2Q4eVBjcHQwM0trNS1VMDczQWhVNlg2aFQxVTRyT3V6X21YOEJXS2RyZW5fRTdoVzVOV3hWSmd4elpKeXpSSHB3VXlSekl4ZUk5QkVvaWF6Ti1OOUV5dQ?oc=5"
+        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQXVrbTB2Z1VjZTZxQXRVVV9Zb2ViLWstdHhlelluNm9NVXlKUC1VaXlqUmJLbjRnVGVPZm90b3VtYkMzbHVyU3dIck9zTm5ENlhsTHlXdmpHXy1aakVWZHpnejJNU0dlZUtMcnRJckxhbHNUX3BnSEVFbG5WNUlBbHhoOEExdHlXTTJuOWk5cGY5MmRQN0F5NXVybWdWa1RiV3ZXWklWQ29pamEtM05tWFhLRDNQeDI2emd4OXluLUJvWWlXVE9ZTUk0dGw0azlOalhZWHlvYXFzQldVdU1kWkdKVnNlT29u?oc=5"
+      ]
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "IR até R$ 5 mil: veja quem ainda terá de pagar imposto na declaração de 2027",
+        "url": "https://jmonline.com.br/geral/ir-ate-r-5-mil-veja-quem-ainda-tera-de-pagar-imposto-na-declarac-o-de-2027-1.694286",
+        "source": "JM Online",
+        "date": "2026-12-16",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdmRTZzRvdzRKNUI4UXFTWm1EYnc0N05USmV5NXQtenZWZURIeDc3bjZSU0Z2QTVudjk3Y0dFemx5Wl9JWGU4a1g5SHctZzJxdmNrNjR0aDQ4cm5GSDZTV2ZFNWE1Uy1LV3BOVU9nNXdpSndRcEUwLUIyNk9SdzBMYjFFWXNhYjBkY2NVZExlX19sX0lRMWRaclZ2UVN3ZjktTWVXckZzRU1KcldyOEN3dVB3RdIBuwFBVV95cUxOM0djeTN2OWhkZkFMdkNQTE04eHNWSTJMOUZwOWI4VlA2THVxYWhwcElIOVMxcjFyM2c2ZkZBWVlSQmpxLWdjaENBZDc0Q2J2VFlWVTlwRWl3d244MFhWakxPS1dGMi13SWpldnRRZ1VlM0E1MmUxeG1FU3A3aDh4SHRLNkY1RXRCajBaTy1pakwzdmRtZF9zZVJFcW1pa3lxSHptRkc1N21kVmdRZTdnOFNtWVR6TWlPVGlZ?oc=5"
       ],
-      "contexto": "A mudança na tributação dos fundos imobiliários (FIIs) e dos Fiagros, que passam a pagar imposto de 5% sobre os rendimentos de letras de crédito e certificados de recebíveis imobiliários e do agronegócio, vai reduzir a rentabilidade desses fundos. Mas o impacto não será sentido de imediato pelos investidores e poderá até ser amenizado em algumas situações,..."
+      "contexto": "A isenção do Imposto de Renda para quem recebe até R$ 5 mil por mês já está em vigor desde janeiro de 2026. No entanto, nem todos os trabalhadores que recebem até esse valor estarão livres da cobrança na declaração anual de 2027."
     },
     {
       "brandId": "mycapital",
@@ -326,24 +349,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Imposto sobre dividendos: prazo é ampliado e há mais tempo para contribuições",
-        "url": "https://jornalcontabil.com.br/noticia/imposto-sobre-dividendos-prazo-e-ampliado-e-ha-mais-tempo-para-contribuicoes/",
-        "source": "Jornal Contábil",
-        "date": "2026-12-09",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYTlRX0t6OEN2YU9iRE1YblZ5WjNhS3JmUTcxb0tzSUdTOHowY1ZhRk1XUjRZY3FOOWlvbVRHSXI5a3pxTmdHVDVUWXRpUm5OaEM0OXY1b2tQdXo3WEtBYTl2T1VodlRTZVVNNkdubV8yWlpqanJJSThqbkIzNXNPb0ktZHF4N1g3cGhZQ2xfT1N6QjdoZ1F2ODVldGpUYkdtenhsTExzeVRNYWU3S3hrWFNvT09qUdIBuwFBVV95cUxNcDJwZmFqc19KVmpIT2x2WjhWWWQ2QzhJT3Q1M2FxQmR1OGhucEJDeHV5aFI5ZVJiY1FsZ1ZhS3RhM0N3eEJzVTVfZG1US1dKZTNvVHlRQUQ1My1DdXJIRHk4ckctRzJBcXE5TnBac2JxNEJ3c2dzelZwdnBJb25LSExBWU5wb0M0OWd6R2hrU3Z3NzM4ZFFiMlN3bTdhLUxfNU1zMV9Ea0ZpbUNwem5nV3E4LXhBa1MtVURN?oc=5"
-      ]
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "Tributação de títulos isentos: o que muda para o investidor a partir de 2027",
         "url": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-fixa/cri-e-cra/tributacao-de-titulos-isentos-o-que-muda-para-o-investidor-a-partir-de-2027/",
         "source": "Bora Investir",
@@ -356,25 +361,6 @@
         "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNUNBeGo4dnl3ZS1oSEx5cWxZX013My1ZUjBUbU1NSFpkRlBYbGNDMjhlbGFXbjQ3RXoxcEUwRGt3NUlHNVdzc1E1OXY0emU3VTVRR3JfNlR4cHh4SENiOW9IUnFsNjhRVmVseGh1RkYyaU1FSERLNmhzeFRVZEloeWRIUzIzcUhUTjQ2cnlOWXN1SEZMNVNhU1dORk4zN3pOQUZKR1FrelVjSDhhaVRHZmRYUXdQZFh6a25YMXpsWEx3cHNXbXBrcXhOQVVRa3N3SU9kanZXSUdNWUR1ajFYaXQ2N2hGQQ?oc=5"
       ],
       "contexto": "Tributação de títulos isentos: o que muda para o investidor a partir de 2027 Projeto que prevê alíquota de 5% sobre LCI, LCA, CRI, CRA, FIIs e Fiagros foi aprovado pelo Senado com alterações e, se sancionado, passará a valer em janeiro O Congresso Nacional aprovou na última semana o Projeto de Lei Nº 6155/2026, que trata, entre outras questões, da criação..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Ibovespa B3 cai, segue exterior e fecha semana com -3%; dólar cai a R$ 5,75",
-        "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575/",
-        "source": "Bora Investir",
-        "date": "2026-12-11",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeDBPb1BCVFRwSWh2VUhHTklSMUZxcWczeENTNFhxLTdsWVk1Umh1R0FjWlJ6aXptbUdqQ0RldmVuVkI1TGFIdUw3bWp4LUY5TFdlT1phdjQ5M1lQX19qTy00RVpTVTZLbXk2QmVSSnNMbFFwbzhRQVZENThZX2dnb1gtdmR0eFVjMGJCS0dRTUUybjhvcGRzQkhIZVpLTFY2ekN6XzNod2YwVERNT0p6dG1TM2h0MDhzbVE?oc=5"
-      ],
-      "contexto": "Ibovespa B3 cai, segue exterior e fecha semana com -3%; dólar cai a R$ 5,75 Veja como se comportaram o Ibovespa B3 e o dólar nesta sexta-feira (11) e o que movimentou os ativos Em pregão com oscilações entre a valorização e a baixa, o Ibovespa B3 não conseguiu se desvencilhar do exterior e fechou a semana em queda de 3%. Nesta sexta-feira (11), a principal..."
     },
     {
       "brandId": "mycapital",
@@ -401,16 +387,16 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Prejuízo em FIIs pode abater IR de ganhos futuros",
-        "url": "https://www.spacemoney.com.br/investimentos/fundos-imobiliarios/compensacao-prejuizo-fii-imposto-renda/",
-        "source": "SpaceMoney",
-        "date": "2026-12-15",
+        "title": "Itaú, Totvs, Bradesco, Positivo e Vivo lideram os investimentos em IA na B3 em 2026. A Bolsa recompensou essa aposta?",
+        "url": "https://conteudos.xpi.com.br/analise-tecnica/relatorios/itau-totvs-bradesco-positivo-e-vivo-lideram-os-investimentos-em-ia-na-b3-em-2026-a-bolsa-recompensou-essa-aposta/",
+        "source": "XP Investimentos",
+        "date": "2026-12-16",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTVNkVjJNWnh2c0dRTDZLYU9DWVlKUWd3RTQwQnhDTjRfeUJjbldZT1h6SVlYeWlHMi1adjdPYlNyOUo2WmRaWmhWWDN1c3NWT3A4MlJ4OEtpbGFSSnMzaHB5X2RGb2NrQi0tejZydW1wcUU1TDY2QWxBc1ZZdmMySDhuQzE5eExPQ0FOcVN6LWNQNUxvTDRUeElOWDNVVXFLVVJ0MGF3?oc=5"
+        "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSVhKVG13SzVzVFpHVXQ1bFdGczA3QzdtQmNZa2RBejRIVmp0bmxFTnlyd004MWd5MFRGUnItMXNac0xiN2ExVnczZXN0Q1BHU25rM1oxbXRFUUhVeGxZY09WWE1Xell1bzVZdzJYd1VmeU1rWXZWTk9aQ0JtdUJ0Zk1ReEVxUG9PQXU4Q2pIMFFkTWtSWE9URGJvdzlwcW5NSEdmQm1WWmZOdDZpOHNyUFJidEpENkpNcVhSU3UtWHJwM0ZKNDdzUXNqM2ZzZVNmTWZqZWJnQmM2c0FYVGxtSkxOWHZ3UGVxbVZPX3RVX0Y5cmFST0NvLXlyTmoyUQ?oc=5"
       ]
     },
     {
@@ -419,14 +405,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Bolsa brasileira ganha mais investidores e vê volume de negociações disparar em um ano",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYkU2R09nanVnWHhCOF9sMkhzLThCbWJOSWd6aFY4NVZJQ2I1U29UUUlnbGVZZDZVSnRwUU11MTZZdkd4ZmpZcnZwNV9DNVJWeHBPWUloZVVKbHRTWjFRRHBhTllnR1NHM3FvNWQtenItNVdRaGg3dDZCSFFTd3JwSXgwWC1jd3dkX1hfcFpqdzBhbVFScG9vY0U4UGZrb2YxcjFGeTBOcHg3MzZkOUVMeG40RGY5d01CTDdmMDdtZl8zeXZsRklrc1hjUVdiRWp1TnZ0a3ZvdlRkNGVZVkHSAeMBQVVfeXFMT2VuVjJ4Q3k0ZUdNNFJOT1pPZk1vTVRaUmEzWlVmU2U0eXBLSFd2VnljVjVncmlFVGZ4XzB0Xy1mMVI4Q3BBaURtT0t4UUlURk9aSnMwQkRnclI3OTA1ZjNuMnN3MUgyYXpwSmFtdVZHSVJobnhSRy1KTDdiT0xnOUtrbHhPcG1kZ2pmVlhtQjc3Z2U3bGFnSTdrb0JCUXVMaTV3R29wTW1TOW50enZaVklNcG9sWWtlVkxaNV9kSTEwWlY5djdKRDJfcHU4VDZmeklxazNlRzJ2QTVzUzk4NExXSm8?oc=5",
-        "source": "Estadão",
-        "date": "2026-12-11",
+        "title": "Número de investidores em ETFs na B3 ultrapassa 1 milhão e patrimônio chega a R$ 159 bilhões",
+        "url": "https://melhorinvestimento.net/noticias/etfs-b3-1-milhao-investidores-fundos-indice",
+        "source": "melhorinvestimento.net",
+        "date": "2026-12-15",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
-      }
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVHlsY0NkYkwzeF9FNzc5M0FvN2RqYkhrZ0ZvQ2c1Vk5KTVBldzVMLXZPOFNqZkFBZGx2X19IZFcxeV9venlKbUpvM0E0TW5HVVc2SV85UkEzMEJUZWIyMEN2QV9nbUZqb2NvdGlHR2RDVFhCdVFJVHBFenNSMHdZZFluYjRzVGhFWDRv?oc=5"
+      ],
+      "contexto": "Número de investidores em ETFs na B3 ultrapassa 1 milhão e patrimônio chega a R$ 159 bilhões O segmento registrou crescimento de 38% no número de cotistas em relação ao fim de 2025. IVVB11, GOLD11 e BOVA11 lideram a preferência dos investidores."
     },
     {
       "brandId": "mycapital",
@@ -434,25 +424,41 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Professor Mira: IOF na LCI e LCA; entenda como a pressa pode custar mais que o imposto",
-        "url": "https://borainvestir.b3.com.br/colunistas/professor-mira/iof-na-lci-e-lca-entenda-como-a-pressa-pode-custar-mais-que-o-imposto/",
-        "source": "Bora Investir",
-        "date": "2026-12-09",
+        "title": "Bolsa brasileira ganha mais investidores e vê volume de negociações disparar em um ano",
+        "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/bolsa-brasileira-ganha-mais-investidores-e-ve-volume-de-negociacoes-disparar-em-um-ano/",
+        "source": "Estadão",
+        "date": "2026-12-11",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdW9Xb1NDVlh3djUxdW5FckhWSEZpQXVIeFNLZjltdl9aMXZrWnllQ2dTTkk1cnJ0WEM5RmcwYWFHWmZIbGk5ZkFacXF2NnNiUC1SR1M5bklMOEtyOG1USXlpRUwtNF9SeExSRGUxQmIzQmlTTW9YekF3Y0xkajdaeHdBb3Jta3dYbXk0VTNRS3VhR1dRVUFXSk5tRGtaQzdvUU9QWFZ3V25qODM5QXdfVmdLdzlkS1VuX0VWVVBSR2xTc2wwMVE?oc=5"
+        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYkU2R09nanVnWHhCOF9sMkhzLThCbWJOSWd6aFY4NVZJQ2I1U29UUUlnbGVZZDZVSnRwUU11MTZZdkd4ZmpZcnZwNV9DNVJWeHBPWUloZVVKbHRTWjFRRHBhTllnR1NHM3FvNWQtenItNVdRaGg3dDZCSFFTd3JwSXgwWC1jd3dkX1hfcFpqdzBhbVFScG9vY0U4UGZrb2YxcjFGeTBOcHg3MzZkOUVMeG40RGY5d01CTDdmMDdtZl8zeXZsRklrc1hjUVdiRWp1TnZ0a3ZvdlRkNGVZVkHSAeMBQVVfeXFMT2VuVjJ4Q3k0ZUdNNFJOT1pPZk1vTVRaUmEzWlVmU2U0eXBLSFd2VnljVjVncmlFVGZ4XzB0Xy1mMVI4Q3BBaURtT0t4UUlURk9aSnMwQkRnclI3OTA1ZjNuMnN3MUgyYXpwSmFtdVZHSVJobnhSRy1KTDdiT0xnOUtrbHhPcG1kZ2pmVlhtQjc3Z2U3bGFnSTdrb0JCUXVMaTV3R29wTW1TOW50enZaVklNcG9sWWtlVkxaNV9kSTEwWlY5djdKRDJfcHU4VDZmeklxazNlRzJ2QTVzUzk4NExXSm8?oc=5"
       ],
-      "contexto": "LCI, LCA e LC Professor Mira: IOF na LCI e LCA; entenda como a pressa pode custar mais que o imposto O ministro da Fazenda, Dario Durigan, anunciou um IOF com peso equivalente a 5% de IR sobre a LCI, LCA e outros papéis incentivados Professor Mira Investidor profissional, Analista CNPI-T (Apimec), mestrando em Economia, com MBAs em Gestão de Investimentos,..."
+      "contexto": "Gerando resumo A B3 registrou volume financeiro médio diário de R$ 43,471 bilhões em novembro de 2026 no mercado de ações, alta de 48,5% na comparação com igual mês de 2025. Em relação a outubro de 2026, houve recuo de 28,8%, de acordo com os dados operacionais divulgados pela companhia nesta quinta-feira (10)."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "ETFs de renda fixa da B3 saltam 126% em 2026 e atingem R$ 76,34 bilhões",
+        "url": "https://bpmoney.com.br/mercado/renda-fixa/etfs-renda-fixa-dobram-b3-76-bilhoes-2026/",
+        "source": "BPMoney",
+        "date": "2026-12-16",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFllNkRuYzR2ckRwX1M4eVZ6TFROUUk1S2dTRnN3TGpVWE1HY2I3c1JZd09BdWVOSU1oZV8xVE80TTUydkw3bXFELWlkR2R1a1VkQmJBdWlpSUxTc1BDSElLdVlkYlBfZVFIV0VqbFllaTJjM1VGbGViTTBCdGpTRVdLOHZTelFJanVqdg?oc=5"
+      ],
+      "contexto": "Resumo - ETFs de renda fixa somaram R$ 76,34 bilhões sob gestão na B3 em novembro - Valor é 126% maior que os R$ 33,71 bilhões registrados em janeiro de 2026 - Oferta cresceu de 43 para 84 ETFs de renda fixa no período - Volume médio diário negociado subiu para R$ 584,45 milhões, alta de 76,6% - Cerca de 80% do avanço do patrimônio veio de fundos e..."
     }
   ],
   "avisos": [
-    "Myprofit (YouTube): HTTP 503",
-    "Grana Capital (YouTube): HTTP 503",
-    "Grana Capital (blog https://blog.grana.capital/feed/): HTTP 404",
-    "Gorila (YouTube): HTTP 503"
+    "Grana Capital (blog https://blog.grana.capital/feed/): HTTP 404"
   ],
   "arquivos": []
 }
