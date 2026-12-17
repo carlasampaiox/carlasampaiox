@@ -1,25 +1,89 @@
 {
-  "geradoEm": "2026-12-16T19:25:07+00:00",
+  "geradoEm": "2026-12-17T15:45:48+00:00",
   "fonte": "coletor (GitHub Actions)",
   "itens": [
     {
       "brandId": "mycapital",
-      "colecao": "news",
+      "colecao": "compnews",
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Pacote fiscal: Relator derruba cobrança de imposto rural e muda IOF por IR para investimentos isentos",
-        "url": "https://cbn.globo.com/economia/noticia/2026/12/09/pacote-fiscal-relator-derruba-cobranca-de-imposto-rural-e-muda-iof-por-ir-para-investimentos-isentos.ghtml",
-        "source": "CBN",
-        "date": "2026-12-09",
-        "tag": "IR",
+        "kind": "noticia",
+        "competitorId": "c2",
+        "competitorName": "Gorila",
+        "title": "Músculo: Após AVC e coma, fisiculturista Gorila Albino morre aos 28 anos",
+        "url": "https://www1.folha.uol.com.br/blogs/musculo/2026/12/apos-avc-e-coma-fisiculturista-gorila-albino-morre-aos-28-anos.shtml",
+        "source": "Folha de S.Paulo",
+        "date": "2026-12-16",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSFZUeXpFZ3pKUFVSUVZNdXM5OGgzclIzNU1ZV0RoNHFRU1VSeXhnM1lZTTBqaS1vWnM4cGNOcjFqRkY2Zmt2RnQ2QW9zSUZJUWVKZ1hkS3VjRUdiTmZsRDUxN1c3RWp1ZVpqU0EzSUQwcURhRXQzanlxSDMzMXJDWnVWb2tDd04xb293V0RLaXo4QlF1SDMtcjZEbVJlR3JUUDVvTm9DT3RYQ3dTVU1Kdk1tLXhiR2k4Tk1uZFlJeTg1OHVaOTlab3hTSEVIYXh1ajFseERONkRrMzZWbnhLY2hvbm5sMmktRFNCTdIB-wFBVV95cUxOVlplbTRNWmhTWjZGRURaTF9XWGhMc3JZeTVKODJkdmtEaVV2QU16UGNJaG9YeHMzc3hNWjA1Z0NxakFpZDZhcGZ3d0lXN3F3Q0duY2ItSXB3VDdRdDM3cGxKOXdWeWloMWVnS0MxVDQtRXIxZFdxa1NJN2FyUTVPOEg4bXNoVklpZkZZVll6bE81UFpxbGo3aWE2Y0thcGY5LXZWVmE0Rkg3bnRpdDNYTzhNS2dRZmJoZm0xT3djX0hvR3c2SVlCd1R3dXFZX1FocmNtTllhWkRXXzVTM2UtdTM3bUpzQUNOYTctTXJoRXVpbGVNeHBRSlZaUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMGVvV3lyc250ejhUNnFFLWM3RmZsS2dRcUE5OXRZNUJjTWE4cVRvck52WWMwa2txWUI3QmZ0ME40cXgxZWl0TVRZWW9EUEk2ZmlzN3o3NGxoeG1OTS1XSGducUlZV2tQdFRRcDFzdzBBUnZXSmRUQlBpVkJ1MlhBUWlLUi16QVp5andETDIwZVdsdEpjLWNmUlZ2WU5PT1dEVHFFSTc0OTYza0ZJUDVPa0Fna1pzWk9oT3ZMQg?oc=5"
       ],
-      "contexto": "Pacote fiscal: Relator derruba cobrança de imposto rural e muda IOF por IR para investimentos isentos O parlamentar acrescenta medidas relativas à tributação ao Sistema S, aos estoques de bebidas e aos produtos à base de nicotina, incluindo cigarros eletrônicos 09/12/2026 19h00 Atualizado 09/12/2026 19h22 O relator do projeto que prevê taxação de bets, big..."
+      "contexto": "O fisiculturista Josué Fabiano Monteiro, mais conhecido pelo apelido Gorila Albino, morreu nesta quarta-feira (16). A informação foi divulgada pela família do atleta por meio de uma publicação feita em sua conta oficial nas redes sociais."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "compnews",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "kind": "noticia",
+        "competitorId": "c2",
+        "competitorName": "Gorila",
+        "title": "Músculo: Corpo do fisiculturista Gorila Albino é velado em São Paulo",
+        "url": "https://www1.folha.uol.com.br/blogs/musculo/2026/12/corpo-do-fisiculturista-gorila-albino-e-velado-em-sao-paulo.shtml",
+        "source": "Folha de S.Paulo",
+        "date": "2026-12-17",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGxpQkY5WV9FanlnaHkzekdzWEdrT2VhRjBERHJlWU9lejd4Y3B0bElmMnJacEhqTnhselRmRnBHX2hQRV9yLXJXd3FCWFdOTnotWllXakx5TnZCQTNPcVdnNHcxcWhiSUJGWFpjUjVMdF9pQkdQUmduMmlJa3ROWF9pSUZIclp6dGJqdF90NjZBUjRYUUNBZ1ZjeUhVY01McHpmak14U2hKUmlaWWVNZF9EdC1KbUV4?oc=5"
+      ],
+      "contexto": "O velório de Josué Fabiano Barreto Monteiro, mais conhecido como Gorila Albino, ocorreu na manhã desta quinta-feira (17) em São Paulo. O fisiculturista cadeirante morreu aos 28 anos na quarta (16), cerca de uma semana depois de ter sofrido um AVC (Acidente Vascular Cerebral) e ser colocado em coma induzido."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "compnews",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "kind": "noticia",
+        "competitorId": "c2",
+        "competitorName": "Gorila",
+        "title": "Aos 28 anos, morre Josué Fabiano, o \"Gorila Albino\", estrela do fisiculturismo brasileiro",
+        "url": "https://aloalobahia.com/noticias/2026/12/16/aos-28-anos-morre-josue-fabiano-o-gorila-albino-estrela-do-fisiculturismo-brasileiro/",
+        "source": "Alô Alô Bahia",
+        "date": "2026-12-16",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDY2cXg1b0dubmdaS0NNRDhSMW1hR2pOT2JDLXBwRUt3MS1nRHBPTklJX05UbjJudjNYVEZGTE03ZTQ3cmRRNm5ONFpTRWRjbTF4NHBVR0RScjd4cE84a3g2cldJN0RtNlZGMG52MVpyUkF3ZXNXN2xfeWhRTkVHX1pESjdMX2RFcENqNjRqTEZwRkZnbTZRVlEyMEVHNXVQUmZWSXZ6NThJbHllUzZ2Q2ZMQ05CR3ZXV2JiMG9KdkhHOWFGeXNDUw?oc=5"
+      ],
+      "contexto": "O fisiculturista Josué Fabiano Monteiro, conhecido como ‘Gorila Albino’, morreu nesta quarta-feira (16), aos 28 anos, em São Paulo. O atleta, um dos principais nomes do mundo na categoria Wheelchair, voltada a competidores cadeirantes, estava internado em coma induzido desde o início de dezembro, depois de sofrer um acidente vascular cerebral (AVC)."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "compnews",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "kind": "noticia",
+        "competitorId": "c2",
+        "competitorName": "Gorila",
+        "title": "Fisiculturista Gorila Albino morre aos 28 anos em SP; saiba detalhes reproducao Instagram",
+        "url": "https://agoralitoral.com.br/2026/12/17/fisiculturista-gorila-albino-morre-aos-28-anos-em-sp-saiba-detalhes-reproducao-instagram/",
+        "source": "Agora Litoral",
+        "date": "2026-12-17",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQUVGVHZ4V1lzV2d6VkpIUVpFanlnWTEtWWp3cUlCU3VVUTU3YkxUYWs1b3poLWo1bHdDYWFqdHdqc3RwbVRvbHNfYlRBOVRXOTNOcExNdnIzR2o1ci1XSmduTjRIdkk2UzRxWDdCTlVBRnl4cVM3LU94OXhLQkpSU2VGVUxDNjR0bmJzb01OVXYzTEplTnkzZ0ozYWpvRkFFeU5FRTcxWWNMVjZfZWxWS0ZPVmlha0pJUTB3ZWhaaTItenVUR25N?oc=5"
+      ]
     },
     {
       "brandId": "mycapital",
@@ -39,6 +103,25 @@
         "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZXFyWkZ4TWp1T093X0hubnBaUG5VTUVIc25jRk9DcG8tOWtvbTNIR2VxeHFPa2J4Y1A1TmM0LW5pTlJHeXo5M3dYOVNaZS1zcE9wV1NQUy02S1haeWgyTGkwaHM4NEhiYlE1UzUyZWZTcmgzVmV0aHpkNUJaeU9DMUNDaVIxcTFQckplN1lWYWlLYVdiM3EycUJtbGoyUjcwNFgtTWp6VWVkYVRZLU54NU9xT05tTmVzanlGa2U0cHLSAcYBQVVfeXFMTXJsZDh1TVY3LWY5Yk5HSjBWa3NYQXNSTGZNQXdlOVhjZ1U4Qm90Mi1UWFhSM2J6dk9xS1BLN0FoaUlMN0tWbm9MNmJhQnVoVkhHZWIyd21Ya3JTUVZkY3M5QkswWjltekxCbG5LLTRtS1NYU1BsY1pzblZkYjdZR1lUSkZjMEI1M1JWMWFzYmxyTnlBMmt0bEk1aVZWTllhaTcxZExxWjNmOVEzQXZ0aDN3QmFCVTZxek1PTU94YkRkRkJWZkNR?oc=5"
       ],
       "contexto": "O projeto do pacote fiscal, que o Congresso terminou de votar na madrugada desta sexta-feira (11) e que ainda depende de sanção presidencial, cria uma alíquota de 5% de Imposto de Renda sobre os rendimentos de novas emissões de LCI, LCA, CRI, CRA e LIG a partir de 2027. A cobrança também passa a valer para os rendimentos que fundos imobiliários e Fiagros..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Nova lei cria imposto para big techs e altera tributação de LCI e LCA",
+        "url": "https://melhorinvestimento.net/noticias/lei-15588-cide-digital-tributacao-investimentos",
+        "source": "melhorinvestimento.net",
+        "date": "2026-12-16",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcFpaTlhlaVNiQUFoV0JvN1lzUG5Sa2ZCTkl0X185WlVZX2VQblRQazA5SjB6Tk9Fb0VOUE93OWVQbXRSVUUwZW9kV01taENzQm9JNHZzN0pWb3V3WkhLdGh5cEN0UVZjUUdrdkVvenFiNnphUThveWJZYzNQMjRVQy01RnhZN3F5d3VHZzJ2Y20?oc=5"
+      ],
+      "contexto": "Nova lei cria imposto para big techs e altera tributação de LCI e LCA Lei nº 15.588 também eleva a CSLL dos bancos, cria cobrança de Imposto de Renda sobre rendimentos de títulos hoje isentos e estabelece novas regras para fundos imobiliários e Fiagros. Medidas começam a valer em diferentes datas de 2027."
     },
     {
       "brandId": "mycapital",
@@ -86,7 +169,7 @@
       "doc": {
         "title": "Governo sanciona lei que cria imposto sobre big techs e aumenta tributação de bancos e investimentos",
         "url": "https://tocantins.jornalopcao.com.br/noticias/governo-sanciona-lei-que-cria-imposto-sobre-big-techs-e-aumenta-tributacao-de-bancos-e-investimentos-606749/",
-        "source": "Jornal Opção | Tocantins",
+        "source": "Jornal Opção Tocantins - Notícias do Tocantins",
         "date": "2026-12-16",
         "tag": "IR",
         "summary": "",
@@ -104,17 +187,13 @@
       "mediaType": "",
       "doc": {
         "title": "Corrida por LCI e LCA isentas antes do IR de 5% pode sair cara; veja quando compensa",
-        "url": "https://www.infomoney.com.br/onde-investir/vale-correr-atras-de-lci-e-lca-antes-do-ir-de-5-saiba-quando-a-pressa-compensa/",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMFVUSFRoZkxCczhDbmYtSUZzVVlnTm9Xc1hlSUpUUE8tZFFKek9DakRuVGtzUV9qMXhrbVoyc1dndWRuWE1iVTNtVHU4QXNRUUZ1SkVPc2JtTUp0OGx2dXNGYzRWdWpqaXVyM1IwWGxkZ3F4MlVYZ2ZmX0tERW9TdGxLeFJfcmk0dnZreFNJS1VFZ2lBWWRicU9sLWRfTzM1WmRlMkcwU3RxNVdKTGd1S3FZa2xreXoySmtpcEE4VdIBxAFBVV95cUxOa0JoV1RnWUtMbnlqSENsR3ZwRERYMUZ3Rk1QNjUzUHFYWW1zbjd2Y1czcFJDQ0NWUHBhYks3YTkxdVg3Z20wWVJlZ195UnJxRDBHc2VNZDBVSk92aExsT0lNdWJ4RTNQazZ0cGZqeEVnU19aa1E3MXhVbDVVN1lqX2wzVl96SjdXb05BWW5jTmFxdFZDUnRMeVA1ZmN5QlVHd3JXcFBITi1nWmd6eHZSOEdZbi1ILVFUNWliUFBfeTF2VVdY?oc=5",
         "source": "InfoMoney",
         "date": "2026-12-15",
         "tag": "IR",
         "summary": "",
         "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMFVUSFRoZkxCczhDbmYtSUZzVVlnTm9Xc1hlSUpUUE8tZFFKek9DakRuVGtzUV9qMXhrbVoyc1dndWRuWE1iVTNtVHU4QXNRUUZ1SkVPc2JtTUp0OGx2dXNGYzRWdWpqaXVyM1IwWGxkZ3F4MlVYZ2ZmX0tERW9TdGxLeFJfcmk0dnZreFNJS1VFZ2lBWWRicU9sLWRfTzM1WmRlMkcwU3RxNVdKTGd1S3FZa2xreXoySmtpcEE4VdIBxAFBVV95cUxOa0JoV1RnWUtMbnlqSENsR3ZwRERYMUZ3Rk1QNjUzUHFYWW1zbjd2Y1czcFJDQ0NWUHBhYks3YTkxdVg3Z20wWVJlZ195UnJxRDBHc2VNZDBVSk92aExsT0lNdWJ4RTNQazZ0cGZqeEVnU19aa1E3MXhVbDVVN1lqX2wzVl96SjdXb05BWW5jTmFxdFZDUnRMeVA1ZmN5QlVHd3JXcFBITi1nWmd6eHZSOEdZbi1ILVFUNWliUFBfeTF2VVdY?oc=5"
-      ],
-      "contexto": "O investidor brasileiro tem até o fim deste mês para garantir LCIs, LCAs, CRIs, CRAs e LIGs livres de Imposto de Renda. Na sexta-feira (11), a Câmara concluiu a votação do PL 6.155/2026, que cobra 5% de IR na fonte sobre o rendimento dos títulos emitidos a partir de janeiro de 2027."
+      }
     },
     {
       "brandId": "mycapital",
@@ -254,25 +333,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Isencao do Imposto de Renda ate R$ 5 mil veja como funciona a tabela e a declaracao de 2027",
-        "url": "https://imprensa24h.com.br/isencao-imposto-de-renda-ate-5-mil-tabela-e-declaracao-2027/",
-        "source": "Imprensa 24h",
-        "date": "2026-12-10",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMTRGOVcxQUhUYVJ2c0lfNHpZRmR2MGZoSkRNb2pHdDF6VFJ1WW90bFc0dFMzNlJ0T3NINk9QRnFoZVpkSGVHVG5NeURELWMweHBBRTdGWWhLSEpnYVBhVExGcy1kWWJjbU52Y0E0bm92b1J5UDN5eDA5M0hRTFowMGthT0FwNF9hZmVQSThSV1k?oc=5"
-      ],
-      "contexto": "Isencao do Imposto de Renda ate R$ 5 mil veja como funciona a tabela e a declaracao de 2027 A reforma da tabela do Imposto de Renda Pessoa Fisica (IRPF) consolidou a isencao total para quem ganha ate R$ 5.000 por mes (R$ 60 mil por ano) e um mecanismo de reducao gradual para rendimentos entre R$ 5.000,01 e R$ 7.350 mensais (ate R$ 88,2 mil anuais). Na..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "IRPF 2027: quem precisa cadastrar o CNPJ técnico da Reforma Tributária",
         "url": "https://oespecialista.safra.com.br/cnpj-tecnico-pessoa-fisica-reforma-tributaria/",
         "source": "Safra",
@@ -311,6 +371,25 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
+        "title": "Imposto de Renda 2027: quem fica isento e quem pode pagar menos no novo ano",
+        "url": "https://www.bra1.com.br/economia/id-750475/imposto_de_renda_2027__quem_fica_isento_e_quem_pode_pagar_menos_no_novo_ano",
+        "source": "www.bra1.com.br",
+        "date": "2026-12-17",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVBQd3FUZGdBQ0ZZcHZyOE5nTk1sdkpRUnBvY0NOV0p1TWlJZEVEQXBwbTlUeHJJSV8zekpjN1Vra09UWVFPSkg4OW1JM0NJMWVkTjdNSmNUWkRDV18wTlltUGtwSlAwQW1ZSlExTkJWQ3I2QVV3T0dzeVhldmpYSEVEdlF3OV9nOXVjSGRiRzBTSTBKb2JFQXZ0cm5LYjFJekNPbTc0VVl3bG5DVDdMVHR5czV3cDhwd0E?oc=5"
+      ],
+      "contexto": "A declara��o do Imposto de Renda de 2027 ser� a primeira a incorporar a isen��o para rendimentos mensais de at� R$ 5 mil. Contribuintes que recebem at� R$ 7.350 tamb�m ter�o descontos, enquanto brasileiros de alta renda estar�o sujeitos a novas regras de tributa��o."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
         "title": "Imposto de Renda terá nova regra em 2027; veja quem poderá ficar isento",
         "url": "https://www.nsctotal.com.br/economia/imposto-de-renda-tera-nova-regra-em-2027-veja-quem-podera-ficar-isento",
         "source": "NSC Total",
@@ -330,18 +409,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Reforma tributária e ajuste fiscal: o que muda para as empresas em 2027?",
-        "url": "https://www.migalhas.com.br/quentes/470228/reforma-tributaria-e-ajuste-fiscal-o-que-muda-para-empresas-em-2027",
+        "title": "CNPJ e novos tributos: o que muda para advogados autônomos em 2027",
+        "url": "https://www.migalhas.com.br/quentes/470679/cnpj-e-novos-tributos-o-que-muda-para-advogados-autonomos-em-2027",
         "source": "Migalhas",
-        "date": "2026-12-10",
+        "date": "2026-12-16",
         "tag": "Declaração",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNTVRbHVxeUhOQ0VRYk5PSXdBa3NSTWtMMTRMeXdsU1p6azdVOW5pakdkNzRUVWRUaEtZTGE4Ml8yN1pfckFJeWk4dE5zNnNXWFhlckFzSWRjcUtEUllibmNxczRILUFkSkNmUzdDM0o1dlA0Q2V2SVMyVF9haVVhMlhDTGNNVjB4MFVLRjV4cWZ4OE9XVUZlRXhEb2hLTUFVZjF0YXhwY2I2a3BUekFR?oc=5"
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWUlPcXRSZkpGR3lza1NJa2NsaDJXZ3l4VUhSYmN1aUc2dkFSajBtaUJDWmtWUGlsaE9HSWZTVU5iOUx1cHVETkExY1QxWUZnemczU2lfWjB0OEhBbU9MN0hsTDl3S2ZCMGpHUzhRU1l1R3pvVTVRMzZ0cnBoOFdNYWhrTU5Od0s4UmRKdEdyak85Q1liZUdLUnpFc3RzRy1rTW51c2wzNE5VajZE?oc=5"
       ],
-      "contexto": "Reforma tributária e ajuste fiscal: o que muda para as empresas em 2027? Fim do PIS e da Cofins, redução de benefícios fiscais e propostas de tributação de bancos e plataformas digitais compõem o cenário tributário do próximo ano."
+      "contexto": "CNPJ e novos tributos: o que muda para advogados autônomos em 2027 Veja orientações sobre a inscrição obrigatória no CNPJ, a tributação dos honorários, o aproveitamento de créditos e as providências necessárias antes de janeiro. Da Redação quarta-feira, 16 de dezembro de 2026 Atualizado às 11:19 A partir de 1º de janeiro de 2027, advogados que exercem a..."
     },
     {
       "brandId": "mycapital",
