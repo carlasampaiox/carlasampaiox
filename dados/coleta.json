@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T15:45:48+00:00",
+  "geradoEm": "2026-12-18T15:43:14+00:00",
   "fonte": "coletor (GitHub Actions)",
   "itens": [
     {
@@ -53,17 +53,16 @@
         "kind": "noticia",
         "competitorId": "c2",
         "competitorName": "Gorila",
-        "title": "Aos 28 anos, morre Josué Fabiano, o \"Gorila Albino\", estrela do fisiculturismo brasileiro",
-        "url": "https://aloalobahia.com/noticias/2026/12/16/aos-28-anos-morre-josue-fabiano-o-gorila-albino-estrela-do-fisiculturismo-brasileiro/",
-        "source": "Alô Alô Bahia",
-        "date": "2026-12-16",
+        "title": "Quem era Gorila Albino, fisiculturista brasileiro que morreu aos 28 anos",
+        "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/quem-era-gorila-albino-fisiculturista-brasileiro-que-morreu-aos-28-anos.ghtm",
+        "source": "UOL Notícias",
+        "date": "2026-12-17",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDY2cXg1b0dubmdaS0NNRDhSMW1hR2pOT2JDLXBwRUt3MS1nRHBPTklJX05UbjJudjNYVEZGTE03ZTQ3cmRRNm5ONFpTRWRjbTF4NHBVR0RScjd4cE84a3g2cldJN0RtNlZGMG52MVpyUkF3ZXNXN2xfeWhRTkVHX1pESjdMX2RFcENqNjRqTEZwRkZnbTZRVlEyMEVHNXVQUmZWSXZ6NThJbHllUzZ2Q2ZMQ05CR3ZXV2JiMG9KdkhHOWFGeXNDUw?oc=5"
-      ],
-      "contexto": "O fisiculturista Josué Fabiano Monteiro, conhecido como ‘Gorila Albino’, morreu nesta quarta-feira (16), aos 28 anos, em São Paulo. O atleta, um dos principais nomes do mundo na categoria Wheelchair, voltada a competidores cadeirantes, estava internado em coma induzido desde o início de dezembro, depois de sofrer um acidente vascular cerebral (AVC)."
+        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV051RHZNdTlBWjZES3Y0QmVtUEZ3bHBCTXZTVlBGT0lkaUFwQzROWXlYNU5uTjhSUDcxSzRvbGxsLW90Z25mM3Z3UlVqUFdXSkEtWG9rdTY5a3lybzAtOC1WSnJCRE9xQWhGdHpHV1RVcGJDQWVGVkd0UnFGam14YjdycllEcmFfczZGQksxSl8zdUZxdEhab2hRZF92T2g1RTZRRHg3OWkwTDg3YS10ai0ycFdIWTFuaVRZQUpnd0YtODRwbzR1emNGNlA1Z1FKMnZCakFWeVhQZw?oc=5"
+      ]
     },
     {
       "brandId": "mycapital",
@@ -83,6 +82,24 @@
       },
       "aliases": [
         "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQUVGVHZ4V1lzV2d6VkpIUVpFanlnWTEtWWp3cUlCU3VVUTU3YkxUYWs1b3poLWo1bHdDYWFqdHdqc3RwbVRvbHNfYlRBOVRXOTNOcExNdnIzR2o1ci1XSmduTjRIdkk2UzRxWDdCTlVBRnl4cVM3LU94OXhLQkpSU2VGVUxDNjR0bmJzb01OVXYzTEplTnkzZ0ozYWpvRkFFeU5FRTcxWWNMVjZfZWxWS0ZPVmlha0pJUTB3ZWhaaTItenVUR25N?oc=5"
+      ]
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Imposto sobre CRIs nos FIIs: novas operações podem render menos, sem corte imediato nos dividendos",
+        "url": "https://acionista.com.br/imposto-cris-fiis-papel/",
+        "source": "Acionista.com.br",
+        "date": "2026-12-17",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsX0ZaMUhiRXp3ZGpPMFpyMlZ5bkJpakNUS085b1l4aHYtRTNfb0pZU2Q1cUswWXhrSFBBVXNMLU02TXhodG5GNHlwcmctRkMtanlLUDM1eHUzbjFiMHc?oc=5"
       ]
     },
     {
@@ -167,18 +184,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Governo sanciona lei que cria imposto sobre big techs e aumenta tributação de bancos e investimentos",
-        "url": "https://tocantins.jornalopcao.com.br/noticias/governo-sanciona-lei-que-cria-imposto-sobre-big-techs-e-aumenta-tributacao-de-bancos-e-investimentos-606749/",
-        "source": "Jornal Opção Tocantins - Notícias do Tocantins",
-        "date": "2026-12-16",
+        "title": "ETFs de renda fixa mais que dobram na B3 com vantagem fiscal para investir no curto prazo",
+        "url": "https://investnews.com.br/investimentos/etfs-de-renda-fixa-mais-que-dobram-na-b3-com-vantagem-fiscal-para-investir-no-curto-prazo/",
+        "source": "InvestNews",
+        "date": "2026-12-17",
         "tag": "IR",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeW5BNGlDTEpZWjA2WnNfOE5HWVc1STk2M05DSU4xeElSeFZ1WlRWWHR5NzhsaURhbnJRRzREdzdad04yZmpyVVNCR05MYW9wZkxYV3NHdDZRNmdGWDJtSU55THNnTUI0S1RlTDJ0WUxuZXMzMUc2dXZrdjN6dGI4ekRLN2ptSjV2UWpUSjE3ZW43OHpIaTJFV2dCS3J0M2FHT1NJYXduYklSZ1lIUFdkazE3ZHUwVmYyRVdwWHh6a3dkODJKc0hGMWtXZ1RmcDAxSGF2OGdMdkZLMVg1bVVKV0xlRU51MDFqc2c?oc=5"
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ1J3UFlhY1dvVDl2dFh6NGVHTkpBQkdhaW5rQU5zZW01aDJoOXdPOU90LUxwNlgzTkREdlh4UnV6LVlrNGFTbnFteG9kcHo5LUx0azByalpiTUl1bV9iX2dNUE1RbUs3SHMyZ1JUdlBHcEZyM2llQVpSVnJGakM1REVkYlE2X0VuX0JxMlVNY3lZdFp2a2pOZ3ViQXdYZDExMWFOMTJUbXdnYm9zR0Y3b2F5V2dtXzlHaWpFSDlhVlIxVTNSZXJoS2Vn0gHPAUFVX3lxTE5PYmtZTWU3dUF6T011eVZMRmNfV2l4NWxvemJ2OVdubkZJcmtTbUJwQjZnZndSNnEwYjNUZDNyQzFzdE15UThObTZIVkV2VjBpQmxCNjBxNGpqVk9LcWZ6OXg2ZFNYNVpKdWpIYjYwc0ZELXMxeXhBLXhRUkJSOU1VQmN3R2xsTEI3T01EOC1fYnNKalpFUFljQngzZlBXejRYQUF2SXVZWHlBdkxyNGVxRHB6bXMtWnlTUlBwNjBfRWJNLTM1ZHlYVnU0NHlkbw?oc=5"
       ],
-      "contexto": "Governo sanciona lei que cria imposto sobre big techs e aumenta tributação de bancos e investimentos 16 dezembro 2026 às 10h01 COMPARTILHAR A nova legislação que aumenta a tributação sobre grandes empresas de tecnologia, instituições financeiras e determinados investimentos foi sancionada sem vetos pelo governo federal e publicada no Diário Oficial da União..."
+      "contexto": "Os ETFs de renda fixa viraram febre na B3. Entre janeiro e novembro, o dinheiro aplicado nesses fundos saltou de R$ 33,7 bilhões para R$ 76,3 bilhões, alta de 126% em um ano, segundo dados da Bolsa."
     },
     {
       "brandId": "mycapital",
@@ -186,33 +203,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Corrida por LCI e LCA isentas antes do IR de 5% pode sair cara; veja quando compensa",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMFVUSFRoZkxCczhDbmYtSUZzVVlnTm9Xc1hlSUpUUE8tZFFKek9DakRuVGtzUV9qMXhrbVoyc1dndWRuWE1iVTNtVHU4QXNRUUZ1SkVPc2JtTUp0OGx2dXNGYzRWdWpqaXVyM1IwWGxkZ3F4MlVYZ2ZmX0tERW9TdGxLeFJfcmk0dnZreFNJS1VFZ2lBWWRicU9sLWRfTzM1WmRlMkcwU3RxNVdKTGd1S3FZa2xreXoySmtpcEE4VdIBxAFBVV95cUxOa0JoV1RnWUtMbnlqSENsR3ZwRERYMUZ3Rk1QNjUzUHFYWW1zbjd2Y1czcFJDQ0NWUHBhYks3YTkxdVg3Z20wWVJlZ195UnJxRDBHc2VNZDBVSk92aExsT0lNdWJ4RTNQazZ0cGZqeEVnU19aa1E3MXhVbDVVN1lqX2wzVl96SjdXb05BWW5jTmFxdFZDUnRMeVA1ZmN5QlVHd3JXcFBITi1nWmd6eHZSOEdZbi1ILVFUNWliUFBfeTF2VVdY?oc=5",
-        "source": "InfoMoney",
-        "date": "2026-12-15",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      }
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "FIIs e Fiagros perdem isenção em CRIs e CRAs no Senado; imposto de 5% pode pesar nos dividendos",
-        "url": "https://www.suno.com.br/noticias/fiis-fiagros-taxacao-cris-cras-dividendos/",
-        "source": "Suno - Investimentos Inteligentes",
-        "date": "2026-12-10",
+        "title": "Taxação de dividendos para compensar isenção do IR arrecada até novembro apenas um quarto do previsto inicialmente",
+        "url": "https://oglobo.globo.com/economia/noticia/2026/12/18/taxacao-de-dividendos-para-compensar-isencao-do-ir-arrecada-ate-novembro-apenas-um-quarto-do-previsto-inicialmente.ghtml",
+        "source": "O GLOBO",
+        "date": "2026-12-18",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYnpxNkZYUnVsR2xvX3JYa0pHTm1GUGRGUjQzQVRxYnFsbHp4X3Rodno0dU1DdU4tZzBmSDM4clZ0Sk9hUmJhV1ltR2hnVlJDQmxmSXVUVURSS09rOW82TkN0dzlPR0JEUWNTZDBubk11TDdjak5uLVBwVWhBak8wR9IBhgFBVV95cUxQa19nc3FUV3RwbE1nT1NkNE5yZXllRHZnVEtnLVdkSmFRQ1Vrd3pmSE1HcWc2bk0wN2NHVElVYzEwdjJrWnZEV1hmYkVlZHJaa1RxYUowNzd6a0NfR3ZPTE05MlF0bk4tQWNZeW1jbkQwWlJIYzNzNWFhd1JSS29ZZFZyYmZfQQ?oc=5"
+        "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdW00cUFIaE13VlNXNDBzdGJkVTBsYW1lS0xfd2ltRFdia1dpV2M1MUN3eHA0Q1Vya25fQ2RiLUtuLTUzUDF3Z05ud0tFYnBZUVRLZzFqa0lKcE1HbEljQ3BSMHVGbFNpV2oxWUYtYzJnNGVfbG9NbjJfdWtFNlhONzZfckk4alU3WFlGLUZCSHJBR3FUbWNvMEVsSDMyMTg0aUxmUDlNQzhCdHFkeEU5aEtrOHZTN0ZxNTFiODZvVENMRlo2cF9SbjB4M3VTZmdOZ0xXelFHSnh3aE5WMVhnOW9zTXRUcmdndlhDS1U3RmQtQjZqX0JPeDhhWENabTNyU3V30gGSAkFVX3lxTE5FQ01MUHFic29DSjNrSWhRMG1pMVN0R0Vod3Z0dWFyakh1bFcybDdCZ0xzd3lzekQxNC1FYUZKQ3hIejdkVXVMTF9EaWJLbXo4UFhPNUtaQ2hoTFJvSUlFS3FQNTFkbUFLMk9aS1g0bzFqdHB1MWdxNTF0YW51YUNZMDgxUzNrUWlMa0lQYjF3ZVd0QlZkalZPQkxkczE1clJRa1B6TEdlZ0hqRm9zSFZ3TUVOU0U4WFlzM0RpREVnbjlSS0llbFhqTzBydTVvdDhhZ1RMTFEydGdHT0tqT0E5ZU1JTUN1MnhOVEVIYWNLc0RpTDNsaEx4OURYUk9DMy0zUUJ4WTYyTi1ZLXRHZG0wbmc?oc=5"
       ],
-      "contexto": "Agro FIIs e Fiagros perdem isenção em CRIs e CRAs no Senado; imposto de 5% pode pesar nos dividendos O que parecia um alívio para os investidores de fundos imobiliários durou menos de 24 horas. O Senado aprovou nesta quinta-feira (10) mudanças no pacote de ajuste fiscal que incluem a cobrança de 5% de Imposto de Renda (IR) sobre os rendimentos de títulos..."
+      "contexto": "Taxação de dividendos para compensar isenção do IR arrecada até novembro apenas um quarto do previsto inicialmente Receita Federal já reduziu duas vezes a previsão de arrecadação com a medida A nova tributação de lucros e dividendos, criada para compensar a isenção do Imposto de Renda (IR) para quem recebe até R$ 5 mil por mês, rendeu até novembro apenas um..."
     },
     {
       "brandId": "mycapital",
@@ -220,18 +222,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Receita Federal prorroga até domingo consulta pública sobre a regulamentação da tributação das altas rendas e dos lucros e dividendos",
-        "url": "https://crcma.org.br/noticias/receita-federal-prorroga-ate-domingo-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
-        "source": "Conselho Regional de Contabilidade do Maranhão",
-        "date": "2026-12-11",
+        "title": "Quanto o novo imposto sobre CRIs pode tirar dos dividendos dos FIIs de papel",
+        "url": "https://www.seudinheiro.com/2026/bolsa-dolar/nova-tributacao-dos-cris-ameaca-os-dividendos-dos-fiis-de-papel-analista-faz-as-contas-igdl/",
+        "source": "Seu Dinheiro",
+        "date": "2026-12-17",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZ2YzRU5ORkVlUXFCRW5ub1ZteW1NMkhtQ1paUktFU0ZSa2FZMlVqZTY2ekpKTU83d09sZnpqUHN3REUzdlpzbFZnVk14QWJYVlBIdGZuZFF1UDRwVEhWZzJnWElNQ1pMcFU1U2czWXdFazRGWGxIc2RjeDFyeXBnUkFncmxDZWVhS19XY3NNSF9TblYzVy1haThrUnJybG1yMm9Tdmk3S0VHY1ZUbllGTXE2ZThPbDBvNXdFbFoxSHdUSjd3cFVIQzhUUkNuOVFENElIb0ZkZ1JiSm95UU05WTBOMjBfRHAtOThCOFd4dWJCMXNnX1E?oc=5"
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdEgtMGVTZ0xUWXVMMVVDM0h5dE1UX2JYU1Q3c09PNE9zVmNQZ2M3TTZQOTRzWVQxVEJOdS1XeWxOZmNnYlJNaktybTFybG1xRndaTEtzb0xYVk5UNktWbE5wV2dmX01ISkJua0dwQjF4dW1EdTFzb0RMLTJBUGx1YmN6QWlZSXB3blg5OUlKd3lQMHRrWldzOU9SdFpFOUNoS09LbFVsSl9GU1VveklqaEN2RnlRMU11RVNCRFV5OWNpYjhRai0tUUgtMldtRkNWaHhr?oc=5"
       ],
-      "contexto": "A Receita Federal informa a prorrogação do prazo para o envio de contribuições à consulta pública sobre a minuta de Instrução Normativa que regulamenta a tributação mínima do Imposto sobre a Renda das Pessoas Físicas (IRPF) aplicável às altas rendas e a tributação dos lucros e dividendos distribuídos a beneficiários no País e no exterior. O prazo,..."
+      "contexto": "Quanto o novo imposto sobre CRIs pode tirar dos dividendos dos FIIs de papel Estudo da EQI Research estima redução de até 5,3% nos rendimentos dos fundos imobiliários, mas com impacto gradual; entenda quem pode absorver o custo da taxa sobre o IR O Imposto de Renda de 5% sobre os rendimentos de títulos antes isentos, como CRIs e LCIs, sancionado na..."
     },
     {
       "brandId": "mycapital",
@@ -277,18 +279,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Era uma vez o isento: Senado aprova IR de 5% sobre LCA e CRA, até dentro do Fiagro",
-        "url": "https://www.theagribiz.com/credito-rural/era-uma-vez-o-isento-senado-aprova-ir-de-5-sobre-lca-e-cra-ate-dentro-do-fiagro/",
-        "source": "The AgriBiz",
-        "date": "2026-12-10",
+        "title": "Governo espera arrecadar R$ 3,1 bilhões com IR de dividendos em dezembro",
+        "url": "https://www.metropoles.com/brasil/governo-espera-arrecadar-r-31-bilhoes-com-ir-de-dividendos-em-dezembro",
+        "source": "Metrópoles",
+        "date": "2026-12-18",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ2ZkQzZMbGdCM1c2R2lCMGxDZGxRbElWWU5LQ2d6VmlFLXIyZGxfSF9YN05uaVlmWHFOTklFazhCSEJEOHNEdlVYMlZEb3hLSDlpUlhrblFEc2Zhaks2cmE5TWhPMHRkdmZRcDUwaEFXZTdScmdtdlJVZEZYVjR3aXU2WEpSRHZjcjlpbGJPNHpWWk9sZi03MVo0MlktMDRiSnVMbXNkWUZOeEZTMVpTZDE1Mno1Q2d4OVF2azlB?oc=5"
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVFxbjJ4NzhhMFpuR1FrY3Z1TDQyZjhvX2doM3MzM2JRSk9nMHpHNEJRRjlnckU1b1BXWTcxaHNFdmJ1UDVoZnNyek1sY3BIT3gxTzZrNUpqb1NCR3VMVWZQVmZkWms3QmNIQmdmY0lDTVU2YjZJZVY1N2ktb2MyZ2RSZzdqWVFsRTI5Z1ppT1prQUpUb1V1WUVDZk0wWF9lM2RKRFNUMA?oc=5"
       ],
-      "contexto": "Os títulos isentos estão perdendo o adjetivo. Depois de tanto tentar, o governo federal está perto de emplacar a tributação de LCAs, CRAs e papéis do mercado imobiliário, como LCIs e CRIs."
+      "contexto": ""
     },
     {
       "brandId": "mycapital",
@@ -296,17 +298,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Nova tributação de lucros e dividendos exige atenção contábil dos escritórios de advocacia",
-        "url": "https://www.contadores.cnt.br/noticias/artigos/2026/12/16/nova-tributacao-de-lucros-e-dividendos-exige-atencao-contabil-dos-escritorios-de-advocacia.html",
-        "source": "Contadores.cnt.br",
-        "date": "2026-12-16",
+        "title": "Arrecadação do Imposto de Renda sobre lucros e dividendos atinge R$ 10,5 bilhões até dezembro de 2026",
+        "url": "https://boca.com.br/economia/arrecadacao-imposto-renda-lucros-dividendos-2026",
+        "source": "boca.com.br",
+        "date": "2026-12-18",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQXVrbTB2Z1VjZTZxQXRVVV9Zb2ViLWstdHhlelluNm9NVXlKUC1VaXlqUmJLbjRnVGVPZm90b3VtYkMzbHVyU3dIck9zTm5ENlhsTHlXdmpHXy1aakVWZHpnejJNU0dlZUtMcnRJckxhbHNUX3BnSEVFbG5WNUlBbHhoOEExdHlXTTJuOWk5cGY5MmRQN0F5NXVybWdWa1RiV3ZXWklWQ29pamEtM05tWFhLRDNQeDI2emd4OXluLUJvWWlXVE9ZTUk0dGw0azlOalhZWHlvYXFzQldVdU1kWkdKVnNlT29u?oc=5"
-      ]
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxQME1GbldQZ2J0QUJOQUQwLUVsM2tYbkRmRVhlZjVhWVZjUDlGSWgySzBWeU1BdnA1R3pvNkRWdzIzQjlrTUg0QzB5SURlS3lrUFFFWHloUUFYNkFkNW43dkprRGNEYW50SlIycHNMS3RxdlI5R2xFdFRsVElNMURtcXpabw?oc=5"
+      ],
+      "contexto": "Receita Federal registra R$ 7,4 bilhões em arrecadação de janeiro a novembro. A equipe econômica prevê uma arrecadação total de R$ 10,5 bilhões até o final de dezembro de 2026 com o Imposto de Renda sobre lucros e dividendos."
     },
     {
       "brandId": "mycapital",
@@ -326,6 +329,25 @@
         "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdmRTZzRvdzRKNUI4UXFTWm1EYnc0N05USmV5NXQtenZWZURIeDc3bjZSU0Z2QTVudjk3Y0dFemx5Wl9JWGU4a1g5SHctZzJxdmNrNjR0aDQ4cm5GSDZTV2ZFNWE1Uy1LV3BOVU9nNXdpSndRcEUwLUIyNk9SdzBMYjFFWXNhYjBkY2NVZExlX19sX0lRMWRaclZ2UVN3ZjktTWVXckZzRU1KcldyOEN3dVB3RdIBuwFBVV95cUxOM0djeTN2OWhkZkFMdkNQTE04eHNWSTJMOUZwOWI4VlA2THVxYWhwcElIOVMxcjFyM2c2ZkZBWVlSQmpxLWdjaENBZDc0Q2J2VFlWVTlwRWl3d244MFhWakxPS1dGMi13SWpldnRRZ1VlM0E1MmUxeG1FU3A3aDh4SHRLNkY1RXRCajBaTy1pakwzdmRtZF9zZVJFcW1pa3lxSHptRkc1N21kVmdRZTdnOFNtWVR6TWlPVGlZ?oc=5"
       ],
       "contexto": "A isenção do Imposto de Renda para quem recebe até R$ 5 mil por mês já está em vigor desde janeiro de 2026. No entanto, nem todos os trabalhadores que recebem até esse valor estarão livres da cobrança na declaração anual de 2027."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Como declarar imposto de renda sem cair na malha fina: dos documentos à entrega",
+        "url": "https://www.ocafezinho.com/2026-12-17/como-declarar-imposto-de-renda-sem-cair-na-malha-fina/",
+        "source": "O Cafezinho",
+        "date": "2026-12-17",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWJkNlNyazJUM0NlWXJ3OGNuS21iajFZdG5sWmRSVXZhdEpUbzZua28tRWpqT0JralYtc0xkRjFjSFQ5dDU2cXlhcG5sdEU5ZmRkU25VVFpwQXZtRUlQd0xiRjlkSVdnZnV2Rko2MFpRbDQ0cUlaNWFiNkJwaWhGY0FYWFd4eV9pajRySmcxRnF2OFVZc0dn0gGcAUFVX3lxTFBHZnUzbDBkREdSRlNUUW1TSkhBTzJ6Tkw5anN0RjRXSU5LTVJrSnZFRW5PTTZGNkpjQ2ZBRTgyb0oxcXZJaVV2emFLNHA5RHNkTW1fMW92aUd5dklFdGNiczBkS2ZFYlBuUjZXU001eDhvc2RnOWF3VjMwdkJLczNlc2lVUGpVaGVHZ1V3UWx6TU9kVE9XTGRFaTRZaw?oc=5"
+      ],
+      "contexto": "Em outubro de 2026, a Receita Federal enviou cartas a 498.487 pessoas cujas declarações ficaram retidas na malha fina. Segundo a própria Receita, muitos desses problemas vêm de erros de preenchimento, como um valor digitado errado."
     },
     {
       "brandId": "mycapital",
@@ -371,18 +393,17 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Imposto de Renda 2027: quem fica isento e quem pode pagar menos no novo ano",
-        "url": "https://www.bra1.com.br/economia/id-750475/imposto_de_renda_2027__quem_fica_isento_e_quem_pode_pagar_menos_no_novo_ano",
-        "source": "www.bra1.com.br",
+        "title": "Imposto de Renda 2027: veja quem fica isento e quem pode pagar menos",
+        "url": "https://www.noticiasaominuto.com.br/economia/2437534/imposto-de-renda-2027-veja-quem-fica-isento-e-quem-pode-pagar-menos",
+        "source": "Notícias ao Minuto Brasil",
         "date": "2026-12-17",
         "tag": "Declaração",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVBQd3FUZGdBQ0ZZcHZyOE5nTk1sdkpRUnBvY0NOV0p1TWlJZEVEQXBwbTlUeHJJSV8zekpjN1Vra09UWVFPSkg4OW1JM0NJMWVkTjdNSmNUWkRDV18wTlltUGtwSlAwQW1ZSlExTkJWQ3I2QVV3T0dzeVhldmpYSEVEdlF3OV9nOXVjSGRiRzBTSTBKb2JFQXZ0cm5LYjFJekNPbTc0VVl3bG5DVDdMVHR5czV3cDhwd0E?oc=5"
-      ],
-      "contexto": "A declara��o do Imposto de Renda de 2027 ser� a primeira a incorporar a isen��o para rendimentos mensais de at� R$ 5 mil. Contribuintes que recebem at� R$ 7.350 tamb�m ter�o descontos, enquanto brasileiros de alta renda estar�o sujeitos a novas regras de tributa��o."
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ3RKSU1uUm9kLVI5ZjdkSHNBMF8yRk9TQ25XbXBDZG1rSk9DWWY2bUd5Zlk3U215c2dxWWtNUGFCTmpZSm9wTThTVFpCbE9CUEdJWElqZVdlb2xGNU5HZWQ1bVRCaGwtOG8tbmZub0pKMVQtanpxVl9BN2VRVDVtQ1BpMjJlMUhwUlVORTZTLVVTZGNONmVzSTdCdFozbFRSWG5TTjYyXzJ0TEdpTmVNcEFUaFVQa016cEFFQg?oc=5"
+      ]
     },
     {
       "brandId": "mycapital",
@@ -402,25 +423,6 @@
         "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajdjWDZFRWIwM3hzOEtNVDFueXFmTzdoY3FvblBOcE9MemtkLXQ3c0VudHlhNUhtZlZBY2lpdVE4eW9xMDFPbFpBNTIxZ0RtYzIyMWo4cV9MRHJTMnp1Zmw3cHM4bDdrRGZBZUtRekxlcmNMR3VlYV9jekhBbnR0dHhtTnZSaHBYMndvQ3NTR2Q0MWlHYmZ2eGVndVhjdzg3T2pOZThvWm1vWHM?oc=5"
       ],
       "contexto": "A declaração do Imposto de Renda de 2027 terá novas regras para milhões de brasileiros. A principal mudança é a isenção do pagamento do tributo para quem recebe até R$ 5 mil por mês."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "CNPJ e novos tributos: o que muda para advogados autônomos em 2027",
-        "url": "https://www.migalhas.com.br/quentes/470679/cnpj-e-novos-tributos-o-que-muda-para-advogados-autonomos-em-2027",
-        "source": "Migalhas",
-        "date": "2026-12-16",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWUlPcXRSZkpGR3lza1NJa2NsaDJXZ3l4VUhSYmN1aUc2dkFSajBtaUJDWmtWUGlsaE9HSWZTVU5iOUx1cHVETkExY1QxWUZnemczU2lfWjB0OEhBbU9MN0hsTDl3S2ZCMGpHUzhRU1l1R3pvVTVRMzZ0cnBoOFdNYWhrTU5Od0s4UmRKdEdyak85Q1liZUdLUnpFc3RzRy1rTW51c2wzNE5VajZE?oc=5"
-      ],
-      "contexto": "CNPJ e novos tributos: o que muda para advogados autônomos em 2027 Veja orientações sobre a inscrição obrigatória no CNPJ, a tributação dos honorários, o aproveitamento de créditos e as providências necessárias antes de janeiro. Da Redação quarta-feira, 16 de dezembro de 2026 Atualizado às 11:19 A partir de 1º de janeiro de 2027, advogados que exercem a..."
     },
     {
       "brandId": "mycapital",
