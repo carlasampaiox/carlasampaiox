@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-18T15:43:14+00:00",
+  "geradoEm": "2026-12-19T14:57:33+00:00",
   "fonte": "coletor (GitHub Actions)",
   "itens": [
     {
@@ -11,17 +11,17 @@
         "kind": "noticia",
         "competitorId": "c2",
         "competitorName": "Gorila",
-        "title": "Músculo: Após AVC e coma, fisiculturista Gorila Albino morre aos 28 anos",
-        "url": "https://www1.folha.uol.com.br/blogs/musculo/2026/12/apos-avc-e-coma-fisiculturista-gorila-albino-morre-aos-28-anos.shtml",
-        "source": "Folha de S.Paulo",
+        "title": "Fisiculturista cadeirante Gorila Albino morre em SP aos 28 anos",
+        "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/fisiculturista-cadeirante-gorila-albino-morre.ghtml",
+        "source": "G1",
         "date": "2026-12-16",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMGVvV3lyc250ejhUNnFFLWM3RmZsS2dRcUE5OXRZNUJjTWE4cVRvck52WWMwa2txWUI3QmZ0ME40cXgxZWl0TVRZWW9EUEk2ZmlzN3o3NGxoeG1OTS1XSGducUlZV2tQdFRRcDFzdzBBUnZXSmRUQlBpVkJ1MlhBUWlLUi16QVp5andETDIwZVdsdEpjLWNmUlZ2WU5PT1dEVHFFSTc0OTYza0ZJUDVPa0Fna1pzWk9oT3ZMQg?oc=5"
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOanduOGdCcXdVTEVYSlQ1c2lMbjZ2YkZSZVZrWExFT2VsQ3I2Q3p2YnBlNGQweVFGZ1RmZmZfbFBtZUtvNlZuMzdYV3RNSWNmT0QzWlhVV3E2Wk1ZdGp0dkpRRnBaOUFPUGpnd3g0WGgtMml6Y1h4V0xkbUlzeFM0MkNUbHdTbmlNSDhVN3ltZ3VFQVJlSmVPYXdXVWhWYVU4MzBEaTdib9IBtgFBVV95cUxPOVZURXlmcUNENGlLRDFCRTlkVWxtcW9HdWR2dVItYmI0WnJSRG5fZm0xSkpEM0hZTTIxY0hSMHFXMWZjWVdqbGdLSVQ5MFpGU29MLTJiUl84YzBTRkRRX21HNUlaOEJTM2cxVmpYLWh4QUFWX2xZMzhWMjNpTWx3ODJ1VEtkLUhpTVVJbWVMa1ppb01GUS0zSUpMRDY1c3piM2JRODdOYnktUmRPR214TU43VW53Zw?oc=5"
       ],
-      "contexto": "O fisiculturista Josué Fabiano Monteiro, mais conhecido pelo apelido Gorila Albino, morreu nesta quarta-feira (16). A informação foi divulgada pela família do atleta por meio de uma publicação feita em sua conta oficial nas redes sociais."
+      "contexto": "Adicione o g1 aos Favoritos do Google Adicionar O fisiculturista Josué Fabiano, conhecido como Gorila Albino, morreu nesta quarta-feira (16) em São Paulo. Ele sofreu um Acidente Vascular Cerebral (AVC) e estava internado em coma induzido desde o início do mês, segundo comunicado divulgado pela família nas redes sociais."
     },
     {
       "brandId": "mycapital",
@@ -66,60 +66,22 @@
     },
     {
       "brandId": "mycapital",
-      "colecao": "compnews",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "kind": "noticia",
-        "competitorId": "c2",
-        "competitorName": "Gorila",
-        "title": "Fisiculturista Gorila Albino morre aos 28 anos em SP; saiba detalhes reproducao Instagram",
-        "url": "https://agoralitoral.com.br/2026/12/17/fisiculturista-gorila-albino-morre-aos-28-anos-em-sp-saiba-detalhes-reproducao-instagram/",
-        "source": "Agora Litoral",
-        "date": "2026-12-17",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQUVGVHZ4V1lzV2d6VkpIUVpFanlnWTEtWWp3cUlCU3VVUTU3YkxUYWs1b3poLWo1bHdDYWFqdHdqc3RwbVRvbHNfYlRBOVRXOTNOcExNdnIzR2o1ci1XSmduTjRIdkk2UzRxWDdCTlVBRnl4cVM3LU94OXhLQkpSU2VGVUxDNjR0bmJzb01OVXYzTEplTnkzZ0ozYWpvRkFFeU5FRTcxWWNMVjZfZWxWS0ZPVmlha0pJUTB3ZWhaaTItenVUR25N?oc=5"
-      ]
-    },
-    {
-      "brandId": "mycapital",
       "colecao": "news",
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Imposto sobre CRIs nos FIIs: novas operações podem render menos, sem corte imediato nos dividendos",
-        "url": "https://acionista.com.br/imposto-cris-fiis-papel/",
-        "source": "Acionista.com.br",
-        "date": "2026-12-17",
+        "title": "Como declarar ações no Imposto de Renda e evitar risco de malha fina",
+        "url": "https://oespecialista.safra.com.br/declarar-acoes-imposto-de-renda/",
+        "source": "Safra",
+        "date": "2026-12-18",
         "tag": "IR",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsX0ZaMUhiRXp3ZGpPMFpyMlZ5bkJpakNUS085b1l4aHYtRTNfb0pZU2Q1cUswWXhrSFBBVXNMLU02TXhodG5GNHlwcmctRkMtanlLUDM1eHUzbjFiMHc?oc=5"
-      ]
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "LCI, LCA, CRI, CRA, FII, Fiagro: veja tributação antes e depois da mudança em isentos",
-        "url": "https://www.infomoney.com.br/onde-investir/lci-lca-cri-cra-fii-fiagro-veja-como-fica-a-tributacao-de-isentos-apos-mudancas/",
-        "source": "InfoMoney",
-        "date": "2026-12-11",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZXFyWkZ4TWp1T093X0hubnBaUG5VTUVIc25jRk9DcG8tOWtvbTNIR2VxeHFPa2J4Y1A1TmM0LW5pTlJHeXo5M3dYOVNaZS1zcE9wV1NQUy02S1haeWgyTGkwaHM4NEhiYlE1UzUyZWZTcmgzVmV0aHpkNUJaeU9DMUNDaVIxcTFQckplN1lWYWlLYVdiM3EycUJtbGoyUjcwNFgtTWp6VWVkYVRZLU54NU9xT05tTmVzanlGa2U0cHLSAcYBQVVfeXFMTXJsZDh1TVY3LWY5Yk5HSjBWa3NYQXNSTGZNQXdlOVhjZ1U4Qm90Mi1UWFhSM2J6dk9xS1BLN0FoaUlMN0tWbm9MNmJhQnVoVkhHZWIyd21Ya3JTUVZkY3M5QkswWjltekxCbG5LLTRtS1NYU1BsY1pzblZkYjdZR1lUSkZjMEI1M1JWMWFzYmxyTnlBMmt0bEk1aVZWTllhaTcxZExxWjNmOVEzQXZ0aDN3QmFCVTZxek1PTU94YkRkRkJWZkNR?oc=5"
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1cEk3M1JYTmxmVVJocFZhS09pZkQxMDVrN1R0eVhzOHNWejVnekx6aWNzdHNtVlRCdUpvaHRRUXJFUnlubFV1NWI1LU55aVB2dWtHTjJWaHQ3SFM3RTV5bDhhMllPaEplcHZMeWF2T3o0NGJFY3c?oc=5"
       ],
-      "contexto": "O projeto do pacote fiscal, que o Congresso terminou de votar na madrugada desta sexta-feira (11) e que ainda depende de sanção presidencial, cria uma alíquota de 5% de Imposto de Renda sobre os rendimentos de novas emissões de LCI, LCA, CRI, CRA e LIG a partir de 2027. A cobrança também passa a valer para os rendimentos que fundos imobiliários e Fiagros..."
+      "contexto": "Como declarar ações no Imposto de Renda e evitar risco de malha fina Investidor precisa separar posição em custódia, rendimentos recebidos e resultados das operações. A organização mensal de notas de corretagem, informes e DARFs é o principal instrumento para declarar corretamente Declarar investimentos em ações no Imposto de Renda exige mais do que..."
     },
     {
       "brandId": "mycapital",
@@ -146,44 +108,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Fim da isenção em LCI e LCA e pente-fino em benefícios do INSS. O novo pacote econômico prevê imposto de 5% sobre investimentos hoje isentos e revisão permanente de benefícios sociais e do INSS. Você concorda com a mudança ou acha que ela pesa",
-        "url": "https://www.instagram.com/p/Dg2cOsTDgPT/",
-        "source": "Instagram",
-        "date": "2026-12-12",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DZ2xRTnY0TkFIVllCRzN5bkIteXVpTHBNc0dwa29TQ2M1Ty1Wdlp2c01EV1UtNnZGLUVEZlN0R3F6UTVCQVFBbTNyZlVDNFd4Vmc?oc=5"
-      ],
-      "contexto": "© 2026 Instagram from Meta"
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Dividendos de FIIs podem cair com IR de 5% sobre fundos; entenda os impactos para o investidor",
-        "url": "https://www.estadao.com.br/einvestidor/onde-investir/dividendos-de-fiis-podem-cair-com-ir-de-5-sobre-fundos-entenda-os-impactos-para-o-investidor/",
-        "source": "Estadão",
-        "date": "2026-12-11",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZFhMaGtOQmVfT0tTZnNzN2owZ0JFN1pJSVQ5bzF6RW9XZ3lOSmNsZGxkVklqYThxSEFOY1B4VE9RU0lWLTU2eGNsaFd6LW05T1ZKRzUyVkREMjVpY0RvOXZQWHZXMGV6ZDdrTmpVQWNNb1dPQzFWYnZuaENGcEVyTmc2Q3JjM2VhTFhyNHo3d21pWGFjcDFjRG1zR29tMU8yYlJUWDFCc0QycDZwYVhhUHBpcnpLVnpZbGtvTWxaVXMwX2Eya2pnYWRaNzhOdHhuMVpoU0cyT1gwV3hidzQ40gHkAUFVX3lxTE96N291MUhlb3JoZHIwVHFUeG4zakZ2RGZJb1Nld09mV3dBdVNqdzZuR0xtNFdZRzV6Qmw1b3lJNTdTMHVrZXBhQ3kySnZqdzQyU0l0RUFWbXpFMFl3ekpvX1RSZG5FR2pxLXZPTFhrLTJ4Ym1OYWJfN2pqYWVmYWVwN1g2ZUZ1NTlrYUZNd2JJdDdzMGlmeWR3SFNVeTI2WGNBWkFoTDlWcEZ4WXBuZ2FZRG5DV3Zlc0VscGRMSnpqQm9FTU5RY0FmWVhIZ20tTXMzTkFjZ1pGYm5MTlNGYVkyeUhqWA?oc=5"
-      ],
-      "contexto": "Gerando resumo Um projeto aprovado no Congresso Nacional prevê que Fundos de Investimento Imobiliário (FIIs) passarão a pagar 5% de Imposto de Renda (IR) sobre os rendimentos que receberem de títulos de renda fixa atualmente isentos. O texto aguarda sanção presidencial."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "ETFs de renda fixa mais que dobram na B3 com vantagem fiscal para investir no curto prazo",
         "url": "https://investnews.com.br/investimentos/etfs-de-renda-fixa-mais-que-dobram-na-b3-com-vantagem-fiscal-para-investir-no-curto-prazo/",
         "source": "InvestNews",
@@ -203,30 +127,11 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Taxação de dividendos para compensar isenção do IR arrecada até novembro apenas um quarto do previsto inicialmente",
-        "url": "https://oglobo.globo.com/economia/noticia/2026/12/18/taxacao-de-dividendos-para-compensar-isencao-do-ir-arrecada-ate-novembro-apenas-um-quarto-do-previsto-inicialmente.ghtml",
-        "source": "O GLOBO",
-        "date": "2026-12-18",
-        "tag": "Dividendos",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdW00cUFIaE13VlNXNDBzdGJkVTBsYW1lS0xfd2ltRFdia1dpV2M1MUN3eHA0Q1Vya25fQ2RiLUtuLTUzUDF3Z05ud0tFYnBZUVRLZzFqa0lKcE1HbEljQ3BSMHVGbFNpV2oxWUYtYzJnNGVfbG9NbjJfdWtFNlhONzZfckk4alU3WFlGLUZCSHJBR3FUbWNvMEVsSDMyMTg0aUxmUDlNQzhCdHFkeEU5aEtrOHZTN0ZxNTFiODZvVENMRlo2cF9SbjB4M3VTZmdOZ0xXelFHSnh3aE5WMVhnOW9zTXRUcmdndlhDS1U3RmQtQjZqX0JPeDhhWENabTNyU3V30gGSAkFVX3lxTE5FQ01MUHFic29DSjNrSWhRMG1pMVN0R0Vod3Z0dWFyakh1bFcybDdCZ0xzd3lzekQxNC1FYUZKQ3hIejdkVXVMTF9EaWJLbXo4UFhPNUtaQ2hoTFJvSUlFS3FQNTFkbUFLMk9aS1g0bzFqdHB1MWdxNTF0YW51YUNZMDgxUzNrUWlMa0lQYjF3ZVd0QlZkalZPQkxkczE1clJRa1B6TEdlZ0hqRm9zSFZ3TUVOU0U4WFlzM0RpREVnbjlSS0llbFhqTzBydTVvdDhhZ1RMTFEydGdHT0tqT0E5ZU1JTUN1MnhOVEVIYWNLc0RpTDNsaEx4OURYUk9DMy0zUUJ4WTYyTi1ZLXRHZG0wbmc?oc=5"
-      ],
-      "contexto": "Taxação de dividendos para compensar isenção do IR arrecada até novembro apenas um quarto do previsto inicialmente Receita Federal já reduziu duas vezes a previsão de arrecadação com a medida A nova tributação de lucros e dividendos, criada para compensar a isenção do Imposto de Renda (IR) para quem recebe até R$ 5 mil por mês, rendeu até novembro apenas um..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "Quanto o novo imposto sobre CRIs pode tirar dos dividendos dos FIIs de papel",
         "url": "https://www.seudinheiro.com/2026/bolsa-dolar/nova-tributacao-dos-cris-ameaca-os-dividendos-dos-fiis-de-papel-analista-faz-as-contas-igdl/",
         "source": "Seu Dinheiro",
         "date": "2026-12-17",
-        "tag": "Dividendos",
+        "tag": "IR",
         "summary": "",
         "origem": "coletor"
       },
@@ -234,6 +139,100 @@
         "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdEgtMGVTZ0xUWXVMMVVDM0h5dE1UX2JYU1Q3c09PNE9zVmNQZ2M3TTZQOTRzWVQxVEJOdS1XeWxOZmNnYlJNaktybTFybG1xRndaTEtzb0xYVk5UNktWbE5wV2dmX01ISkJua0dwQjF4dW1EdTFzb0RMLTJBUGx1YmN6QWlZSXB3blg5OUlKd3lQMHRrWldzOU9SdFpFOUNoS09LbFVsSl9GU1VveklqaEN2RnlRMU11RVNCRFV5OWNpYjhRai0tUUgtMldtRkNWaHhr?oc=5"
       ],
       "contexto": "Quanto o novo imposto sobre CRIs pode tirar dos dividendos dos FIIs de papel Estudo da EQI Research estima redução de até 5,3% nos rendimentos dos fundos imobiliários, mas com impacto gradual; entenda quem pode absorver o custo da taxa sobre o IR O Imposto de Renda de 5% sobre os rendimentos de títulos antes isentos, como CRIs e LCIs, sancionado na..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Governo sanciona lei que cria imposto sobre big techs e aumenta tributação de bancos e investimentos",
+        "url": "https://tocantins.jornalopcao.com.br/noticias/governo-sanciona-lei-que-cria-imposto-sobre-big-techs-e-aumenta-tributacao-de-bancos-e-investimentos-606749/",
+        "source": "Jornal Opção Tocantins - Notícias do Tocantins",
+        "date": "2026-12-16",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeW5BNGlDTEpZWjA2WnNfOE5HWVc1STk2M05DSU4xeElSeFZ1WlRWWHR5NzhsaURhbnJRRzREdzdad04yZmpyVVNCR05MYW9wZkxYV3NHdDZRNmdGWDJtSU55THNnTUI0S1RlTDJ0WUxuZXMzMUc2dXZrdjN6dGI4ekRLN2ptSjV2UWpUSjE3ZW43OHpIaTJFV2dCS3J0M2FHT1NJYXduYklSZ1lIUFdkazE3ZHUwVmYyRVdwWHh6a3dkODJKc0hGMWtXZ1RmcDAxSGF2OGdMdkZLMVg1bVVKV0xlRU51MDFqc2c?oc=5"
+      ],
+      "contexto": "Governo sanciona lei que cria imposto sobre big techs e aumenta tributação de bancos e investimentos 16 dezembro 2026 às 10h01 COMPARTILHAR A nova legislação que aumenta a tributação sobre grandes empresas de tecnologia, instituições financeiras e determinados investimentos foi sancionada sem vetos pelo governo federal e publicada no Diário Oficial da União..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Corrida por LCI e LCA isentas antes do IR de 5% pode sair cara; veja quando compensa",
+        "url": "https://www.infomoney.com.br/onde-investir/vale-correr-atras-de-lci-e-lca-antes-do-ir-de-5-saiba-quando-a-pressa-compensa/",
+        "source": "InfoMoney",
+        "date": "2026-12-15",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMFVUSFRoZkxCczhDbmYtSUZzVVlnTm9Xc1hlSUpUUE8tZFFKek9DakRuVGtzUV9qMXhrbVoyc1dndWRuWE1iVTNtVHU4QXNRUUZ1SkVPc2JtTUp0OGx2dXNGYzRWdWpqaXVyM1IwWGxkZ3F4MlVYZ2ZmX0tERW9TdGxLeFJfcmk0dnZreFNJS1VFZ2lBWWRicU9sLWRfTzM1WmRlMkcwU3RxNVdKTGd1S3FZa2xreXoySmtpcEE4VdIBxAFBVV95cUxOa0JoV1RnWUtMbnlqSENsR3ZwRERYMUZ3Rk1QNjUzUHFYWW1zbjd2Y1czcFJDQ0NWUHBhYks3YTkxdVg3Z20wWVJlZ195UnJxRDBHc2VNZDBVSk92aExsT0lNdWJ4RTNQazZ0cGZqeEVnU19aa1E3MXhVbDVVN1lqX2wzVl96SjdXb05BWW5jTmFxdFZDUnRMeVA1ZmN5QlVHd3JXcFBITi1nWmd6eHZSOEdZbi1ILVFUNWliUFBfeTF2VVdY?oc=5"
+      ],
+      "contexto": "O investidor brasileiro tem até o fim deste mês para garantir LCIs, LCAs, CRIs, CRAs e LIGs livres de Imposto de Renda. Na sexta-feira (11), a Câmara concluiu a votação do PL 6.155/2026, que cobra 5% de IR na fonte sobre o rendimento dos títulos emitidos a partir de janeiro de 2027."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Imposto sobre CRIs nos FIIs: novas operações podem render menos, sem corte imediato nos dividendos",
+        "url": "https://acionista.com.br/imposto-cris-fiis-papel/",
+        "source": "Acionista.com.br",
+        "date": "2026-12-17",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsX0ZaMUhiRXp3ZGpPMFpyMlZ5bkJpakNUS085b1l4aHYtRTNfb0pZU2Q1cUswWXhrSFBBVXNMLU02TXhodG5GNHlwcmctRkMtanlLUDM1eHUzbjFiMHc?oc=5"
+      ]
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Taxação de dividendos arrecada só um quarto do previsto para compensar isenção do IR",
+        "url": "https://www.ocafezinho.com/2026-12-18/taxacao-de-dividendos-arrecada-so-um-quarto-do-previsto-para-compensar-isencao-do-ir/",
+        "source": "O Cafezinho",
+        "date": "2026-12-19",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcjZLUlk3TGRVZEhWX2FFVFExTzYtOVJqTXVxTEVkTS1QeTJ5Y0c4NWY3Q0ZhQ2h4U3RES1dfYWRVRml2eWt0R2tjdzd3aHFDb0pKYWd5WmVOa1JFc3lEVFJUNnlYVnp2ZkJUbWhTaVFRdzdhQzU1YTFHZkc4UnF2QV9EdGhWWmpqbm5KdVl0S21VeV9LQWxlSnFfdWtqNS1vajlXd1NoUEtBUVo0dWJkTGRTVGxvdVJPSXZ5T2l5bTHSAcYBQVVfeXFMTThMN0ZWaU04NVVPVk5DNm1WZGtucUNPanRNVGFWSG9JMkowQVdqLXBPN2Q4TkNtdWJiU19ZQWJpajV6Zk5JNm5nd3hwLTRKVDU3NUFiMFFWbWJTeXdrVTFTVzJUeElaYU1zaWx5eW1UdkE0Sm5ER1Q5RmVtRUVidjRxTmR4NWpHcDQtM2xCWDhBeTk3V001UnFZSGJMRFJReXM4SnlEQktWRy1sRDBjQ2Y5MnRiSC1DV3RaM3RIWU1GaW1uUVZ3?oc=5"
+      ],
+      "contexto": "A taxação de lucros e dividendos criada para compensar a isenção do Imposto de Renda arrecadou R$ 7,4 bilhões até novembro, cerca de um quarto do que o governo previa para 2026. A Receita Federal divulgou os números nesta sexta-feira (18)."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Receita Federal arrecada R$ 7,397 bilhões com tributação de lucros e dividendos entre janeiro e novembro de 2026",
+        "url": "https://timesbrasil.com.br/brasil/economia-brasileira/receita-federal-arrecada-r-7397-bilhoes-com-tributacao-de-lucros-e-dividendos-entre-janeiro-e-novembro-de-2026/",
+        "source": "Times Brasil | CNBC",
+        "date": "2026-12-18",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNGhaTHJjalNkRmtUc2lUdFBoR2U5dDgzQmFKZ1JpdTFOVjNBeDU3Sk1lTDM1Y2xQWlFNS204dEVvcEljYW9ZSFVXQ1NnaURmSHF4QVBhVjVHTW5QOXU0R2p1eFhtOVdOemJVOGxGbVBMYVRjX1R4SXBaUU9Ya2NSLUY5WXVjdV9Bc1BrNldZcWdocWx1NlpBWk95WXhPTDFRTldIbTlTanFiZXBBUXJQRF9Pa01oMHdXREIzeXFKZTdvZVcxVFd4QU9laFBFTW50MDJtWE8yRGN5c0xxdUJXYUpVTlRxNTFsUnJGY0ZjSUoxU1VXNDBpTw?oc=5"
+      ],
+      "contexto": "Siga o Times Brasil - Licenciado Exclusivo CNBC no Receita Federal arrecada R$ 7,397 bilhões com tributação de lucros e dividendos entre janeiro e novembro de 2026 Publicado 18/12/2026 • 16:42 | Atualizado há 19 horas KEY POINTS Marcelo Camargo/Agência Brasil A arrecadação federal com a tributação de lucros e dividendos somou R$ 7,397 bilhões entre janeiro..."
     },
     {
       "brandId": "mycapital",
@@ -260,18 +259,17 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Renda fixa, dólar e Bolsa seletiva: o mapa de 2027 traçado no Onde Investir InfoMoney",
-        "url": "https://www.infomoney.com.br/onde-investir/renda-fixa-dolar-e-bolsa-seletiva-o-mapa-de-2027-tracado-no-onde-investir-infomoney/",
-        "source": "InfoMoney",
-        "date": "2026-12-13",
+        "title": "IR de 5% em LCIs e LCAs domina a semana do mercado",
+        "url": "https://www.spacemoney.com.br/investimentos/renda-fixa/ir-5-lci-lca-destaques-semana-copom-nvidia/",
+        "source": "SpaceMoney",
+        "date": "2026-12-19",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcnF6WjN2djF3OExURzB1b0k1bWF2NmIwa3BySE9MbWEtOGRydXNoQ2Y1U3Q2cEVSX3dubFB5RkRDcG1DeGFldGJUOWFGWG1yR0tJRWtMekJDUk9KdWJDa3ltUDk0b0lHNXpTTzEyVlBCRU9oekd6WUJic2F6REE5bXhDbnZwVEVKSFRZY0Z1RUdldV9TcGNhYVVmRnpaTElWeG1QeGFONGFHYlY2OXZtWkJhOFNTSFh5TEtpT0pDNnRpMW5fR1HSAcsBQVVfeXFMUGVYUktDUTh4cUF0b3FEZzZMNUhxQkhnTmJIZlNnQklPLU4yNGg2dFZIYktUQTU4YzlqdnVzT2RDaHo2ODNMRmlNSTljeXhKcjQ1UFQ2blFtQlc5M3VMTzJZY21hampjLTR0eHJUMnlqNzEtYUxRYUNYUVBmZFhVRUxVTzJJTXQ5RE54Uml6MU9td2FsQm9PWm1jSFBXdlRMVEU0cS13dEJvUml1bnhGSXFTQ29hVmYzN2N5dXZrVlRiT2ZLbXNXMk52RzA?oc=5"
-      ],
-      "contexto": "Economia perto da estagnação, inflação pressionada, juros altos por mais tempo e um ajuste fiscal visto como insuficiente. Esse foi o cenário desenhado pelos convidados do Onde Investir InfoMoney 2027, evento online e gratuito realizado de 7 a 11 de dezembro."
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVXFmYXZITFMxMlVxUTdkQ2ZmdzJxNmdka2p3bG12aUF3N3hJU2Rjb1FrZE4zWWdIeF9KbldxaDE3d1RVMVppS0JtV2Z5UTNMWVBYaDFoWlNMV3h1WlhscTdSVUhpeFprMWkyenQ2LUVOclVKRk94WE1UTkNUcVQ5Qmp0c3RMNVR4WXJ2S2ZXN1pzcy1aUW5jY2RvNGpCVG8?oc=5"
+      ]
     },
     {
       "brandId": "mycapital",
@@ -279,18 +277,17 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Governo espera arrecadar R$ 3,1 bilhões com IR de dividendos em dezembro",
-        "url": "https://www.metropoles.com/brasil/governo-espera-arrecadar-r-31-bilhoes-com-ir-de-dividendos-em-dezembro",
-        "source": "Metrópoles",
+        "title": "Governo projeta arrecadação de R$ 3,1 bilhões com IR de dividendos em dezembro",
+        "url": "https://portalvv8.com.br/noticia/92715/governo-projeta-arrecadacao-de-r-3-1-bilhoes-com-ir-de-dividendos-em-dezembro",
+        "source": "Portal VV8",
         "date": "2026-12-18",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVFxbjJ4NzhhMFpuR1FrY3Z1TDQyZjhvX2doM3MzM2JRSk9nMHpHNEJRRjlnckU1b1BXWTcxaHNFdmJ1UDVoZnNyek1sY3BIT3gxTzZrNUpqb1NCR3VMVWZQVmZkWms3QmNIQmdmY0lDTVU2YjZJZVY1N2ktb2MyZ2RSZzdqWVFsRTI5Z1ppT1prQUpUb1V1WUVDZk0wWF9lM2RKRFNUMA?oc=5"
-      ],
-      "contexto": ""
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQVl2dlRFdWx0ODhLNzFfak14ZWdOYkszTjdUd3pDY1dvbjFuSi1iWmhuSnRZQmJ5bm9NWHoyZm9MYmI2NWJ3NkZvc0lVZENRUXlza3RIQncxZDU3YzZ5VnQ4MERNZXQxOHFsMU5tODY0aFJFaUt6WTIxcFg4WmpRYlN6dk1ia2NPZ2hFX3lGV1I4VVYycmkwaGJxa2k0QXA2ajR2YVJIcnQzRlJMY2dUVk9fVGRVQzQ?oc=5"
+      ]
     },
     {
       "brandId": "mycapital",
@@ -298,18 +295,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Arrecadação do Imposto de Renda sobre lucros e dividendos atinge R$ 10,5 bilhões até dezembro de 2026",
-        "url": "https://boca.com.br/economia/arrecadacao-imposto-renda-lucros-dividendos-2026",
-        "source": "boca.com.br",
+        "title": "Brasileiros que receberam até R$ 60 mil em rendimentos tributáveis em 2026 terão nova regra na declaração do Imposto de Renda de 2027",
+        "url": "https://portal6.com.br/2026/12/18/brasileiros-que-receberam-ate-r-60-mil-em-rendimentos-tributaveis-em-2026-terao-nova-regra-na-declaracao-do-imposto-de-renda-de-2027/",
+        "source": "Portal 6",
         "date": "2026-12-18",
-        "tag": "Dividendos",
+        "tag": "Declaração",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxQME1GbldQZ2J0QUJOQUQwLUVsM2tYbkRmRVhlZjVhWVZjUDlGSWgySzBWeU1BdnA1R3pvNkRWdzIzQjlrTUg0QzB5SURlS3lrUFFFWHloUUFYNkFkNW43dkprRGNEYW50SlIycHNMS3RxdlI5R2xFdFRsVElNMURtcXpabw?oc=5"
+        "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNM0VCazFhXzRrWkZHdHEyNjF5UUtzeGh6eDdiRUh0dGdienFPTTh2Ums0M0M2NGk2d09LT2lRc2p6cFZFZWVMOHlodFRzX2lGRzBlaVg2NHgya0M2QjBVN05OdGxyMm9RY2dGQkNYLUthVEJDdGdrR1V3SFNsTDVwV0NkNm85RnRSY202U3U1NjlsTGxoOXlTeFpjOHNZd1hZQW9WeWU0alVkaXVWckdjY0tFMVhUSFhGVnFhYVQ0amdwa2RhcnR1X09xbmNZb2x5UDMwVGFUVWs1ODJVZl94Y0NHOFNuZWtSLWJmWk5yZlY3QVJ0aHF6ZzJhQQ?oc=5"
       ],
-      "contexto": "Receita Federal registra R$ 7,4 bilhões em arrecadação de janeiro a novembro. A equipe econômica prevê uma arrecadação total de R$ 10,5 bilhões até o final de dezembro de 2026 com o Imposto de Renda sobre lucros e dividendos."
+      "contexto": "Brasileiros que receberam até R$ 60 mil em rendimentos tributáveis em 2026 terão nova regra na declaração do Imposto de Renda de 2027 Mudança também prevê redução gradual da cobrança para outras faixas de renda, mas não elimina necessariamente a obrigação de prestar contas ao Fisco Brasileiros que receberam até R$ 60 mil em rendimentos tributáveis sujeitos..."
     },
     {
       "brandId": "mycapital",
@@ -336,18 +333,37 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Como declarar imposto de renda sem cair na malha fina: dos documentos à entrega",
-        "url": "https://www.ocafezinho.com/2026-12-17/como-declarar-imposto-de-renda-sem-cair-na-malha-fina/",
-        "source": "O Cafezinho",
-        "date": "2026-12-17",
+        "title": "Receita Federal define consulta a 141.594 restituições no lote residual do IRPF 2026; pagamento de R$ 498,5 milhões já tem data marcada",
+        "url": "https://ndmais.com.br/economia/receita-federal-consulta-restituicoes-lote-residual-irpf-2026-pagamento-498-5-milhoes/",
+        "source": "ND Mais",
+        "date": "2026-12-18",
         "tag": "Declaração",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWJkNlNyazJUM0NlWXJ3OGNuS21iajFZdG5sWmRSVXZhdEpUbzZua28tRWpqT0JralYtc0xkRjFjSFQ5dDU2cXlhcG5sdEU5ZmRkU25VVFpwQXZtRUlQd0xiRjlkSVdnZnV2Rko2MFpRbDQ0cUlaNWFiNkJwaWhGY0FYWFd4eV9pajRySmcxRnF2OFVZc0dn0gGcAUFVX3lxTFBHZnUzbDBkREdSRlNUUW1TSkhBTzJ6Tkw5anN0RjRXSU5LTVJrSnZFRW5PTTZGNkpjQ2ZBRTgyb0oxcXZJaVV2emFLNHA5RHNkTW1fMW92aUd5dklFdGNiczBkS2ZFYlBuUjZXU001eDhvc2RnOWF3VjMwdkJLczNlc2lVUGpVaGVHZ1V3UWx6TU9kVE9XTGRFaTRZaw?oc=5"
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMlZjRnFvU2pkdTZiWndoSnhUeGE1elZUbmxHVE9aVkFSUWpRT3U5LUljVlBLV1JhRzY1WElJQ0tZWmt1emlFTVlyZWRORHo0WHN5ZzlrVk1ncDlNWTBpeGFfbUNCMkVtS1Z4UE1hbUMxNGFjMHgyZlRrY3BZUDBSc0VQYzdQR2xjX2EzQkswLU5iLVdHQWt5YWtKSjBfVm5lUEZWbGttR2I4MzdXN25uQWdFaXdXODV1?oc=5"
       ],
-      "contexto": "Em outubro de 2026, a Receita Federal enviou cartas a 498.487 pessoas cujas declarações ficaram retidas na malha fina. Segundo a própria Receita, muitos desses problemas vêm de erros de preenchimento, como um valor digitado errado."
+      "contexto": "- 1A Receita Federal abre consulta nesta terça-feira (22) ao lote residual do IRPF de dezembro de 2026, com pagamento de R$ 498.500.863,31 para 141.594 restituições agendado para 30 de dezembro. - 2Do montante total, R$ 332.272.588,50 serão pagos a contribuintes com prioridade legal, incluindo idosos, pessoas com deficiência ou moléstia grave e..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "IR até R$ 5 mil fica isento em 2026 e entra na declaração 2027",
+        "url": "https://www.mixvale.com.br/2026/12/18/ir-ate-r-5-mil-fica-isento-em-2026-e-entra-na-declaracao-2027/",
+        "source": "Mix Vale",
+        "date": "2026-12-18",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaWlDRnN1b0lMXzhfVk11Slpfd19aN0NSc19Kb3dRMnJBTzBFendVcmk1QWRINFRkUVN4Qlp3b2EyeEFsemhKLUcycVZsc29xTEtVX196TDNZd2dnajJ3Y01zdmNVbFFJSF9lR2RsT2tES3RMcnJ4NjlDWmlmWG9zd1VUUHBLT2lERFdEbHJNN3hzcl9ZWV82bEVOSVp5eDFEb2c?oc=5"
+      ],
+      "contexto": "IR até R$ 5 mil fica isento em 2026 e entra na declaração 2027 Quem recebe até R$ 5 mil por mês em rendimentos tributáveis deixou de ter Imposto de Renda retido no contracheque desde 1º de janeiro de 2026. A mudança veio com a Lei 15.270, de 26 de novembro de 2025, que criou uma redução do imposto em vez de isentar o salário."
     },
     {
       "brandId": "mycapital",
@@ -393,43 +409,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Imposto de Renda 2027: veja quem fica isento e quem pode pagar menos",
-        "url": "https://www.noticiasaominuto.com.br/economia/2437534/imposto-de-renda-2027-veja-quem-fica-isento-e-quem-pode-pagar-menos",
-        "source": "Notícias ao Minuto Brasil",
-        "date": "2026-12-17",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ3RKSU1uUm9kLVI5ZjdkSHNBMF8yRk9TQ25XbXBDZG1rSk9DWWY2bUd5Zlk3U215c2dxWWtNUGFCTmpZSm9wTThTVFpCbE9CUEdJWElqZVdlb2xGNU5HZWQ1bVRCaGwtOG8tbmZub0pKMVQtanpxVl9BN2VRVDVtQ1BpMjJlMUhwUlVORTZTLVVTZGNONmVzSTdCdFozbFRSWG5TTjYyXzJ0TEdpTmVNcEFUaFVQa016cEFFQg?oc=5"
-      ]
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Imposto de Renda terá nova regra em 2027; veja quem poderá ficar isento",
-        "url": "https://www.nsctotal.com.br/economia/imposto-de-renda-tera-nova-regra-em-2027-veja-quem-podera-ficar-isento",
-        "source": "NSC Total",
-        "date": "2026-12-11",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajdjWDZFRWIwM3hzOEtNVDFueXFmTzdoY3FvblBOcE9MemtkLXQ3c0VudHlhNUhtZlZBY2lpdVE4eW9xMDFPbFpBNTIxZ0RtYzIyMWo4cV9MRHJTMnp1Zmw3cHM4bDdrRGZBZUtRekxlcmNMR3VlYV9jekhBbnR0dHhtTnZSaHBYMndvQ3NTR2Q0MWlHYmZ2eGVndVhjdzg3T2pOZThvWm1vWHM?oc=5"
-      ],
-      "contexto": "A declaração do Imposto de Renda de 2027 terá novas regras para milhões de brasileiros. A principal mudança é a isenção do pagamento do tributo para quem recebe até R$ 5 mil por mês."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "Tributação de títulos isentos: o que muda para o investidor a partir de 2027",
         "url": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-fixa/cri-e-cra/tributacao-de-titulos-isentos-o-que-muda-para-o-investidor-a-partir-de-2027/",
         "source": "Bora Investir",
@@ -449,18 +428,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "CPR pública soma R$ 11,4 bi na B3 e fica fora do IR de 5% que atinge LCA e CRA",
-        "url": "https://melhorinvestimento.net/noticias/cpr-publica-b3-isenta-ir",
-        "source": "melhorinvestimento.net",
-        "date": "2026-12-11",
+        "title": "Menos investidores, mais apostas: IA pode mascarar despreparo para riscos em operações sofisticadas na B3",
+        "url": "https://valor.globo.com/financas/noticia/2026/12/18/investimentos-sofisticados-avancam-entre-pessoa-fisica-na-b3-mas-ia-pode-mascarar-despreparo.ghtml",
+        "source": "Valor Econômico",
+        "date": "2026-12-18",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMickFVX3lxTE1rcW1KV3pvT0tMM051RkhKT1Bxak1BYjZfSDBzMDVxVnpUNWZiMFBfYXhNLTgycEYzSVYtS3ZWTHZVMnp3VThNM3dnamFCLXZaS1NzbXQtTzVqOWFCNHhkeEo3RU94UTY4Mzg0c3JWLWtxUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNakYzUTNia010VkpkY0liYUp3a2ZtNEx5RC1MUU9vODR5bV9maG51eWdELVNJU20xMXJqZFlKSVhMQ3pIeDVJdDRWVGs4ZG13aVVvZlJJaTlXdXFtQkJuMGN3ZGJIRE9JeGVNaXpYYjJwMWJ6V3phZTVabllCV2FyTDZOTW10aXAyVHU0bC1HMFhhcGRCUFFyNThxVW9PMkpucWhZcW5CaW84QnZXYXBYQWFIcW1DVHNteEZwWDVXNFBvakNQakI1bnBuNXE5WlUzMEgtMGdDOWktVzFib1VTSGJRUnbSAfMBQVVfeXFMT2xtUW5xelFuZmJiWjJacWpvRkMxQV9oSzI1cm00elVZd1VsZEhnMDVpLWdDLUJZZDhjX200MWJ1SnpHVlZhbUd6MUJPN0FnU245M3BjVVRDMVVEVEREVzlfZ1JjRFVydEFiWlZ2RUpQdThMZUlLRUlKZEZVNm1ZcFJ2RTJ4OWFwOFRwQ2QxcXhNU2Q3WG51TGd4aF9uZkE5UnJ1cDdQT0k2MHNLSzh5bURnb2ZvWmlBRUV6SXVTS1RWOW1RMWxhTXMyTVhPd3FjNlZ3dWlvbF9IU3FzeGttTjkxOHJNY3haWUc1QnhXX3lCeV9R?oc=5"
       ],
-      "contexto": "CPR pública soma R$ 11,4 bi na B3 e fica fora do IR de 5% que atinge LCA e CRA As emissões de CPR pública na B3 chegaram a R$ 11,4 bilhões em 2026, alta de 90%. O título ficou fora do IR de 5% que o Congresso aprovou para LCA, LCI, CRI e CRA novas."
+      "contexto": "Menos investidores, mais apostas: IA pode mascarar despreparo para riscos em operações sofisticadas na B3, Foto: Julio Bittencourt/Valor Nem mesmo os juros elevados e a maior atratividade da renda fixa foram suficientes para conter o avanço de operações mais arriscadas entre investidores pessoa física. Na tentativa de compensar perdas e obter ganhos..."
     },
     {
       "brandId": "mycapital",
@@ -505,25 +484,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Bolsa brasileira ganha mais investidores e vê volume de negociações disparar em um ano",
-        "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/bolsa-brasileira-ganha-mais-investidores-e-ve-volume-de-negociacoes-disparar-em-um-ano/",
-        "source": "Estadão",
-        "date": "2026-12-11",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYkU2R09nanVnWHhCOF9sMkhzLThCbWJOSWd6aFY4NVZJQ2I1U29UUUlnbGVZZDZVSnRwUU11MTZZdkd4ZmpZcnZwNV9DNVJWeHBPWUloZVVKbHRTWjFRRHBhTllnR1NHM3FvNWQtenItNVdRaGg3dDZCSFFTd3JwSXgwWC1jd3dkX1hfcFpqdzBhbVFScG9vY0U4UGZrb2YxcjFGeTBOcHg3MzZkOUVMeG40RGY5d01CTDdmMDdtZl8zeXZsRklrc1hjUVdiRWp1TnZ0a3ZvdlRkNGVZVkHSAeMBQVVfeXFMT2VuVjJ4Q3k0ZUdNNFJOT1pPZk1vTVRaUmEzWlVmU2U0eXBLSFd2VnljVjVncmlFVGZ4XzB0Xy1mMVI4Q3BBaURtT0t4UUlURk9aSnMwQkRnclI3OTA1ZjNuMnN3MUgyYXpwSmFtdVZHSVJobnhSRy1KTDdiT0xnOUtrbHhPcG1kZ2pmVlhtQjc3Z2U3bGFnSTdrb0JCUXVMaTV3R29wTW1TOW50enZaVklNcG9sWWtlVkxaNV9kSTEwWlY5djdKRDJfcHU4VDZmeklxazNlRzJ2QTVzUzk4NExXSm8?oc=5"
-      ],
-      "contexto": "Gerando resumo A B3 registrou volume financeiro médio diário de R$ 43,471 bilhões em novembro de 2026 no mercado de ações, alta de 48,5% na comparação com igual mês de 2025. Em relação a outubro de 2026, houve recuo de 28,8%, de acordo com os dados operacionais divulgados pela companhia nesta quinta-feira (10)."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "ETFs de renda fixa da B3 saltam 126% em 2026 e atingem R$ 76,34 bilhões",
         "url": "https://bpmoney.com.br/mercado/renda-fixa/etfs-renda-fixa-dobram-b3-76-bilhoes-2026/",
         "source": "BPMoney",
@@ -536,6 +496,25 @@
         "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFllNkRuYzR2ckRwX1M4eVZ6TFROUUk1S2dTRnN3TGpVWE1HY2I3c1JZd09BdWVOSU1oZV8xVE80TTUydkw3bXFELWlkR2R1a1VkQmJBdWlpSUxTc1BDSElLdVlkYlBfZVFIV0VqbFllaTJjM1VGbGViTTBCdGpTRVdLOHZTelFJanVqdg?oc=5"
       ],
       "contexto": "Resumo - ETFs de renda fixa somaram R$ 76,34 bilhões sob gestão na B3 em novembro - Valor é 126% maior que os R$ 33,71 bilhões registrados em janeiro de 2026 - Oferta cresceu de 43 para 84 ETFs de renda fixa no período - Volume médio diário negociado subiu para R$ 584,45 milhões, alta de 76,6% - Cerca de 80% do avanço do patrimônio veio de fundos e..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Dez FIIs concentram 45% das negociações do mercado; TRXF11 lidera",
+        "url": "https://www.infomoney.com.br/onde-investir/fiis-mais-negociados-novembro-trxf11/",
+        "source": "InfoMoney",
+        "date": "2026-12-16",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV1Z6OFYyM04tcS1fa0JILVRibS0tSmF0aDBEeHh2OTZhNFhpZkdOWVNqaHMyNHJ0TEtUOWxXNE4wNjIxelgtZDdLWEJwaUk3Wk16NnNGWFZYSHRsVnFoUUI1bFhsQ080UDFoMi0yZzBOZ2tqT292RE9QT19PVUJrSW5QY3oyd1HSAYwBQVVfeXFMTTluMDZ2S01zak95dlFULXF4UVp1dFlleFZNdmRHWkFXbHhTMWdKcUthbWhPN2trT2lwOVJVVHpPWVllXzY4OHR4Y05VQVpmWVU0VHUyRnN3VjNxWGRyejNjT0I4czNJZFhnX0FTWE1CVm96TnlxcU1qRnlEX2JIVHhGSnNpdHBHNERoNlg?oc=5"
+      ],
+      "contexto": "Os dez fundos imobiliários mais negociados da B3 concentraram 45,3% de todo o volume de FIIs em novembro, segundo o boletim mensal da Bolsa brasileira. O giro total do mercado ficou praticamente estável em relação a outubro, de R$ 579 milhões para R$ 558 milhões por dia, mas a liquidez se concentrou ainda mais nos nomes de maior giro."
     }
   ],
   "avisos": [
