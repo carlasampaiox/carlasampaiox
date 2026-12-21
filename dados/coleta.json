@@ -1,28 +1,7 @@
 {
-  "geradoEm": "2026-12-20T15:12:51+00:00",
+  "geradoEm": "2026-12-21T18:52:19+00:00",
   "fonte": "coletor (GitHub Actions)",
   "itens": [
-    {
-      "brandId": "mycapital",
-      "colecao": "compnews",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "kind": "noticia",
-        "competitorId": "c2",
-        "competitorName": "Gorila",
-        "title": "Saiba quem era Gorila Albino, fisiculturista cadeirante que morreu aos 28 anos em SP",
-        "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/17/saiba-quem-e-gorila-albino-fisiculturista-cadeirante-que-morreu-aos-de-28-anos-em-sp.ghtml",
-        "source": "G1",
-        "date": "2026-12-17",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV0FvaDdHemtDSDR2QTMwbWd1am56TS14aHpQRk00dV81ekZmSmFsSXdWM0VLbms2N2M3elgybG1UelhPRGxLNTVzVGppTUFYU2h6TTJNOVVnWUpTdUVqM2U4ZVpaY2duMjZxSU5lWmZLTVFQSk1WSGZxRG40ZXRiak5qR0FUQ3R5NWZGVUdBT01DUm9SREl1a2lleHdFbzhyZ3NXSEpzdzd4cFlZU3VPQVNUTDl2ck9aYzA0SF9CQnl0eHl2UXZVS2R2RVlmNlAzc2diT1RDOU5mcUXSAeoBQVVfeXFMTmZVRlFUaUZWb1dGMzRSRDdyUHRVSDh5VE1tQWxxYXJKT1Q1Z01oNjlVSnZ2N3R3Z3E2cWZTakhCNzl6OXdKMFQwakF1RzZmVVRjbHlBeXB0TVNEcTdBZ0x1N0xNR1BxTjVPV2NoNmwwNkJWaG5KUkt2cWhxUEYxSFJaNVcySXBUV0pFQnI4ZDYzTE1NV05wQzVESUoyLXYwS0pTWjAzTUlUS3VIa2JPTTlQYmlEUjk1azdMdWlnNktNWEtxWGNTeS1GOXBsLVctVEV5VkFyU2djN1JvR3plSFBpZV9hUUV4S0ZB?oc=5"
-      ],
-      "contexto": "Adicione o g1 aos Favoritos do Google Adicionar O fisiculturista Josué Fabiano, conhecido como Gorila Albino, morreu nesta quarta-feira (16), em São Paulo, aos 28 anos. Ele sofreu um Acidente Vascular Cerebral (AVC) e estava internado em coma induzido desde o início do mês, segundo comunicado divulgado pela família nas redes sociais."
-    },
     {
       "brandId": "mycapital",
       "colecao": "compnews",
@@ -64,6 +43,26 @@
         "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb0pXOFg4Rl9VUjZEQ2F0aE1Ra2w1cnBLTWthUFFrUTZ2NEw2TTFENC1vVnBYMjMtcWNXZS1ld0loV1BPVVlreXpyRUd0bWRuTzA3S1BHRmRjRnJKZkpFQ2J2TWlDSVFuU255YUtHYTFqZzJlajU5bTFoQjVOMks1QmVQOEk2bzl4WjZQdE5kUW1Vc3cyeEFwX20tRG9EUkZQdDNOcE1oTnlvNlpPTFE?oc=5"
       ],
       "contexto": "Fisiculturista Gorila Albino morre aos 28 anos após AVC Informação foi confirmada pela família nas redes sociais; o atleta sofreu um AVC no começo de dezembro e estava em coma desde então O fisiculturista Josué Fabiano, conhecido como Gorila Albino, morreu nesta quarta-feira (16), aos 28 anos. O atleta sofreu um AVC (Acidente Vascular Cerebral) no último..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "compnews",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "kind": "noticia",
+        "competitorId": "c2",
+        "competitorName": "Gorila",
+        "title": "Quem era Gorila Albino, fisiculturista brasileiro que morreu aos 28 anos",
+        "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/quem-era-gorila-albino-fisiculturista-brasileiro-que-morreu-aos-28-anos.ghtm",
+        "source": "UOL Notícias",
+        "date": "2026-12-17",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV051RHZNdTlBWjZES3Y0QmVtUEZ3bHBCTXZTVlBGT0lkaUFwQzROWXlYNU5uTjhSUDcxSzRvbGxsLW90Z25mM3Z3UlVqUFdXSkEtWG9rdTY5a3lybzAtOC1WSnJCRE9xQWhGdHpHV1RVcGJDQWVGVkd0UnFGam14YjdycllEcmFfczZGQksxSl8zdUZxdEhab2hRZF92T2g1RTZRRHg3OWkwTDg3YS10ai0ycFdIWTFuaVRZQUpnd0YtODRwbzR1emNGNlA1Z1FKMnZCakFWeVhQZw?oc=5"
+      ]
     },
     {
       "brandId": "mycapital",
@@ -127,6 +126,25 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
+        "title": "LCI e LCA perdem a isenção do Imposto de Renda em 2027, mas a data da aplicação decide quem continua sem pagar nada",
+        "url": "https://www.otempo.com.br/economia/2026/12/20/lci-e-lca-perdem-a-isencao-do-imposto-de-renda-em-2027-mas-a-data-da-aplicacao-decide",
+        "source": "O Tempo",
+        "date": "2026-12-20",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTXZWQng2S2FSclB5V0FKNFEtSm4yck1YV29IWTRuajlVOHVXbTJ6VjNBUUdQeFNkNFcyeExVZURLVjVzd1BMbk1wNnBFMG40Ujc3eTdUWk1BMmY3R09mTTV1cC1GdjR1Q3BUdFNReHhid3gwOGNldFlyTjl6Tkhnc180X0o2NXF1cXh4OGdWZE1ONThsWHNXMjM2N3MzeklZQ1lvc2o2YVh6YmlXUHVsMzA2dzNlN1I2TVdnOGx6bFBCZ3FsdThPYXI4bw?oc=5"
+      ],
+      "contexto": "As Letras de Crédito Imobiliário (LCI) e do Agronegócio (LCA), queridinhas de quem foge do Imposto de Renda na renda fixa, passam a ter imposto retido na fonte a partir de 1º de janeiro de 2027. A cobrança está na Lei nº 15.588, de terça-feira (15/12), publicada no Diário Oficial da União de quarta (16/12), a mesma que taxa as big techs e aumenta a..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
         "title": "Fim da isenção de LCI e LCA: entenda o imposto de 5% em 2027",
         "url": "https://cadernomercado.com.br/noticias/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos/",
         "source": "cadernomercado.com.br",
@@ -158,25 +176,6 @@
         "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ1J3UFlhY1dvVDl2dFh6NGVHTkpBQkdhaW5rQU5zZW01aDJoOXdPOU90LUxwNlgzTkREdlh4UnV6LVlrNGFTbnFteG9kcHo5LUx0azByalpiTUl1bV9iX2dNUE1RbUs3SHMyZ1JUdlBHcEZyM2llQVpSVnJGakM1REVkYlE2X0VuX0JxMlVNY3lZdFp2a2pOZ3ViQXdYZDExMWFOMTJUbXdnYm9zR0Y3b2F5V2dtXzlHaWpFSDlhVlIxVTNSZXJoS2Vn0gHPAUFVX3lxTE5PYmtZTWU3dUF6T011eVZMRmNfV2l4NWxvemJ2OVdubkZJcmtTbUJwQjZnZndSNnEwYjNUZDNyQzFzdE15UThObTZIVkV2VjBpQmxCNjBxNGpqVk9LcWZ6OXg2ZFNYNVpKdWpIYjYwc0ZELXMxeXhBLXhRUkJSOU1VQmN3R2xsTEI3T01EOC1fYnNKalpFUFljQngzZlBXejRYQUF2SXVZWHlBdkxyNGVxRHB6bXMtWnlTUlBwNjBfRWJNLTM1ZHlYVnU0NHlkbw?oc=5"
       ],
       "contexto": "Os ETFs de renda fixa viraram febre na B3. Entre janeiro e novembro, o dinheiro aplicado nesses fundos saltou de R$ 33,7 bilhões para R$ 76,3 bilhões, alta de 126% em um ano, segundo dados da Bolsa."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Corrida por LCI e LCA isentas antes do IR de 5% pode sair cara; veja quando compensa",
-        "url": "https://www.infomoney.com.br/onde-investir/vale-correr-atras-de-lci-e-lca-antes-do-ir-de-5-saiba-quando-a-pressa-compensa/",
-        "source": "InfoMoney",
-        "date": "2026-12-17",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMFVUSFRoZkxCczhDbmYtSUZzVVlnTm9Xc1hlSUpUUE8tZFFKek9DakRuVGtzUV9qMXhrbVoyc1dndWRuWE1iVTNtVHU4QXNRUUZ1SkVPc2JtTUp0OGx2dXNGYzRWdWpqaXVyM1IwWGxkZ3F4MlVYZ2ZmX0tERW9TdGxLeFJfcmk0dnZreFNJS1VFZ2lBWWRicU9sLWRfTzM1WmRlMkcwU3RxNVdKTGd1S3FZa2xreXoySmtpcEE4VdIBxAFBVV95cUxOa0JoV1RnWUtMbnlqSENsR3ZwRERYMUZ3Rk1QNjUzUHFYWW1zbjd2Y1czcFJDQ0NWUHBhYks3YTkxdVg3Z20wWVJlZ195UnJxRDBHc2VNZDBVSk92aExsT0lNdWJ4RTNQazZ0cGZqeEVnU19aa1E3MXhVbDVVN1lqX2wzVl96SjdXb05BWW5jTmFxdFZDUnRMeVA1ZmN5QlVHd3JXcFBITi1nWmd6eHZSOEdZbi1ILVFUNWliUFBfeTF2VVdY?oc=5"
-      ],
-      "contexto": "O investidor brasileiro tem até o fim deste mês para garantir LCIs, LCAs, CRIs, CRAs e LIGs livres de Imposto de Renda. Na sexta-feira (11), a Câmara concluiu a votação do PL 6.155/2026, que cobra 5% de IR na fonte sobre o rendimento dos títulos emitidos a partir de janeiro de 2027."
     },
     {
       "brandId": "mycapital",
@@ -232,7 +231,7 @@
       "aliases": [
         "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNGhaTHJjalNkRmtUc2lUdFBoR2U5dDgzQmFKZ1JpdTFOVjNBeDU3Sk1lTDM1Y2xQWlFNS204dEVvcEljYW9ZSFVXQ1NnaURmSHF4QVBhVjVHTW5QOXU0R2p1eFhtOVdOemJVOGxGbVBMYVRjX1R4SXBaUU9Ya2NSLUY5WXVjdV9Bc1BrNldZcWdocWx1NlpBWk95WXhPTDFRTldIbTlTanFiZXBBUXJQRF9Pa01oMHdXREIzeXFKZTdvZVcxVFd4QU9laFBFTW50MDJtWE8yRGN5c0xxdUJXYUpVTlRxNTFsUnJGY0ZjSUoxU1VXNDBpTw?oc=5"
       ],
-      "contexto": "Siga o Times Brasil - Licenciado Exclusivo CNBC no Receita Federal arrecada R$ 7,397 bilhões com tributação de lucros e dividendos entre janeiro e novembro de 2026 Publicado 18/12/2026 • 16:42 | Atualizado há 2 dias KEY POINTS Marcelo Camargo/Agência Brasil A arrecadação federal com a tributação de lucros e dividendos somou R$ 7,397 bilhões entre janeiro e..."
+      "contexto": "Siga o Times Brasil - Licenciado Exclusivo CNBC no Receita Federal arrecada R$ 7,397 bilhões com tributação de lucros e dividendos entre janeiro e novembro de 2026 Publicado 18/12/2026 • 16:42 | Atualizado há 3 dias KEY POINTS Marcelo Camargo/Agência Brasil A arrecadação federal com a tributação de lucros e dividendos somou R$ 7,397 bilhões entre janeiro e..."
     },
     {
       "brandId": "mycapital",
@@ -259,25 +258,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Investimento no exterior: prejuízo pode fazer contribuinte pagar menos IR",
-        "url": "https://sbtnews.sbt.com.br/noticia/economia/investimento-no-exterior-prejuizo-pode-fazer-contribuinte-pagar-menos-ir",
-        "source": "SBT News",
-        "date": "2026-12-14",
-        "tag": "Dividendos",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN1Exb2swMGVnWFBLWjJhcm5yQm9HUmtqb0cyQjZhSnA5QWxzSEhfd3E5THMySVo5ZExUVms0YnFnRjZuS3VHYXBNeW4yR2lQaTZudHI4b3NPak9jOFZ0cWJFZFN5X0NrMngyTUZzWVo3S1VJR1FnT0hlSUFQM0dlQW5WTnNycEgzWVppdGcyWDg3Zi0xZG5mZGJuMU1OcDYzWVk3ZmJfMGtuVGM1MnJWZWJRSERLTlU?oc=5"
-      ],
-      "contexto": "Investimento no exterior: prejuízo pode fazer contribuinte pagar menos IR Investidores podem usar perdas com ações, ETFs e outros ativos internacionais para reduzir o imposto sobre ganhos e dividendos recebidos fora do Brasil Declaração do Imposto de Renda na Receita Federal | Divulgação Quem investe no exterior e teve prejuízo com ações, fundos ou outros..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "Só 11 mil empresas pagam imposto sobre dividendos, e arrecadação frustra governo",
         "url": "https://oglobo.globo.com/economia/noticia/2026/12/20/so-11-mil-empresas-pagam-imposto-sobre-dividendos-e-arrecadacao-frustra-governo.ghtml",
         "source": "O GLOBO",
@@ -290,6 +270,25 @@
         "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeW1mQTJ5QkVRN2ZJQXNNREtsTTVYdXhCNG1UUUJXWmctdFFnSl9TQVYxbll4WUZhSVZ2aFdJWXdsM3VFUDVOY25EUG9DNnl2aDVSRWFheVV1Zi1nM3NMd2dEa1BKZkg3cEFDb3V3MzYySjR1T3ZvQjQ2TG41dFhES3NBa1FIV1BxdWJNdU13bjVFMjN3SU0xb0FMRHZTUHBuMW9pVE5CUkQ1Q3Rqc0kxdFZJYmVTS05uaXZoUnh1YS1ZVlNEWmtMeVlsOW5GUTNoWV9HRdIB4wFBVV95cUxNczhEMElyNDF2a013WFBMa1AwV2Ztc3cwaVZfdEdFcFJxV0FhSEhnbmxvWEl6Yk5ZdGs3TUNUTzlyZElQWGpDM2swY3MxUDlDM1lKVUhwSmg3WHFYTGM2QTVsc2xuTWY5TXVjdE5Kdl9leEhnaTF0T0xkTkYxRGxwWndNUFdWYVNCcld3ZDQxbXJubVJ2bXowUHI0SEV4YmpzTC13MVR5LUNNcUxjeGVrdGRYTUo3LUFNdWJUdHlYdGRCamJnUVU0eGQ1Z3BLUlVoZUJOZHpUT0tYbG9oNnBGUnhQUQ?oc=5"
       ],
       "contexto": "Só 11 mil empresas pagam imposto sobre dividendos, e arrecadação frustra governo Receita com o tributo, criado para compensar isenção de IR, está vindo abaixo das projeções. Especialista estima que vai cair ainda mais Atualizado Dados sobre a tributação de dividendos que entrou em vigor neste ano mostram que ainda são muito poucas as empresas que retêm esse..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Isenção do IR até R$ 5 mil: quem paga a conta de R$ 27 bi?",
+        "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/20/isencao-ir-5-mil-quem-paga-conta-27-bi",
+        "source": "TV Sim Brasil",
+        "date": "2026-12-20",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQnZZeURObzAxSUJiem5JLVMxSG5ObVNZUW9TckZkcmhWWjY2eEtyX3lkc2V0blBMbmpubnNWVjlJLVlOckQ4MGFkaUY3dVZ1SlRENkVOMk5nZUVaUWJiRkxjMDN4WDJHeGUyaXp3VkRjNE01NVg3ZlV1Z2RST01LZUw5UE1pQlQ2cERlei0tckxoYkhncXlIRndLSmxrSnM4NEE?oc=5"
+      ],
+      "contexto": "Desde janeiro, mais de 15 milhões de brasileiros foram beneficiados pela isenção do Imposto de Renda para quem ganha até R$ 5 mil por mês. A declaração de 2027, sobre o ano-base 2026, será a primeira a refletir a mudança no bolso do contribuinte."
     },
     {
       "brandId": "mycapital",
@@ -316,18 +315,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "IR até R$ 5 mil: veja quem ainda terá de pagar imposto na declaração de 2027",
-        "url": "https://jmonline.com.br/geral/ir-ate-r-5-mil-veja-quem-ainda-tera-de-pagar-imposto-na-declarac-o-de-2027-1.694286",
-        "source": "JM Online",
-        "date": "2026-12-16",
+        "title": "Receita Federal libera consulta à restituição do Imposto de Renda nesta terça; veja quem recebe - aRede",
+        "url": "https://arede.info/cotidiano/700621/receita-federal-libera-consulta-a-restituicao-do-imposto-de-renda-nesta-terca-veja-quem-recebe",
+        "source": "aRede",
+        "date": "2026-12-21",
         "tag": "Declaração",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdmRTZzRvdzRKNUI4UXFTWm1EYnc0N05USmV5NXQtenZWZURIeDc3bjZSU0Z2QTVudjk3Y0dFemx5Wl9JWGU4a1g5SHctZzJxdmNrNjR0aDQ4cm5GSDZTV2ZFNWE1Uy1LV3BOVU9nNXdpSndRcEUwLUIyNk9SdzBMYjFFWXNhYjBkY2NVZExlX19sX0lRMWRaclZ2UVN3ZjktTWVXckZzRU1KcldyOEN3dVB3RdIBuwFBVV95cUxOM0djeTN2OWhkZkFMdkNQTE04eHNWSTJMOUZwOWI4VlA2THVxYWhwcElIOVMxcjFyM2c2ZkZBWVlSQmpxLWdjaENBZDc0Q2J2VFlWVTlwRWl3d244MFhWakxPS1dGMi13SWpldnRRZ1VlM0E1MmUxeG1FU3A3aDh4SHRLNkY1RXRCajBaTy1pakwzdmRtZF9zZVJFcW1pa3lxSHptRkc1N21kVmdRZTdnOFNtWVR6TWlPVGlZ?oc=5"
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOXNyeUdKT2NlRFFaSjRBbE01bnp0anRlaC1rRVNRWkpxOVh5MGZFLUdxUWZRZF9TSlJHd3J2NWV0blZ3cmtWLTQxRFpyeURzNmJvRDBVM3VlSHluRDducGlLN2pmZ1hpakNtNFc0QTBMV21mY0xpdFpvbThnVVAwNWs1SmdtUTJYNUphcHZxWVlZTS1oZkh2UTdWbDYwaFA4a0RBR1RLYU5DZGtDZ3U5QXd4bUM1TWNvRDBSVy1vSk5uWGZUN0Q1LTNn0gHSAUFVX3lxTE5XQms0OVllY1VUOFgtcjhTZE0zenlla0FFc29UMUx4Q0doYzg1SXlOQkI1ZmVNemhMLWl4Umh5bWUyQmg0NXJoUzZYS2dYcFcwOThhQUc5MFE1b0dzQUdfcXR3dWJyd1JEX3VpTGhkcXE2WHVkVEo3SGwzTWpUeG5xdTNQWHNXZk9MR2xBTlZKci13blUwRDRMczU2eVBORmtCUWhlVzBKR0dva2lVWDJUdmNBMnJDR2h5N1NUaFluM3RBbk44QmdVR1NDVnN3MWRFUQ?oc=5"
       ],
-      "contexto": "A isenção do Imposto de Renda para quem recebe até R$ 5 mil por mês já está em vigor desde janeiro de 2026. No entanto, nem todos os trabalhadores que recebem até esse valor estarão livres da cobrança na declaração anual de 2027."
+      "contexto": "Receita Federal libera consulta à restituição do Imposto de Renda nesta terça; veja quem recebe Mais de 141 mil contribuintes serão contemplados no lote residual de dezembro, que soma R$ 498,5 milhões; pagamentos serão realizados antes do Ano-Novo Publicado: Siga aRede no Google A Receita Federal libera, a partir das 9h desta terça-feira (22), a consulta ao..."
     },
     {
       "brandId": "mycapital",
@@ -391,18 +390,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Como declarar imposto de renda sem cair na malha fina: dos documentos à entrega",
-        "url": "https://www.ocafezinho.com/2026-12-17/como-declarar-imposto-de-renda-sem-cair-na-malha-fina/",
-        "source": "O Cafezinho",
-        "date": "2026-12-17",
+        "title": "PGBL: você tem até o dia 30 de dezembro para reduzir seu imposto de renda ou aumentar sua restituição em 2027",
+        "url": "https://www.seudinheiro.com/2026/financas-pessoais/pgbl-voce-tem-ate-o-dia-30-de-dezembro-para-reduzir-seu-imposto-de-renda-ou-aumentar-sua-restituicao-em-2027-mlim/",
+        "source": "Seu Dinheiro",
+        "date": "2026-12-21",
         "tag": "Declaração",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWJkNlNyazJUM0NlWXJ3OGNuS21iajFZdG5sWmRSVXZhdEpUbzZua28tRWpqT0JralYtc0xkRjFjSFQ5dDU2cXlhcG5sdEU5ZmRkU25VVFpwQXZtRUlQd0xiRjlkSVdnZnV2Rko2MFpRbDQ0cUlaNWFiNkJwaWhGY0FYWFd4eV9pajRySmcxRnF2OFVZc0dn0gGcAUFVX3lxTFBHZnUzbDBkREdSRlNUUW1TSkhBTzJ6Tkw5anN0RjRXSU5LTVJrSnZFRW5PTTZGNkpjQ2ZBRTgyb0oxcXZJaVV2emFLNHA5RHNkTW1fMW92aUd5dklFdGNiczBkS2ZFYlBuUjZXU001eDhvc2RnOWF3VjMwdkJLczNlc2lVUGpVaGVHZ1V3UWx6TU9kVE9XTGRFaTRZaw?oc=5"
+        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQUF2amkycDQ3bl9FQ213REpHamx1am1yUnRvenI5QkFFaEo2c0ltb2NpUzBRVTJkcE5UMDBWOV9mN3JKdVM3R0FBVDN1VldCRlRKMVZmU3pvRHF2VnhXdkNPYlBOT0EzaXpwOHNyeFJTdmVhVGR6dEdDemhsQ3B0T09kNGh5SzBDYlhSenFGN1BZYmVSQk1uSVZLc0pmY2dZQUphb1o1TmZ0OFpKcy1ZellmM3FiY04xbDB1YTdhbkR4ZjE4N2Zob05pV3h0eWZhRU91RjdoeTMzY3dUQzBBYTIxV2hRZjdTM0FPOVpYeV9YMUhYM2RmdA?oc=5"
       ],
-      "contexto": "Em outubro de 2026, a Receita Federal enviou cartas a 498.487 pessoas cujas declarações ficaram retidas na malha fina. Segundo a própria Receita, muitos desses problemas vêm de erros de preenchimento, como um valor digitado errado."
+      "contexto": "PGBL: você tem até o dia 30 de dezembro para reduzir seu imposto de renda ou aumentar sua restituição em 2027 Com a isenção do IR para quem ganha até R$ 5 mil, os contribuintes precisam fazer mais cálculos para entender se conseguem aproveitar o benefício fiscal fundo O fim do ano é a última oportunidade para quem pretende usar a previdência privada para..."
     },
     {
       "brandId": "mycapital",
@@ -448,17 +447,55 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Itaú, Totvs, Bradesco, Positivo e Vivo lideram os investimentos em IA na B3 em 2026. A Bolsa recompensou essa aposta?",
-        "url": "https://conteudos.xpi.com.br/analise-tecnica/relatorios/itau-totvs-bradesco-positivo-e-vivo-lideram-os-investimentos-em-ia-na-b3-em-2026-a-bolsa-recompensou-essa-aposta/",
-        "source": "XP Investimentos",
-        "date": "2026-12-16",
+        "title": "Número de investidores em ETFs na B3 ultrapassa 1 milhão e patrimônio chega a R$ 159 bilhões",
+        "url": "https://melhorinvestimento.net/noticias/etfs-b3-1-milhao-investidores-fundos-indice",
+        "source": "melhorinvestimento.net",
+        "date": "2026-12-15",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSVhKVG13SzVzVFpHVXQ1bFdGczA3QzdtQmNZa2RBejRIVmp0bmxFTnlyd004MWd5MFRGUnItMXNac0xiN2ExVnczZXN0Q1BHU25rM1oxbXRFUUhVeGxZY09WWE1Xell1bzVZdzJYd1VmeU1rWXZWTk9aQ0JtdUJ0Zk1ReEVxUG9PQXU4Q2pIMFFkTWtSWE9URGJvdzlwcW5NSEdmQm1WWmZOdDZpOHNyUFJidEpENkpNcVhSU3UtWHJwM0ZKNDdzUXNqM2ZzZVNmTWZqZWJnQmM2c0FYVGxtSkxOWHZ3UGVxbVZPX3RVX0Y5cmFST0NvLXlyTmoyUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVHlsY0NkYkwzeF9FNzc5M0FvN2RqYkhrZ0ZvQ2c1Vk5KTVBldzVMLXZPOFNqZkFBZGx2X19IZFcxeV9venlKbUpvM0E0TW5HVVc2SV85UkEzMEJUZWIyMEN2QV9nbUZqb2NvdGlHR2RDVFhCdVFJVHBFenNSMHdZZFluYjRzVGhFWDRv?oc=5"
+      ],
+      "contexto": "Número de investidores em ETFs na B3 ultrapassa 1 milhão e patrimônio chega a R$ 159 bilhões O segmento registrou crescimento de 38% no número de cotistas em relação ao fim de 2025. IVVB11, GOLD11 e BOVA11 lideram a preferência dos investidores."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Prejuízo em FIIs pode abater IR de ganhos futuros",
+        "url": "https://www.spacemoney.com.br/investimentos/fundos-imobiliarios/compensacao-prejuizo-fii-imposto-renda/",
+        "source": "SpaceMoney",
+        "date": "2026-12-15",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTVNkVjJNWnh2c0dRTDZLYU9DWVlKUWd3RTQwQnhDTjRfeUJjbldZT1h6SVlYeWlHMi1adjdPYlNyOUo2WmRaWmhWWDN1c3NWT3A4MlJ4OEtpbGFSSnMzaHB5X2RGb2NrQi0tejZydW1wcUU1TDY2QWxBc1ZZdmMySDhuQzE5eExPQ0FOcVN6LWNQNUxvTDRUeElOWDNVVXFLVVJ0MGF3?oc=5"
       ]
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Estrangeiros retiram R$ 1,4 bilhão em ações da B3 em 17 de dezembro",
+        "url": "https://valor.globo.com/financas/noticia/2026/12/21/estrangeiros-retiram-r-14-bilhao-em-acoes-da-b3-em-17-de-dezembro.ghtml",
+        "source": "Valor Econômico",
+        "date": "2026-12-21",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTTkzR1ZmMlUyeHZxSHNNWVFXWnF5MDNzR1I3ZllzQWVUNXl4QmtzbkhIQi16WUEwSjlPN1lFVnpXQTI5UEVBOGxJdFl6eW96bFNxSGFIYThhaWNIcmtBcHd3S1JZVTlqNWJuRm41SkZ5MVJ3TDhRbXlrRHpoZzFNU1RyeDRRQlczOWtrN1JNalk4RElMVW4zZFJXTEt3NnF6eG5DMnlTZGt1WVY2YmZsSEtSekNsOTdxeDZKejdFSUHSAc8BQVVfeXFMTWMxazllNk9xbzl4U3N1QVNPQ1FGQ1ZVN0NaWWNnLTBkelAwSmNDclhzS1BVM3BlUVN0MnNlWEdfWXM3NGlMbWdPTGlLTlBHal9YWmJBUExXRmpZX1NjWWwzSGpDRXl1bTJHS3R3U1IzelR0X2gxa3NNSDRlY3ZSLVlpLU9WdFIyYTNGaDduVUJOUWVhc25JZjVsR09BTmI4dUVOeHJXZWR0YXdkRmhKQzAtVTd3QWVoM3VmZk1xQ3FCc1Z6TzJ0bFVaWEluN04w?oc=5"
+      ],
+      "contexto": "Estrangeiros retiram R$ 1,4 bilhão em ações da B3 em 17 de dezembro Desde 30 de outubro, o saldo positivo dos investidores estrangeiros na bolsa brasileira encolheu 77,7%, de R$ 35,5 bilhões para R$ 7,9 bilhões Atualizado Os investidores estrangeiros retiraram R$ 1,4 bilhão do segmento secundário da B3 (ações já listadas) em 17 de dezembro, quando o..."
     },
     {
       "brandId": "mycapital",
@@ -478,43 +515,6 @@
         "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFllNkRuYzR2ckRwX1M4eVZ6TFROUUk1S2dTRnN3TGpVWE1HY2I3c1JZd09BdWVOSU1oZV8xVE80TTUydkw3bXFELWlkR2R1a1VkQmJBdWlpSUxTc1BDSElLdVlkYlBfZVFIV0VqbFllaTJjM1VGbGViTTBCdGpTRVdLOHZTelFJanVqdg?oc=5"
       ],
       "contexto": "Resumo - ETFs de renda fixa somaram R$ 76,34 bilhões sob gestão na B3 em novembro - Valor é 126% maior que os R$ 33,71 bilhões registrados em janeiro de 2026 - Oferta cresceu de 43 para 84 ETFs de renda fixa no período - Volume médio diário negociado subiu para R$ 584,45 milhões, alta de 76,6% - Cerca de 80% do avanço do patrimônio veio de fundos e..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Dez FIIs concentram 45% das negociações do mercado; TRXF11 lidera",
-        "url": "https://www.infomoney.com.br/onde-investir/fiis-mais-negociados-novembro-trxf11/",
-        "source": "InfoMoney",
-        "date": "2026-12-16",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV1Z6OFYyM04tcS1fa0JILVRibS0tSmF0aDBEeHh2OTZhNFhpZkdOWVNqaHMyNHJ0TEtUOWxXNE4wNjIxelgtZDdLWEJwaUk3Wk16NnNGWFZYSHRsVnFoUUI1bFhsQ080UDFoMi0yZzBOZ2tqT292RE9QT19PVUJrSW5QY3oyd1HSAYwBQVVfeXFMTTluMDZ2S01zak95dlFULXF4UVp1dFlleFZNdmRHWkFXbHhTMWdKcUthbWhPN2trT2lwOVJVVHpPWVllXzY4OHR4Y05VQVpmWVU0VHUyRnN3VjNxWGRyejNjT0I4czNJZFhnX0FTWE1CVm96TnlxcU1qRnlEX2JIVHhGSnNpdHBHNERoNlg?oc=5"
-      ],
-      "contexto": "Os dez fundos imobiliários mais negociados da B3 concentraram 45,3% de todo o volume de FIIs em novembro, segundo o boletim mensal da Bolsa brasileira. O giro total do mercado ficou praticamente estável em relação a outubro, de R$ 579 milhões para R$ 558 milhões por dia, mas a liquidez se concentrou ainda mais nos nomes de maior giro."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Tesouro Reserva: o que é, quanto rende e como investir no novo título atrelado à Selic",
-        "url": "https://investalk.bb.com.br/noticias/mercado/tesouro-reserva-o-que-e-quanto-rende-e-como-investir-no-novo-titulo-atrelado-a-selic",
-        "source": "InvesTalk",
-        "date": "2026-12-17",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWnJoYWhmSmVlSWFsMk5sRDdZcEpaQUFGZktXY2p1cndqNmhsUGozZFZvMVktX1E3cTVPdTNhTXQtelVnTTI3UlQxQWhoNzJxaW15TGdoT0wyR3lhcjFFb2k4YlFfencwaWZ5MXdMZjlJUGJ1LTJlTm8yLTg5eDRZSmRVaHoxYV9UUDY3M3hCOXBCa0dPQlltbkZSR0QzbVZlWEZCRkVWNGVvT2JXTktYR29GV3JYbzM1T0x0akpLcVBPcXU1SHBjMg?oc=5"
-      ]
     }
   ],
   "avisos": [
