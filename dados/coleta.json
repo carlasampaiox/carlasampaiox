@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-22T16:40:13+00:00",
+  "geradoEm": "2026-12-23T16:30:31+00:00",
   "fonte": "coletor (GitHub Actions)",
   "itens": [
     {
@@ -53,16 +53,17 @@
         "kind": "noticia",
         "competitorId": "c2",
         "competitorName": "Gorila",
-        "title": "Quem era Gorila Albino, fisiculturista brasileiro que morreu aos 28 anos",
-        "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/quem-era-gorila-albino-fisiculturista-brasileiro-que-morreu-aos-28-anos.ghtm",
-        "source": "UOL Notícias",
+        "title": "Gorila Albino construiu carreira internacional no fisiculturismo, conquistou pódios no Mr. Olympia e Arnold Classic, mas morreu aos 28 anos após sofrer um AVC em São Paulo",
+        "url": "https://www.gazetasp.com.br/esportes/gorila-albino-construiu-carreira-internacional-no-fisiculturismo-conquistou-podios-no-mr-olympia-e-arnold-classic-mas-morreu-aos-28-anos-apos-sofrer-um-avc-em-sao-paulo/",
+        "source": "Gazeta de São Paulo",
         "date": "2026-12-17",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV051RHZNdTlBWjZES3Y0QmVtUEZ3bHBCTXZTVlBGT0lkaUFwQzROWXlYNU5uTjhSUDcxSzRvbGxsLW90Z25mM3Z3UlVqUFdXSkEtWG9rdTY5a3lybzAtOC1WSnJCRE9xQWhGdHpHV1RVcGJDQWVGVkd0UnFGam14YjdycllEcmFfczZGQksxSl8zdUZxdEhab2hRZF92T2g1RTZRRHg3OWkwTDg3YS10ai0ycFdIWTFuaVRZQUpnd0YtODRwbzR1emNGNlA1Z1FKMnZCakFWeVhQZw?oc=5"
-      ]
+        "https://news.google.com/rss/articles/CBMirwJBVV95cUxNU0VjSTNPbGdIZDlZdDhPc0ppdTVnQzFPRVN2RGxWb3lGR19tRER1d1l1VjFobTRtcko3R3E0SGwteW82cGJncUlHRG50MXU0ZmpIZVl2MWhNWXhlV2JYNGxWbVBvVllSNnBKZVltQnhscV9xS1l0QmNQUm5SSjFEdFYtQ0dPQUlDSmRYU1R2LW5kSGgtVjBkZ01rWXUwbkVUX0N4ejdydllzMWQ4TExUR2ZENEpwbmhXSjR1NWhwb0ZMbHdqWkJCTmdfVHFpdkhCeVo1Mzc0YlhNTjNlZDJpR0ZpbGhmczZrd3FOanFZTzJSMzQ5SkhPRHl4Q2gydEpyazZSTTlYY0NvX2h2cHNYSFJhVVROcGlLdWM5TmpWVG1jR3d2clh4WFlvMVJUS2M?oc=5"
+      ],
+      "contexto": "O fisiculturista Gorila Albino morreu na quarta-feira (16), aos 28 anos, em São Paulo, após sofrer um Acidente Vascular Cerebral (AVC). O atleta estava internado em coma induzido, e a morte foi comunicada pela família nas redes sociais."
     },
     {
       "brandId": "mycapital",
@@ -73,15 +74,15 @@
         "kind": "noticia",
         "competitorId": "c2",
         "competitorName": "Gorila",
-        "title": "Fisiculturista Gorila Albino morre aos 28 anos em SP; saiba detalhes reproducao Instagram",
-        "url": "https://agoralitoral.com.br/2026/12/17/fisiculturista-gorila-albino-morre-aos-28-anos-em-sp-saiba-detalhes-reproducao-instagram/",
-        "source": "Agora Litoral",
+        "title": "Quem era Gorila Albino, fisiculturista brasileiro que morreu aos 28 anos",
+        "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/quem-era-gorila-albino-fisiculturista-brasileiro-que-morreu-aos-28-anos.ghtm",
+        "source": "UOL Notícias",
         "date": "2026-12-17",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQUVGVHZ4V1lzV2d6VkpIUVpFanlnWTEtWWp3cUlCU3VVUTU3YkxUYWs1b3poLWo1bHdDYWFqdHdqc3RwbVRvbHNfYlRBOVRXOTNOcExNdnIzR2o1ci1XSmduTjRIdkk2UzRxWDdCTlVBRnl4cVM3LU94OXhLQkpSU2VGVUxDNjR0bmJzb01OVXYzTEplTnkzZ0ozYWpvRkFFeU5FRTcxWWNMVjZfZWxWS0ZPVmlha0pJUTB3ZWhaaTItenVUR25N?oc=5"
+        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV051RHZNdTlBWjZES3Y0QmVtUEZ3bHBCTXZTVlBGT0lkaUFwQzROWXlYNU5uTjhSUDcxSzRvbGxsLW90Z25mM3Z3UlVqUFdXSkEtWG9rdTY5a3lybzAtOC1WSnJCRE9xQWhGdHpHV1RVcGJDQWVGVkd0UnFGam14YjdycllEcmFfczZGQksxSl8zdUZxdEhab2hRZF92T2g1RTZRRHg3OWkwTDg3YS10ai0ycFdIWTFuaVRZQUpnd0YtODRwbzR1emNGNlA1Z1FKMnZCakFWeVhQZw?oc=5"
       ]
     },
     {
@@ -102,24 +103,6 @@
         "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1cEk3M1JYTmxmVVJocFZhS09pZkQxMDVrN1R0eVhzOHNWejVnekx6aWNzdHNtVlRCdUpvaHRRUXJFUnlubFV1NWI1LU55aVB2dWtHTjJWaHQ3SFM3RTV5bDhhMllPaEplcHZMeWF2T3o0NGJFY3c?oc=5"
       ],
       "contexto": "Como declarar ações no Imposto de Renda e evitar risco de malha fina Investidor precisa separar posição em custódia, rendimentos recebidos e resultados das operações. A organização mensal de notas de corretagem, informes e DARFs é o principal instrumento para declarar corretamente Declarar investimentos em ações no Imposto de Renda exige mais do que..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Imposto sobre CRIs nos FIIs: novas operações podem render menos, sem corte imediato nos dividendos",
-        "url": "https://acionista.com.br/imposto-cris-fiis-papel/",
-        "source": "Acionista.com.br",
-        "date": "2026-12-22",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsX0ZaMUhiRXp3ZGpPMFpyMlZ5bkJpakNUS085b1l4aHYtRTNfb0pZU2Q1cUswWXhrSFBBVXNMLU02TXhodG5GNHlwcmctRkMtanlLUDM1eHUzbjFiMHc?oc=5"
-      ]
     },
     {
       "brandId": "mycapital",
@@ -202,6 +185,43 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
+        "title": "LCI e LCA perdem a isenção do Imposto de Renda em 2027, mas a data da aplicação decide quem continua sem pagar nada",
+        "url": "https://www.otempo.com.br/economia/2026/12/20/lci-e-lca-perdem-a-isencao-do-imposto-de-renda-em-2027-mas-a-data-da-aplicacao-decide",
+        "source": "O Tempo",
+        "date": "2026-12-20",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTXZWQng2S2FSclB5V0FKNFEtSm4yck1YV29IWTRuajlVOHVXbTJ6VjNBUUdQeFNkNFcyeExVZURLVjVzd1BMbk1wNnBFMG40Ujc3eTdUWk1BMmY3R09mTTV1cC1GdjR1Q3BUdFNReHhid3gwOGNldFlyTjl6Tkhnc180X0o2NXF1cXh4OGdWZE1ONThsWHNXMjM2N3MzeklZQ1lvc2o2YVh6YmlXUHVsMzA2dzNlN1I2TVdnOGx6bFBCZ3FsdThPYXI4bw?oc=5"
+      ],
+      "contexto": "As Letras de Crédito Imobiliário (LCI) e do Agronegócio (LCA), queridinhas de quem foge do Imposto de Renda na renda fixa, passam a ter imposto retido na fonte a partir de 1º de janeiro de 2027. A cobrança está na Lei nº 15.588, de terça-feira (15/12), publicada no Diário Oficial da União de quarta (16/12), a mesma que taxa as big techs e aumenta a..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Imposto sobre CRIs nos FIIs: novas operações podem render menos, sem corte imediato nos dividendos",
+        "url": "https://acionista.com.br/imposto-cris-fiis-papel/",
+        "source": "Acionista.com.br",
+        "date": "2026-12-17",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsX0ZaMUhiRXp3ZGpPMFpyMlZ5bkJpakNUS085b1l4aHYtRTNfb0pZU2Q1cUswWXhrSFBBVXNMLU02TXhodG5GNHlwcmctRkMtanlLUDM1eHUzbjFiMHc?oc=5"
+      ]
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
         "title": "Novo imposto sobre CRIs ameaça secar dividendos dos FIIs de papel",
         "url": "https://t.co/yfmy0GMw8r",
         "source": "Howl.link",
@@ -251,7 +271,7 @@
       "aliases": [
         "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNGhaTHJjalNkRmtUc2lUdFBoR2U5dDgzQmFKZ1JpdTFOVjNBeDU3Sk1lTDM1Y2xQWlFNS204dEVvcEljYW9ZSFVXQ1NnaURmSHF4QVBhVjVHTW5QOXU0R2p1eFhtOVdOemJVOGxGbVBMYVRjX1R4SXBaUU9Ya2NSLUY5WXVjdV9Bc1BrNldZcWdocWx1NlpBWk95WXhPTDFRTldIbTlTanFiZXBBUXJQRF9Pa01oMHdXREIzeXFKZTdvZVcxVFd4QU9laFBFTW50MDJtWE8yRGN5c0xxdUJXYUpVTlRxNTFsUnJGY0ZjSUoxU1VXNDBpTw?oc=5"
       ],
-      "contexto": "Siga o Times Brasil - Licenciado Exclusivo CNBC no Receita Federal arrecada R$ 7,397 bilhões com tributação de lucros e dividendos entre janeiro e novembro de 2026 Publicado 18/12/2026 • 16:42 | Atualizado há 4 dias KEY POINTS Marcelo Camargo/Agência Brasil A arrecadação federal com a tributação de lucros e dividendos somou R$ 7,397 bilhões entre janeiro e..."
+      "contexto": "Siga o Times Brasil - Licenciado Exclusivo CNBC no Receita Federal arrecada R$ 7,397 bilhões com tributação de lucros e dividendos entre janeiro e novembro de 2026 Publicado 18/12/2026 • 16:42 | Atualizado há 5 dias BREAKING NEWS: Trabuco diz que Lula deu aval aos nomes indicados da equipe econômica e que 'serão oficializados ainda hoje' KEY POINTS Marcelo..."
     },
     {
       "brandId": "mycapital",
@@ -259,16 +279,16 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Tributação de altas rendas e dividendos muda decisões",
-        "url": "https://www.spacemoney.com.br/investimentos/acoes/proventos/dividendos/imposto-dividendos-altas-rendas/",
-        "source": "SpaceMoney",
-        "date": "2026-12-22",
+        "title": "Tributação sobre dividendos não deve alcançar nem 30% da estimativa inicial, mostra levantamento",
+        "url": "https://www.noticiasaominuto.com.br/economia/2438967/tributacao-sobre-dividendos-nao-deve-alcancar-nem-30-da-estimativa-inicial-mostra-levantamento",
+        "source": "Notícias ao Minuto Brasil",
+        "date": "2026-12-23",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcEFZT3ZKUHUwcmtPbGx5WkFsZEpVMC1jS19UN2FNSEx4TmJJdFJOVjdsdEoxRXVDZHFLSWRta0d6QWtYek9tdnNTTjFzbXc2ZExoNmtGVEhhekp6TTNTZ3BpVkNfWHBTVjlIZzhsTTJWRXM1LWtEdE5TOG9OZXZGaWdoaVNjR01hckliUWc5Z0l3cEM1SF9lMm9NTklYRk9pdjdUYmxB?oc=5"
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaG84dGJVWEswdmZpMGhSQXREcXNwY1d1VXdWOGJJcXE0b2RIbjRvSUdHQzlEQWk3aWxwWUJVX2Jxc055TEJYZDFoRzZxZ2pTTk9KdktBVmRpZWJpVnNzLURtV0M2NHhwODRWMFYzTUV2MWdfanhVWUR2VFJfN29yNnBTOUc0YzlvV3lJaWhrNkFkTzNhbVgxRFh5X3JjMURUQWlhUFpiRlo5T0dXSC1wTzVIaDlvSWFWMVVZek0zZlBKdFZiU21wYkh3c2VpaWVGYXBvNkNIYmVkdHFsV0pzbg?oc=5"
       ]
     },
     {
@@ -277,18 +297,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "OPINIÃO: Com o imposto sobre altas rendas e dividendos, quem realmente vai pagar mais?",
-        "url": "https://monitordomercado.com.br/noticias/visoes-de-mercado/442723-opiniao-com-o-imposto-sobre-altas-rendas-e-dividendos-quem-realmente-vai-pagar-mais/",
-        "source": "Monitor do Mercado",
-        "date": "2026-12-22",
+        "title": "Altas rendas terão IR mínimo em 2027; até R$ 60 mil, imposto zero",
+        "url": "https://www.esmaelmorais.com.br/ir-2027-tributacao-minima-altas-rendas-lei-15270/",
+        "source": "Blog do Esmael",
+        "date": "2026-12-23",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR2VyY3Z5RklpOFB1Wkg3SC02WXFfd2lMZlJ6bjZ5a2dZY19RQzFwXzNBc2NlUHBBNWswWENzMGpOZmM3Nm0xUXBDcmNzbFlsRjNfNmpWekVJWUZjWUlucWFlUkpoWDRaMHJjNVhjSVNlTmh4eHZsRzJ4clllRjlTQ3pvWFpyOG95eEZ0ekU2MEEzeHRZQnF2MFR3TXZIcUhRR1J6RU52S3Z3YXh1bjdjdnFHYllubHozSHFZVkpmdF9MV1BsMDl2MlJqWlRPMWx1TktIRWZLVzBwM2hOVWhmWUpPZGU?oc=5"
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWFdQb2p2SFE3dVM1ckZpbm94cUdEV3U2T1NIMEVFMEU0dW9fTTJueU9sdkY3bm5nd3pZSFFEOHdfY09OdVFZQUxBTXpyZlB6WUVJUW1tQ2hyd0VlUTlabG9SRWRtWllQYmlVS3B5UksxSmQ2cHlrVEdWaHdtc0pwNnliSE1WUGxi?oc=5"
       ],
-      "contexto": "Por Lucas Ramos* O Brasil entrou em uma nova fase na tributação da renda. Desde 2026, pessoas com rendimentos anuais acima de R$ 600 mil passaram a entrar no cálculo da tributação mínima de altas rendas."
+      "contexto": "Índice de Tópicos A declaração do Imposto de Renda de 2027, que acerta as contas dos rendimentos recebidos ao longo de 2026, será a primeira a cobrar a tributação mínima de quem teve mais de R$ 600 mil no ano. A regra está no artigo 16-A da Lei 15.270, de 26 de novembro de 2025, sancionada pelo presidente Luiz Inácio Lula da Silva, com as assinaturas de..."
     },
     {
       "brandId": "mycapital",
@@ -296,18 +316,56 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Só 11 mil empresas pagam imposto sobre dividendos, e arrecadação frustra governo",
-        "url": "https://oglobo.globo.com/economia/noticia/2026/12/20/so-11-mil-empresas-pagam-imposto-sobre-dividendos-e-arrecadacao-frustra-governo.ghtml",
-        "source": "O GLOBO",
-        "date": "2026-12-20",
-        "tag": "Dividendos",
+        "title": "Receita Federal abre consulta ao lote de restituição do IRPF para quem caiu na malha fina",
+        "url": "https://www.bemparana.com.br/noticias/economia/receita-federal-abre-consulta-ao-lote-de-restituicao-do-irpf-para-quem-caiu-na-malha-fina/",
+        "source": "Bem Paraná",
+        "date": "2026-12-22",
+        "tag": "Declaração",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeW1mQTJ5QkVRN2ZJQXNNREtsTTVYdXhCNG1UUUJXWmctdFFnSl9TQVYxbll4WUZhSVZ2aFdJWXdsM3VFUDVOY25EUG9DNnl2aDVSRWFheVV1Zi1nM3NMd2dEa1BKZkg3cEFDb3V3MzYySjR1T3ZvQjQ2TG41dFhES3NBa1FIV1BxdWJNdU13bjVFMjN3SU0xb0FMRHZTUHBuMW9pVE5CUkQ1Q3Rqc0kxdFZJYmVTS05uaXZoUnh1YS1ZVlNEWmtMeVlsOW5GUTNoWV9HRdIB4wFBVV95cUxNczhEMElyNDF2a013WFBMa1AwV2Ztc3cwaVZfdEdFcFJxV0FhSEhnbmxvWEl6Yk5ZdGs3TUNUTzlyZElQWGpDM2swY3MxUDlDM1lKVUhwSmg3WHFYTGM2QTVsc2xuTWY5TXVjdE5Kdl9leEhnaTF0T0xkTkYxRGxwWndNUFdWYVNCcld3ZDQxbXJubVJ2bXowUHI0SEV4YmpzTC13MVR5LUNNcUxjeGVrdGRYTUo3LUFNdWJUdHlYdGRCamJnUVU0eGQ1Z3BLUlVoZUJOZHpUT0tYbG9oNnBGUnhQUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTDBlTFRmbnVydmRGd1NZVDZxRDUtMDkzUHJhYlVYQWE3RHJNMDZ0TzlEaGRIRlhFRnZVTkkwRVNBUHdkaFR5b05XXzZTaExXLU94ZlBjeUFURVMwUjdDOXdtbmdLVUY5eHhrX0xwdXkwYkZDMVNrYWV1bXQ0THdCQ0lGd1hlOUlBdTJUc1RHTkZVN3h2VUJ3bnRSWW4tVDZweTFfNTk4ZTgtUFp6VnBZRFdDck1GSDJaNzdmczVsV1VETkotWWkzdTVhTWFvRnJoWmc00gHYAUFVX3lxTE9KT0lBN0RDcUI4OWRtVDhRNFhrSkpPRjVsUWRUSzhNNVpON2w5OGw3UFhZOGJyOTlBWGtHTHVqTUtxVzAtd1VCSUtvVHRyam8tcWVPZUsxdFhVTWpkTk5QYUFqVGVEbjFxU1FOaUphOUZ1dHJzSFVaS3poanpmc1BPYWNJaHZESl9qUmNuVmMwUXJGSS0ySmVseE13VHVYbmRDMVMtSFZ6Y19wYUVaX3VsNmppbHNkVGYwbzVNR0t3LWh5WlctVmxHZzZDQkxsQWlHdGdTUmpmMg?oc=5"
       ],
-      "contexto": "Só 11 mil empresas pagam imposto sobre dividendos, e arrecadação frustra governo Receita com o tributo, criado para compensar isenção de IR, está vindo abaixo das projeções. Especialista estima que vai cair ainda mais Atualizado Dados sobre a tributação de dividendos que entrou em vigor neste ano mostram que ainda são muito poucas as empresas que retêm esse..."
+      "contexto": "Se você é um dos cerca de 141 mil contribuintes brasileiros que caíram na malha fina do Imposto de Renda Pessoa Física (IRPF) em 2026, e regularizou as pendências com o Fisco, já pode saber se receberá restituição. A Receita Federal liberou, às 10 horas desta terça-feira (22), a consulta ao lote da malha fina de dezembro."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Receita Federal libera consulta ao lote da malha fina do Imposto de Renda e 141 mil contribuintes podem receber restituição",
+        "url": "https://www.bra1.com.br/economia/id-756396/receita_federal_libera_consulta_ao_lote_da_malha_fina_do_imposto_de_renda_e_141_mil_contribuintes_podem_receber_restituicao",
+        "source": "bra1.com.br",
+        "date": "2026-12-22",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTnhjWFg5NmhKMDl0d3RwV3BVZ2NYdkdCZ0VfUjB6TFNBbXlPS0dKbDBjbWNXa2tFdVJUa3Z6aFZKSFhEdFVSMmFLSEQ2cGNtVVh6NjFrRTRKa1RHOUNjX21OdTg2TEhpRnFSV2ZYVUQ0Wk4zVmNJSktLVHo3dE9JOEF4TTNzLTJCVlpwNGlDNUM2cTdwTS1TZzcyU1hTUVZjQXZyd1ZSVUM1TkhoMWN1LXNjNUF4VkpNa2cyeGxzaHF3b0ltM3EwZUcxZHdoUUloVG5YU0dXQmRpRmg3QWRLTXZLN3RjVlUtVE9seFpSendYLUZWNjQ3WTd3?oc=5"
+      ],
+      "contexto": "A Receita Federal abriu a consulta ao lote residual da malha fina do Imposto de Renda de dezembro. Cerca de 141 mil contribuintes que regularizaram pend�ncias com o Fisco podem receber R$ 498,5 milh�es em restitui��o, com pagamento previsto para 30 de dezembro."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Como declarar prêmio da Mega da Virada no Imposto de Renda à Receita Federal",
+        "url": "https://www.band.com.br/economia/loterias/como-declarar-premio-da-mega-da-virada-no-imposto-de-renda-a-receita-federal",
+        "source": "Band",
+        "date": "2026-12-23",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVFQ1YURTSTh2cUhTYi0zemVLTGlBTTk1SWxSTmlXbURDY0xhVXBTX1QzVnFiSzVYQjVWOWxVNHF0VzRUMTNsNzk0Y1BuSFZkLWpiQlZaR3h2T2N3X1h6anFBb05PMWhmSXdlMENlQndHMTd0YnpzczZxYkJHYmtOdkJ5VVU5bTlBTEJiTTZxbVNKRUpWTFliU003UWdxVUQ4VWJfRTQweFd0cnBOT2lNeGF3ckJhZFBFQ1E?oc=5"
+      ],
+      "contexto": "Como declarar prêmio da Mega da Virada no Imposto de Renda à Receita Federal Valor já chega com 30% retidos na fonte, mas o ganhador precisa informar o crédito e o destino do dinheiro Quem acerta as dezenas da Mega da Virada recebe na conta bancária o valor exato anunciado pela Caixa Econômica Federal, sem cobrança adicional de tributo no ajuste anual. A..."
     },
     {
       "brandId": "mycapital",
@@ -326,26 +384,7 @@
       "aliases": [
         "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMUVuc19ud0V5SnhOTW5LSzlGZmE2bkRqd1RXeXZseWNJYzExRzZVSTI4Nm9IdW0zNEZOVWFqeHRqeU15ejkzajlERFZuSV9uamRFYmxKcFlkdXNsSFFaRll4Z0toVVN2eWN2cEN3NGJXOXEzSkNDRUJKQ21MbUNQaFlnTXNOeWV0RlhtY193UERYRVlEal96cUdRVGhubEtqZlNmM0RDUVVhaEw0b1F1OGVCN05BakM3RV9pMlRaZGRqcnhaME1qNE0wc0xGVm1yWU43VjZ3?oc=5"
       ],
-      "contexto": "- 1A Receita Federal libera nesta terça-feira (22) a consulta ao lote residual de restituição do IRPF de dezembro de 2026, totalizando R$ 498.500.863,31 para 141.594 contribuintes. - 2O pagamento será efetuado em 30 de dezembro, destinando R$ 332.272.588,50 a prioridades legais e contemplando declarações com pendências resolvidas ou de exercícios anteriores."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Receita Federal abre consulta ao lote residual de restituição do IR nesta terça",
-        "url": "https://fenacon.org.br/noticias/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-ir-nesta-terca/",
-        "source": "Sistema FENACON",
-        "date": "2026-12-21",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1ZhaVNTWkREOXU1S1hzakV2RDZDUmNyQ1VUbEFpMUppVUVxNDhmVVhvTmpYSGV3WTB4dTVrZHBwcUFRMERwTWtieG1JWEZsRjM3VFhyQnk3MnFMSGZmcVFKY2kxZzdPNVlucU5qRk0yU3NWcXQ4T3ZheHNPOEJaTW43TFc4OEpCR3NKX044cWVYeHFQSUV5OW90X0UySmZEeGV5bzBlakxEVzViNE1zRUp3?oc=5"
-      ],
-      "contexto": "Receita Federal abre consulta ao lote residual de restituição do IR nesta terça Lote contempla 141 mil restituições, que somam R$ 498,5 milhões. O pagamento está previsto para o dia 30/12 A Receita Federal libera, a partir das 9h da terça-feira, dia 22/12, a consulta ao lote residual de restituição do Imposto de Renda Pessoa Física (IRPF) referente a..."
+      "contexto": "- 1A Receita Federal abre às 9h desta terça-feira (22) a consulta ao lote residual do IRPF de dezembro de 2026, somando R$ 498.500.863,31 para 141.594 contribuintes. - 2O crédito bancário ocorrerá em 30 de dezembro, destinando R$ 332.272.588,50 a prioridades legais, além de contemplar quem utilizou a Declaração Pré-Preenchida ou recebeu via Pix."
     },
     {
       "brandId": "mycapital",
@@ -372,25 +411,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Receita Federal libera consulta a lote de R$ 498,5 milhões em restituições do IR",
-        "url": "https://gazetadoparana.com.br/publico/receita-federal-libera-consulta-a-lote-de-r-4985-milhoes-em-restituicoes-do-ir",
-        "source": "Gazeta do Paraná",
-        "date": "2026-12-20",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVElhekJiUkQzQU95OFc0WWprVDFtakI1R0NXMWJoTElrWEZ5Q2JXdkgwRFZaZ0V6NDRsYzhHR1plTk5xTjI0cU9EWlBnNHM2U1h2ZEdXWDhfTnJSTGNBTDJZa244S21HT1BUV1llelpIY2U0dXRlTUx6eS1UTVIxeDFLVlRVNWFzVlFPLW9RVHdtaThiUDlOSlBDaXNnY1FIaDFnSExXOUdyTDhodHQ1Y1pEOVQtb2s?oc=5"
-      ],
-      "contexto": "Receita Federal libera consulta a lote de R$ 498,5 milhões em restituições do IR Mais de 141 mil contribuintes serão contemplados; consulta começa na terça-feira (22), e pagamentos serão realizados no dia 30 de dezembro 🎧 Ouça esta matéria, narrado por IA A Receita Federal abre às 9h desta terça-feira (22) a consulta ao lote residual de restituição do..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "Isenção do Imposto de Renda até R$ 5 mil (Lei 15.270): redutor até R$ 7.350 e declaração 2027",
         "url": "https://soubrasilia.com/servicos/tabela-ir-2027-isencao-5-mil/",
         "source": "soubrasilia.com",
@@ -410,52 +430,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Receita Federal define consulta a 141.594 restituições no lote residual do IRPF 2026; pagamento de R$ 498,5 milhões já tem data marcada",
-        "url": "https://ndmais.com.br/economia/receita-federal-consulta-restituicoes-lote-residual-irpf-2026-pagamento-498-5-milhoes/",
-        "source": "ND Mais",
-        "date": "2026-12-18",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMlZjRnFvU2pkdTZiWndoSnhUeGE1elZUbmxHVE9aVkFSUWpRT3U5LUljVlBLV1JhRzY1WElJQ0tZWmt1emlFTVlyZWRORHo0WHN5ZzlrVk1ncDlNWTBpeGFfbUNCMkVtS1Z4UE1hbUMxNGFjMHgyZlRrY3BZUDBSc0VQYzdQR2xjX2EzQkswLU5iLVdHQWt5YWtKSjBfVm5lUEZWbGttR2I4MzdXN25uQWdFaXdXODV1?oc=5"
-      ],
-      "contexto": "- 1A Receita Federal abre consulta nesta terça-feira (22) ao lote residual do IRPF de dezembro de 2026, com pagamento de R$ 498.500.863,31 para 141.594 restituições agendado para 30 de dezembro. - 2Do montante total, R$ 332.272.588,50 serão pagos a contribuintes com prioridade legal, incluindo idosos, pessoas com deficiência ou moléstia grave e..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "ETFs de renda fixa mais que dobram na B3 com vantagem fiscal para investir no curto prazo",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ1J3UFlhY1dvVDl2dFh6NGVHTkpBQkdhaW5rQU5zZW01aDJoOXdPOU90LUxwNlgzTkREdlh4UnV6LVlrNGFTbnFteG9kcHo5LUx0azByalpiTUl1bV9iX2dNUE1RbUs3SHMyZ1JUdlBHcEZyM2llQVpSVnJGakM1REVkYlE2X0VuX0JxMlVNY3lZdFp2a2pOZ3ViQXdYZDExMWFOMTJUbXdnYm9zR0Y3b2F5V2dtXzlHaWpFSDlhVlIxVTNSZXJoS2Vn0gHPAUFVX3lxTE5PYmtZTWU3dUF6T011eVZMRmNfV2l4NWxvemJ2OVdubkZJcmtTbUJwQjZnZndSNnEwYjNUZDNyQzFzdE15UThObTZIVkV2VjBpQmxCNjBxNGpqVk9LcWZ6OXg2ZFNYNVpKdWpIYjYwc0ZELXMxeXhBLXhRUkJSOU1VQmN3R2xsTEI3T01EOC1fYnNKalpFUFljQngzZlBXejRYQUF2SXVZWHlBdkxyNGVxRHB6bXMtWnlTUlBwNjBfRWJNLTM1ZHlYVnU0NHlkbw?oc=5",
+        "url": "https://investnews.com.br/investimentos/etfs-de-renda-fixa-mais-que-dobram-na-b3-com-vantagem-fiscal-para-investir-no-curto-prazo/",
         "source": "InvestNews",
         "date": "2026-12-17",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
-      }
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Tributação de títulos isentos: o que muda para o investidor a partir de 2027",
-        "url": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-fixa/cri-e-cra/tributacao-de-titulos-isentos-o-que-muda-para-o-investidor-a-partir-de-2027/",
-        "source": "Bora Investir",
-        "date": "2026-12-15",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNUNBeGo4dnl3ZS1oSEx5cWxZX013My1ZUjBUbU1NSFpkRlBYbGNDMjhlbGFXbjQ3RXoxcEUwRGt3NUlHNVdzc1E1OXY0emU3VTVRR3JfNlR4cHh4SENiOW9IUnFsNjhRVmVseGh1RkYyaU1FSERLNmhzeFRVZEloeWRIUzIzcUhUTjQ2cnlOWXN1SEZMNVNhU1dORk4zN3pOQUZKR1FrelVjSDhhaVRHZmRYUXdQZFh6a25YMXpsWEx3cHNXbXBrcXhOQVVRa3N3SU9kanZXSUdNWUR1ajFYaXQ2N2hGQQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ1J3UFlhY1dvVDl2dFh6NGVHTkpBQkdhaW5rQU5zZW01aDJoOXdPOU90LUxwNlgzTkREdlh4UnV6LVlrNGFTbnFteG9kcHo5LUx0azByalpiTUl1bV9iX2dNUE1RbUs3SHMyZ1JUdlBHcEZyM2llQVpSVnJGakM1REVkYlE2X0VuX0JxMlVNY3lZdFp2a2pOZ3ViQXdYZDExMWFOMTJUbXdnYm9zR0Y3b2F5V2dtXzlHaWpFSDlhVlIxVTNSZXJoS2Vn0gHPAUFVX3lxTE5PYmtZTWU3dUF6T011eVZMRmNfV2l4NWxvemJ2OVdubkZJcmtTbUJwQjZnZndSNnEwYjNUZDNyQzFzdE15UThObTZIVkV2VjBpQmxCNjBxNGpqVk9LcWZ6OXg2ZFNYNVpKdWpIYjYwc0ZELXMxeXhBLXhRUkJSOU1VQmN3R2xsTEI3T01EOC1fYnNKalpFUFljQngzZlBXejRYQUF2SXVZWHlBdkxyNGVxRHB6bXMtWnlTUlBwNjBfRWJNLTM1ZHlYVnU0NHlkbw?oc=5"
       ],
-      "contexto": "Tributação de títulos isentos: o que muda para o investidor a partir de 2027 Projeto que prevê alíquota de 5% sobre LCI, LCA, CRI, CRA, FIIs e Fiagros foi aprovado pelo Senado com alterações e, se sancionado, passará a valer em janeiro O Congresso Nacional aprovou na última semana o Projeto de Lei Nº 6155/2026, que trata, entre outras questões, da criação..."
+      "contexto": "Os ETFs de renda fixa viraram febre na B3. Entre janeiro e novembro, o dinheiro aplicado nesses fundos saltou de R$ 33,7 bilhões para R$ 76,3 bilhões, alta de 126% em um ano, segundo dados da Bolsa."
     },
     {
       "brandId": "mycapital",
@@ -482,17 +468,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Itaú, Totvs, Bradesco, Positivo e Vivo lideram os investimentos em IA na B3 em 2026. A Bolsa recompensou essa aposta?",
-        "url": "https://conteudos.xpi.com.br/analise-tecnica/relatorios/itau-totvs-bradesco-positivo-e-vivo-lideram-os-investimentos-em-ia-na-b3-em-2026-a-bolsa-recompensou-essa-aposta/",
-        "source": "XP Investimentos",
-        "date": "2026-12-16",
+        "title": "Descubra agora 3 ETFs que pagam dividendos mensais",
+        "url": "https://www.nordinvestimentos.com.br/blog/etf-dividendos/",
+        "source": "Nord Investimentos",
+        "date": "2026-12-22",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSVhKVG13SzVzVFpHVXQ1bFdGczA3QzdtQmNZa2RBejRIVmp0bmxFTnlyd004MWd5MFRGUnItMXNac0xiN2ExVnczZXN0Q1BHU25rM1oxbXRFUUhVeGxZY09WWE1Xell1bzVZdzJYd1VmeU1rWXZWTk9aQ0JtdUJ0Zk1ReEVxUG9PQXU4Q2pIMFFkTWtSWE9URGJvdzlwcW5NSEdmQm1WWmZOdDZpOHNyUFJidEpENkpNcVhSU3UtWHJwM0ZKNDdzUXNqM2ZzZVNmTWZqZWJnQmM2c0FYVGxtSkxOWHZ3UGVxbVZPX3RVX0Y5cmFST0NvLXlyTmoyUQ?oc=5"
-      ]
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZSHB2Y0xtbE4zU19qVEthb3c4ckdHTGktT1l4VnphSEN3VHBDZEgxQlRFcWI1UVlMdjVoTHhLb1ZrdmJOX3hkbU1ScVhNbkFnY2RjWXhteGt6dkwxM0FmeVNkaGdEUWRs0gFuQVVfeXFMUDJ5dEZIOE1qdWRYd1RfcGhLemk0dVM2Y25ERjZIX3RsS1d5TUpHU2hxYUdUY1dmNlRWcjVjdkNoY3Zfdy1pMS16a0JLdkNoOHZ0VmxfUFZJTUFQMGdEX3Z3ZTRLTTNRb3VHN0U5QUE?oc=5"
+      ],
+      "contexto": "Descubra agora 3 ETFs que pagam dividendos mensais Os ETFs que pagam dividendos mensais vêm ganhando espaço entre investidores que buscam renda recorrente na Bolsa sem precisar montar uma carteira de ações por conta própria. A proposta é simples: investir em um único ativo negociado em Bolsa e receber proventos de forma periódica."
     },
     {
       "brandId": "mycapital",
@@ -500,18 +487,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "ETFs de renda fixa da B3 saltam 126% em 2026 e atingem R$ 76,34 bilhões",
-        "url": "https://bpmoney.com.br/mercado/renda-fixa/etfs-renda-fixa-dobram-b3-76-bilhoes-2026/",
+        "title": "Estoque de CDBs supera R$ 3 trilhões pela primeira vez e chega a R$ 3,107 trilhões, diz B3",
+        "url": "https://bpmoney.com.br/mercado/renda-fixa/cdbs-superam-3-trilhoes-30-por-cento-renda-fixa-b3/",
         "source": "BPMoney",
-        "date": "2026-12-16",
+        "date": "2026-12-21",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFllNkRuYzR2ckRwX1M4eVZ6TFROUUk1S2dTRnN3TGpVWE1HY2I3c1JZd09BdWVOSU1oZV8xVE80TTUydkw3bXFELWlkR2R1a1VkQmJBdWlpSUxTc1BDSElLdVlkYlBfZVFIV0VqbFllaTJjM1VGbGViTTBCdGpTRVdLOHZTelFJanVqdg?oc=5"
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTmkxZzR6YmFKX0tIQWtqYmtNWEpGWjJhQWdQYUZEOVNEWllZbU4zZGpnZl9SdGZRWWJTS3Q4bTRoekN5dDJJczMwbHJRQ0VxOU5mbjhESThjNWJlbWJMdG1yVExEdjFJSU8yR2ROcmRPZl9xdXIzMENBQk9aNlh2V3NreC1YQ0pBdTZ4azhCWjFSZG5Oc0I3Rw?oc=5"
       ],
-      "contexto": "Resumo - ETFs de renda fixa somaram R$ 76,34 bilhões sob gestão na B3 em novembro - Valor é 126% maior que os R$ 33,71 bilhões registrados em janeiro de 2026 - Oferta cresceu de 43 para 84 ETFs de renda fixa no período - Volume médio diário negociado subiu para R$ 584,45 milhões, alta de 76,6% - Cerca de 80% do avanço do patrimônio veio de fundos e..."
+      "contexto": "Resumo - Estoque de CDBs atingiu R$ 3,107 trilhões em novembro, segundo a B3 - Produto cresceu 10,6% em 12 meses, R$ 298 bilhões a mais - CDBs respondem por cerca de 30% da renda fixa registrada na B3 - Renda fixa total passou de R$ 10 trilhões e chegou a R$ 10,342 tri - LCIs subiram 13,7%, enquanto LCAs recuaram 6,6% em 12 meses - LCD teve o maior..."
     },
     {
       "brandId": "mycapital",
@@ -519,18 +506,36 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Dez FIIs concentram 45% das negociações do mercado; TRXF11 lidera",
-        "url": "https://www.infomoney.com.br/onde-investir/fiis-mais-negociados-novembro-trxf11/",
-        "source": "InfoMoney",
-        "date": "2026-12-16",
+        "title": "Buena Vista Capital lista ETF MOND11 na B3 com foco em multitemas globais e cota de R$ 50",
+        "url": "https://brasilinovador.com.br/buena-vista-capital-lista-etf-mond11-na-b3-com-foco-em-multitemas-globais-e-cota-de-r-50/",
+        "source": "Brasil Inovador",
+        "date": "2026-12-21",
         "tag": "Mercado",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV1Z6OFYyM04tcS1fa0JILVRibS0tSmF0aDBEeHh2OTZhNFhpZkdOWVNqaHMyNHJ0TEtUOWxXNE4wNjIxelgtZDdLWEJwaUk3Wk16NnNGWFZYSHRsVnFoUUI1bFhsQ080UDFoMi0yZzBOZ2tqT292RE9QT19PVUJrSW5QY3oyd1HSAYwBQVVfeXFMTTluMDZ2S01zak95dlFULXF4UVp1dFlleFZNdmRHWkFXbHhTMWdKcUthbWhPN2trT2lwOVJVVHpPWVllXzY4OHR4Y05VQVpmWVU0VHUyRnN3VjNxWGRyejNjT0I4czNJZFhnX0FTWE1CVm96TnlxcU1qRnlEX2JIVHhGSnNpdHBHNERoNlg?oc=5"
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ3JkQnYtYTYzR2RyWFlldzZVVUlaRGVwQmttVlh3V3JoY29rc19LT0JjQmttal9jVTI1MHNEYk9oeC0zOU1lXzNSVUJzSi1nTkdPSE9XaTJhclAwWlRuU0tsSXFIS2doM3dNZXVXMHFRT3ZxbHpUMUpzdVNtMVpOZUdHbTYyRV9kSEM4UGk0NHY3RkxWYVdCd0Y2SlZGV1pNRWpDRlVLT1kzY09PU3F3b1Z0T1NBMl9qLXA0?oc=5"
       ],
-      "contexto": "Os dez fundos imobiliários mais negociados da B3 concentraram 45,3% de todo o volume de FIIs em novembro, segundo o boletim mensal da Bolsa brasileira. O giro total do mercado ficou praticamente estável em relação a outubro, de R$ 579 milhões para R$ 558 milhões por dia, mas a liquidez se concentrou ainda mais nos nomes de maior giro."
+      "contexto": "A gestora Buena Vista Capital lançou na B3, em São Paulo, no dia 16 de dezembro de 2026, o fundo de índice MOND11, estruturado com cota inicial fixada em R$ 50. O produto financeiro opera atrelado ao Bloomberg Multi-Thematic Total Return Index (BMULTIT), indicador que seleciona 50 companhias sediadas em 11 países e condiciona a entrada das ações à atuação..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Tesouro Reserva: o que é, quanto rende e como investir no novo título atrelado à Selic",
+        "url": "https://investalk.bb.com.br/noticias/mercado/tesouro-reserva-o-que-e-quanto-rende-e-como-investir-no-novo-titulo-atrelado-a-selic",
+        "source": "InvesTalk",
+        "date": "2026-12-17",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWnJoYWhmSmVlSWFsMk5sRDdZcEpaQUFGZktXY2p1cndqNmhsUGozZFZvMVktX1E3cTVPdTNhTXQtelVnTTI3UlQxQWhoNzJxaW15TGdoT0wyR3lhcjFFb2k4YlFfencwaWZ5MXdMZjlJUGJ1LTJlTm8yLTg5eDRZSmRVaHoxYV9UUDY3M3hCOXBCa0dPQlltbkZSR0QzbVZlWEZCRkVWNGVvT2JXTktYR29GV3JYbzM1T0x0akpLcVBPcXU1SHBjMg?oc=5"
+      ]
     }
   ],
   "avisos": [
