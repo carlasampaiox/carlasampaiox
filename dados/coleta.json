@@ -1,109 +1,7 @@
 {
-  "geradoEm": "2026-12-23T16:30:31+00:00",
+  "geradoEm": "2026-12-24T16:23:22+00:00",
   "fonte": "coletor (GitHub Actions)",
   "itens": [
-    {
-      "brandId": "mycapital",
-      "colecao": "compnews",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "kind": "noticia",
-        "competitorId": "c2",
-        "competitorName": "Gorila",
-        "title": "Músculo: Após AVC e coma, fisiculturista Gorila Albino morre aos 28 anos",
-        "url": "https://www1.folha.uol.com.br/blogs/musculo/2026/12/apos-avc-e-coma-fisiculturista-gorila-albino-morre-aos-28-anos.shtml",
-        "source": "Folha de S.Paulo",
-        "date": "2026-12-16",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMGVvV3lyc250ejhUNnFFLWM3RmZsS2dRcUE5OXRZNUJjTWE4cVRvck52WWMwa2txWUI3QmZ0ME40cXgxZWl0TVRZWW9EUEk2ZmlzN3o3NGxoeG1OTS1XSGducUlZV2tQdFRRcDFzdzBBUnZXSmRUQlBpVkJ1MlhBUWlLUi16QVp5andETDIwZVdsdEpjLWNmUlZ2WU5PT1dEVHFFSTc0OTYza0ZJUDVPa0Fna1pzWk9oT3ZMQg?oc=5"
-      ],
-      "contexto": "O fisiculturista Josué Fabiano Monteiro, mais conhecido pelo apelido Gorila Albino, morreu nesta quarta-feira (16). A informação foi divulgada pela família do atleta por meio de uma publicação feita em sua conta oficial nas redes sociais."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "compnews",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "kind": "noticia",
-        "competitorId": "c2",
-        "competitorName": "Gorila",
-        "title": "Músculo: Corpo do fisiculturista Gorila Albino é velado em São Paulo",
-        "url": "https://www1.folha.uol.com.br/blogs/musculo/2026/12/corpo-do-fisiculturista-gorila-albino-e-velado-em-sao-paulo.shtml",
-        "source": "Folha de S.Paulo",
-        "date": "2026-12-17",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGxpQkY5WV9FanlnaHkzekdzWEdrT2VhRjBERHJlWU9lejd4Y3B0bElmMnJacEhqTnhselRmRnBHX2hQRV9yLXJXd3FCWFdOTnotWllXakx5TnZCQTNPcVdnNHcxcWhiSUJGWFpjUjVMdF9pQkdQUmduMmlJa3ROWF9pSUZIclp6dGJqdF90NjZBUjRYUUNBZ1ZjeUhVY01McHpmak14U2hKUmlaWWVNZF9EdC1KbUV4?oc=5"
-      ],
-      "contexto": "O velório de Josué Fabiano Barreto Monteiro, mais conhecido como Gorila Albino, ocorreu na manhã desta quinta-feira (17) em São Paulo. O fisiculturista cadeirante morreu aos 28 anos na quarta (16), cerca de uma semana depois de ter sofrido um AVC (Acidente Vascular Cerebral) e ser colocado em coma induzido."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "compnews",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "kind": "noticia",
-        "competitorId": "c2",
-        "competitorName": "Gorila",
-        "title": "Gorila Albino construiu carreira internacional no fisiculturismo, conquistou pódios no Mr. Olympia e Arnold Classic, mas morreu aos 28 anos após sofrer um AVC em São Paulo",
-        "url": "https://www.gazetasp.com.br/esportes/gorila-albino-construiu-carreira-internacional-no-fisiculturismo-conquistou-podios-no-mr-olympia-e-arnold-classic-mas-morreu-aos-28-anos-apos-sofrer-um-avc-em-sao-paulo/",
-        "source": "Gazeta de São Paulo",
-        "date": "2026-12-17",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMirwJBVV95cUxNU0VjSTNPbGdIZDlZdDhPc0ppdTVnQzFPRVN2RGxWb3lGR19tRER1d1l1VjFobTRtcko3R3E0SGwteW82cGJncUlHRG50MXU0ZmpIZVl2MWhNWXhlV2JYNGxWbVBvVllSNnBKZVltQnhscV9xS1l0QmNQUm5SSjFEdFYtQ0dPQUlDSmRYU1R2LW5kSGgtVjBkZ01rWXUwbkVUX0N4ejdydllzMWQ4TExUR2ZENEpwbmhXSjR1NWhwb0ZMbHdqWkJCTmdfVHFpdkhCeVo1Mzc0YlhNTjNlZDJpR0ZpbGhmczZrd3FOanFZTzJSMzQ5SkhPRHl4Q2gydEpyazZSTTlYY0NvX2h2cHNYSFJhVVROcGlLdWM5TmpWVG1jR3d2clh4WFlvMVJUS2M?oc=5"
-      ],
-      "contexto": "O fisiculturista Gorila Albino morreu na quarta-feira (16), aos 28 anos, em São Paulo, após sofrer um Acidente Vascular Cerebral (AVC). O atleta estava internado em coma induzido, e a morte foi comunicada pela família nas redes sociais."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "compnews",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "kind": "noticia",
-        "competitorId": "c2",
-        "competitorName": "Gorila",
-        "title": "Quem era Gorila Albino, fisiculturista brasileiro que morreu aos 28 anos",
-        "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/quem-era-gorila-albino-fisiculturista-brasileiro-que-morreu-aos-28-anos.ghtm",
-        "source": "UOL Notícias",
-        "date": "2026-12-17",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV051RHZNdTlBWjZES3Y0QmVtUEZ3bHBCTXZTVlBGT0lkaUFwQzROWXlYNU5uTjhSUDcxSzRvbGxsLW90Z25mM3Z3UlVqUFdXSkEtWG9rdTY5a3lybzAtOC1WSnJCRE9xQWhGdHpHV1RVcGJDQWVGVkd0UnFGam14YjdycllEcmFfczZGQksxSl8zdUZxdEhab2hRZF92T2g1RTZRRHg3OWkwTDg3YS10ai0ycFdIWTFuaVRZQUpnd0YtODRwbzR1emNGNlA1Z1FKMnZCakFWeVhQZw?oc=5"
-      ]
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Como declarar ações no Imposto de Renda e evitar risco de malha fina",
-        "url": "https://oespecialista.safra.com.br/declarar-acoes-imposto-de-renda/",
-        "source": "Safra",
-        "date": "2026-12-18",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1cEk3M1JYTmxmVVJocFZhS09pZkQxMDVrN1R0eVhzOHNWejVnekx6aWNzdHNtVlRCdUpvaHRRUXJFUnlubFV1NWI1LU55aVB2dWtHTjJWaHQ3SFM3RTV5bDhhMllPaEplcHZMeWF2T3o0NGJFY3c?oc=5"
-      ],
-      "contexto": "Como declarar ações no Imposto de Renda e evitar risco de malha fina Investidor precisa separar posição em custódia, rendimentos recebidos e resultados das operações. A organização mensal de notas de corretagem, informes e DARFs é o principal instrumento para declarar corretamente Declarar investimentos em ações no Imposto de Renda exige mais do que..."
-    },
     {
       "brandId": "mycapital",
       "colecao": "news",
@@ -122,24 +20,6 @@
         "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaUpXQ2RZMVdHLVBsa1kwbm1mY3B2Y3NvZXEzck9adFVocHZpajZ1UTZ1SEM4NlhhakdsQUFpQUN1VVd3NDV1MXdNR0pIa1RaYWljMjN3b3c5eHA5SVlMZGVBNGw3REZZaE13RkZfd1I5UEtxcFM2dlF2aDBXT2VlMll1TnI2dzBCT09tUHFXY2VCTGhrMzRFeTRIMUhIVks0Vmw4cDdjSU9VZjVGRVdQdUw0T0VMalVscUNUMW0xSHJzVV9DcEJfODBZTGNrZw?oc=5"
       ],
       "contexto": "Renda fixa isenta vai mudar: vale investir em LCI, LCA, CRI e CRA antes do imposto de renda? Títulos hoje isentos de IR passarão a ser tributados a partir de 2027; vale a pena correr para comprar esses papéis ainda neste ano e garantir a isenção?"
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Saiba quais investimentos têm cobrança de imposto e quais são isentos de IR",
-        "url": "https://investalk.bb.com.br/noticias/quero-aprender/saiba-quais-investimentos-tem-cobranca-de-imposto-e-quais-sao-isentos-de-ir",
-        "source": "InvesTalk",
-        "date": "2026-12-17",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMl84eHlDU1EwaHZLc2hEanFNTXcyakdOYzVTQUhCMU9tbTZJUUNlNDNGdmg3Y0NiNlhTRTZiRjRkb20zLWthUmE1SW9HUHB3WkxVMzNWOWk5VmYwb3VIVldpN2IxQVJMZVN5VzEyOUwyR2EybWRYMmR5dEhGbHdQVS1mY2lqODBSRUJPTU9TblMxdlFyTzFfTDZXcFVpMVNzdWNwcjFzLUZXQlZCYmtuWGRRd21zbVFnV3dzZmRLNDZXbVlhOVE?oc=5"
-      ]
     },
     {
       "brandId": "mycapital",
@@ -166,25 +46,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Nova lei cria imposto para big techs e altera tributação de LCI e LCA",
-        "url": "https://melhorinvestimento.net/noticias/lei-15588-cide-digital-tributacao-investimentos",
-        "source": "melhorinvestimento.net",
-        "date": "2026-12-16",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcFpaTlhlaVNiQUFoV0JvN1lzUG5Sa2ZCTkl0X185WlVZX2VQblRQazA5SjB6Tk9Fb0VOUE93OWVQbXRSVUUwZW9kV01taENzQm9JNHZzN0pWb3V3WkhLdGh5cEN0UVZjUUdrdkVvenFiNnphUThveWJZYzNQMjRVQy01RnhZN3F5d3VHZzJ2Y20?oc=5"
-      ],
-      "contexto": "Nova lei cria imposto para big techs e altera tributação de LCI e LCA Lei nº 15.588 também eleva a CSLL dos bancos, cria cobrança de Imposto de Renda sobre rendimentos de títulos hoje isentos e estabelece novas regras para fundos imobiliários e Fiagros. Medidas começam a valer em diferentes datas de 2027."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "LCI e LCA perdem a isenção do Imposto de Renda em 2027, mas a data da aplicação decide quem continua sem pagar nada",
         "url": "https://www.otempo.com.br/economia/2026/12/20/lci-e-lca-perdem-a-isencao-do-imposto-de-renda-em-2027-mas-a-data-da-aplicacao-decide",
         "source": "O Tempo",
@@ -204,17 +65,74 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Imposto sobre CRIs nos FIIs: novas operações podem render menos, sem corte imediato nos dividendos",
-        "url": "https://acionista.com.br/imposto-cris-fiis-papel/",
-        "source": "Acionista.com.br",
+        "title": "ETFs de renda fixa mais que dobram na B3 com vantagem fiscal para investir no curto prazo",
+        "url": "https://investnews.com.br/investimentos/etfs-de-renda-fixa-mais-que-dobram-na-b3-com-vantagem-fiscal-para-investir-no-curto-prazo/",
+        "source": "InvestNews",
         "date": "2026-12-17",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ1J3UFlhY1dvVDl2dFh6NGVHTkpBQkdhaW5rQU5zZW01aDJoOXdPOU90LUxwNlgzTkREdlh4UnV6LVlrNGFTbnFteG9kcHo5LUx0azByalpiTUl1bV9iX2dNUE1RbUs3SHMyZ1JUdlBHcEZyM2llQVpSVnJGakM1REVkYlE2X0VuX0JxMlVNY3lZdFp2a2pOZ3ViQXdYZDExMWFOMTJUbXdnYm9zR0Y3b2F5V2dtXzlHaWpFSDlhVlIxVTNSZXJoS2Vn0gHPAUFVX3lxTE5PYmtZTWU3dUF6T011eVZMRmNfV2l4NWxvemJ2OVdubkZJcmtTbUJwQjZnZndSNnEwYjNUZDNyQzFzdE15UThObTZIVkV2VjBpQmxCNjBxNGpqVk9LcWZ6OXg2ZFNYNVpKdWpIYjYwc0ZELXMxeXhBLXhRUkJSOU1VQmN3R2xsTEI3T01EOC1fYnNKalpFUFljQngzZlBXejRYQUF2SXVZWHlBdkxyNGVxRHB6bXMtWnlTUlBwNjBfRWJNLTM1ZHlYVnU0NHlkbw?oc=5"
+      ],
+      "contexto": "Os ETFs de renda fixa viraram febre na B3. Entre janeiro e novembro, o dinheiro aplicado nesses fundos saltou de R$ 33,7 bilhões para R$ 76,3 bilhões, alta de 126% em um ano, segundo dados da Bolsa."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "LCI e LCA passam a pagar Imposto de Renda em 2027; veja como ficam os investimentos",
+        "url": "https://www.portalgiro.com/noticia/31526/petropolis/economia/lci-e-lca-passam-a-pagar-imposto-de-renda-em-2027-veja-como-ficam-os-investimentos.html",
+        "source": "Portal GIRO",
+        "date": "2026-12-22",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV0s4NElQaWNkdkY3eHZXYVRTek5NRW03WlR4dG1wSFRqczdxWVFxbG9FZUNsQ0R6djMzN2czTTR4OGUwVnFpUEVYaXBpTmw3ZHBDVGUwQWpaN3hjNnRwYWlDdHJUS2QtR2tITVY4S2xvQ1hYY3JWR3JtZUNmY2dmWEVvTTB4VEMzaUctMWVSQzc5dV9KVUJFOXFMZksyVHNuclk4OHdVdWQ1MDZubmlBRkNiVG8wUXpCbmc3N3dRN3ZfMGdkaGl0M2hWWVZPbVVPRTk1UHJldElucW9sODlsMjRB?oc=5"
+      ]
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Receita libera consulta a R$ 498,5 milhões em restituições do IR nesta terça",
+        "url": "https://exame.com/invest/minhas-financas/receita-libera-consulta-a-r-4985-milhoes-em-restituicoes-do-ir-nesta-terca/",
+        "source": "Exame",
+        "date": "2026-12-22",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3V5b2JaenlPSDU2NGZPNkZtZlJvcUdfc1FSamlrZktwX25qTzd2dEV4eGtKQnRFbjhOanJvVXdQT2hPamRMa3RMMzM4XzU3ZjBxNk4zYXJDVlJZbm1xNmF6cmxEQTBKOVZYbFVzVDBuZEh2WmFpNFFPQzNoT3VCc0ppWEtsdlV0T1QyNFRKYkJtaW1wVGZyb08wZEU4Zkh0WUN2aGtlcVU1UjJxSnN1TndoOFRELVE?oc=5"
+      ],
+      "contexto": ""
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Secretário de Trabuco defende tributação de dividendos do Simples Nacional para reforçar ajuste fiscal",
+        "url": "https://economicnewsbrasil.com.br/2026/12/23/tributacao-dividendos-simples-nacional-samuel-pessoa/",
+        "source": "Economic News Brasil",
+        "date": "2026-12-23",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsX0ZaMUhiRXp3ZGpPMFpyMlZ5bkJpakNUS085b1l4aHYtRTNfb0pZU2Q1cUswWXhrSFBBVXNMLU02TXhodG5GNHlwcmctRkMtanlLUDM1eHUzbjFiMHc?oc=5"
-      ]
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZDd6SWpYa0FObENJOUhacnd3Q1VwRFVaZXFBbk1Xc19iQ1dmc2JuU3FxX0pCeU9mZml6MFl2VnpaWmo4QzVUbm5vVGpQcS1xSW94OTlRRi1qalh2SFlCSFgyenE5ZThnVUh0M1dJQl9DVk9NSnNreGhBWC1ZU0NCdVN3U2FfZnp3Z0laUlVqQmd6UVVFQU1RLW5KY1BtLU0?oc=5"
+      ],
+      "contexto": "Quanto do lucro de uma empresa deve chegar ao bolso de seus sócios e quanto deve contribuir para o equilíbrio das contas públicas? A tributação de dividendos do Simples Nacional integra a agenda de propostas de Samuel Pessôa, anunciado nesta quarta-feira (23/12) por Luiz Carlos Trabuco para comandar a Secretaria de Política Econômica."
     },
     {
       "brandId": "mycapital",
@@ -271,7 +189,7 @@
       "aliases": [
         "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNGhaTHJjalNkRmtUc2lUdFBoR2U5dDgzQmFKZ1JpdTFOVjNBeDU3Sk1lTDM1Y2xQWlFNS204dEVvcEljYW9ZSFVXQ1NnaURmSHF4QVBhVjVHTW5QOXU0R2p1eFhtOVdOemJVOGxGbVBMYVRjX1R4SXBaUU9Ya2NSLUY5WXVjdV9Bc1BrNldZcWdocWx1NlpBWk95WXhPTDFRTldIbTlTanFiZXBBUXJQRF9Pa01oMHdXREIzeXFKZTdvZVcxVFd4QU9laFBFTW50MDJtWE8yRGN5c0xxdUJXYUpVTlRxNTFsUnJGY0ZjSUoxU1VXNDBpTw?oc=5"
       ],
-      "contexto": "Siga o Times Brasil - Licenciado Exclusivo CNBC no Receita Federal arrecada R$ 7,397 bilhões com tributação de lucros e dividendos entre janeiro e novembro de 2026 Publicado 18/12/2026 • 16:42 | Atualizado há 5 dias BREAKING NEWS: Trabuco diz que Lula deu aval aos nomes indicados da equipe econômica e que 'serão oficializados ainda hoje' KEY POINTS Marcelo..."
+      "contexto": "Siga o Times Brasil - Licenciado Exclusivo CNBC no Receita Federal arrecada R$ 7,397 bilhões com tributação de lucros e dividendos entre janeiro e novembro de 2026 Publicado 18/12/2026 • 16:42 | Atualizado há 6 dias Participação na empresa controladora do Golden State Warriors está sendo vendida aproximadamente por US$ 11 bi Petróleo no Mar do Norte divide..."
     },
     {
       "brandId": "mycapital",
@@ -308,7 +226,7 @@
       "aliases": [
         "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWFdQb2p2SFE3dVM1ckZpbm94cUdEV3U2T1NIMEVFMEU0dW9fTTJueU9sdkY3bm5nd3pZSFFEOHdfY09OdVFZQUxBTXpyZlB6WUVJUW1tQ2hyd0VlUTlabG9SRWRtWllQYmlVS3B5UksxSmQ2cHlrVEdWaHdtc0pwNnliSE1WUGxi?oc=5"
       ],
-      "contexto": "Índice de Tópicos A declaração do Imposto de Renda de 2027, que acerta as contas dos rendimentos recebidos ao longo de 2026, será a primeira a cobrar a tributação mínima de quem teve mais de R$ 600 mil no ano. A regra está no artigo 16-A da Lei 15.270, de 26 de novembro de 2025, sancionada pelo presidente Luiz Inácio Lula da Silva, com as assinaturas de..."
+      "contexto": "A declaração do Imposto de Renda de 2027, que acerta as contas dos rendimentos recebidos ao longo de 2026, será a primeira a cobrar a tributação mínima de quem teve mais de R$ 600 mil no ano. A regra está no artigo 16-A da Lei 15.270, de 26 de novembro de 2025, sancionada pelo presidente Luiz Inácio Lula da Silva, com as assinaturas de Fernando Haddad e..."
     },
     {
       "brandId": "mycapital",
@@ -383,8 +301,26 @@
       },
       "aliases": [
         "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMUVuc19ud0V5SnhOTW5LSzlGZmE2bkRqd1RXeXZseWNJYzExRzZVSTI4Nm9IdW0zNEZOVWFqeHRqeU15ejkzajlERFZuSV9uamRFYmxKcFlkdXNsSFFaRll4Z0toVVN2eWN2cEN3NGJXOXEzSkNDRUJKQ21MbUNQaFlnTXNOeWV0RlhtY193UERYRVlEal96cUdRVGhubEtqZlNmM0RDUVVhaEw0b1F1OGVCN05BakM3RV9pMlRaZGRqcnhaME1qNE0wc0xGVm1yWU43VjZ3?oc=5"
+      ]
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Receita Federal abre consulta ao lote residual de restituição do IR nesta terça",
+        "url": "https://fenacon.org.br/noticias/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-ir-nesta-terca/",
+        "source": "Sistema FENACON",
+        "date": "2026-12-21",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1ZhaVNTWkREOXU1S1hzakV2RDZDUmNyQ1VUbEFpMUppVUVxNDhmVVhvTmpYSGV3WTB4dTVrZHBwcUFRMERwTWtieG1JWEZsRjM3VFhyQnk3MnFMSGZmcVFKY2kxZzdPNVlucU5qRk0yU3NWcXQ4T3ZheHNPOEJaTW43TFc4OEpCR3NKX044cWVYeHFQSUV5OW90X0UySmZEeGV5bzBlakxEVzViNE1zRUp3?oc=5"
       ],
-      "contexto": "- 1A Receita Federal abre às 9h desta terça-feira (22) a consulta ao lote residual do IRPF de dezembro de 2026, somando R$ 498.500.863,31 para 141.594 contribuintes. - 2O crédito bancário ocorrerá em 30 de dezembro, destinando R$ 332.272.588,50 a prioridades legais, além de contemplar quem utilizou a Declaração Pré-Preenchida ou recebeu via Pix."
+      "contexto": "Receita Federal abre consulta ao lote residual de restituição do IR nesta terça Lote contempla 141 mil restituições, que somam R$ 498,5 milhões. O pagamento está previsto para o dia 30/12 A Receita Federal libera, a partir das 9h da terça-feira, dia 22/12, a consulta ao lote residual de restituição do Imposto de Renda Pessoa Física (IRPF) referente a..."
     },
     {
       "brandId": "mycapital",
@@ -411,44 +347,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Isenção do Imposto de Renda até R$ 5 mil (Lei 15.270): redutor até R$ 7.350 e declaração 2027",
-        "url": "https://soubrasilia.com/servicos/tabela-ir-2027-isencao-5-mil/",
-        "source": "soubrasilia.com",
-        "date": "2026-12-19",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlSm4yblZhaTl0NThHbVJPUzNMaXZxWThQUDdNanlhRWpyQ3BwYWFnVnlKVkhVX0w1eTZRWkhibjJ3NVY2TUlRRG04MzhUSjFhbmhyb0d3b1JPZ1lCVzVFMlFGNzBrYmdzNjgxTnJQWQ?oc=5"
-      ],
-      "contexto": "Central de Serviços do DF Isenção do Imposto de Renda até R$ 5 mil (Lei 15.270): redutor até R$ 7.350 e declaração 2027 Calculadora da isenção do IR até R$ 5 mil (Lei 15.270/2025) Compare quanto você pagava na tabela anterior com o novo IRRF (isenção total até R$ 5.000 e redutor gradual até R$ 7.350) para CLT ou servidor do GDF. Neste guia3 tópicos A Lei nº..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "ETFs de renda fixa mais que dobram na B3 com vantagem fiscal para investir no curto prazo",
-        "url": "https://investnews.com.br/investimentos/etfs-de-renda-fixa-mais-que-dobram-na-b3-com-vantagem-fiscal-para-investir-no-curto-prazo/",
-        "source": "InvestNews",
-        "date": "2026-12-17",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ1J3UFlhY1dvVDl2dFh6NGVHTkpBQkdhaW5rQU5zZW01aDJoOXdPOU90LUxwNlgzTkREdlh4UnV6LVlrNGFTbnFteG9kcHo5LUx0azByalpiTUl1bV9iX2dNUE1RbUs3SHMyZ1JUdlBHcEZyM2llQVpSVnJGakM1REVkYlE2X0VuX0JxMlVNY3lZdFp2a2pOZ3ViQXdYZDExMWFOMTJUbXdnYm9zR0Y3b2F5V2dtXzlHaWpFSDlhVlIxVTNSZXJoS2Vn0gHPAUFVX3lxTE5PYmtZTWU3dUF6T011eVZMRmNfV2l4NWxvemJ2OVdubkZJcmtTbUJwQjZnZndSNnEwYjNUZDNyQzFzdE15UThObTZIVkV2VjBpQmxCNjBxNGpqVk9LcWZ6OXg2ZFNYNVpKdWpIYjYwc0ZELXMxeXhBLXhRUkJSOU1VQmN3R2xsTEI3T01EOC1fYnNKalpFUFljQngzZlBXejRYQUF2SXVZWHlBdkxyNGVxRHB6bXMtWnlTUlBwNjBfRWJNLTM1ZHlYVnU0NHlkbw?oc=5"
-      ],
-      "contexto": "Os ETFs de renda fixa viraram febre na B3. Entre janeiro e novembro, o dinheiro aplicado nesses fundos saltou de R$ 33,7 bilhões para R$ 76,3 bilhões, alta de 126% em um ano, segundo dados da Bolsa."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "Menos investidores, mais apostas: IA pode mascarar despreparo para riscos em operações sofisticadas na B3",
         "url": "https://valor.globo.com/financas/noticia/2026/12/18/investimentos-sofisticados-avancam-entre-pessoa-fisica-na-b3-mas-ia-pode-mascarar-despreparo.ghtml",
         "source": "Valor Econômico",
@@ -461,6 +359,25 @@
         "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNakYzUTNia010VkpkY0liYUp3a2ZtNEx5RC1MUU9vODR5bV9maG51eWdELVNJU20xMXJqZFlKSVhMQ3pIeDVJdDRWVGs4ZG13aVVvZlJJaTlXdXFtQkJuMGN3ZGJIRE9JeGVNaXpYYjJwMWJ6V3phZTVabllCV2FyTDZOTW10aXAyVHU0bC1HMFhhcGRCUFFyNThxVW9PMkpucWhZcW5CaW84QnZXYXBYQWFIcW1DVHNteEZwWDVXNFBvakNQakI1bnBuNXE5WlUzMEgtMGdDOWktVzFib1VTSGJRUnbSAfMBQVVfeXFMT2xtUW5xelFuZmJiWjJacWpvRkMxQV9oSzI1cm00elVZd1VsZEhnMDVpLWdDLUJZZDhjX200MWJ1SnpHVlZhbUd6MUJPN0FnU245M3BjVVRDMVVEVEREVzlfZ1JjRFVydEFiWlZ2RUpQdThMZUlLRUlKZEZVNm1ZcFJ2RTJ4OWFwOFRwQ2QxcXhNU2Q3WG51TGd4aF9uZkE5UnJ1cDdQT0k2MHNLSzh5bURnb2ZvWmlBRUV6SXVTS1RWOW1RMWxhTXMyTVhPd3FjNlZ3dWlvbF9IU3FzeGttTjkxOHJNY3haWUc1QnhXX3lCeV9R?oc=5"
       ],
       "contexto": "Menos investidores, mais apostas: IA pode mascarar despreparo para riscos em operações sofisticadas na B3 Expansão das negociações ocorreu apesar da redução da base de investidores pessoa física, tanto em derivativos quanto em BDRs Atualizado Nem mesmo os juros elevados e a maior atratividade da renda fixa foram suficientes para conter o avanço de operações..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Tem conta parada na Bolsa? B3 prevê cobrança de até R$ 48; confira as tarifas de 2027",
+        "url": "https://guiadoinvestidor.com.br/noticias/tem-conta-parada-na-bolsa-b3-preve-cobranca-de-ate-r-48-confira-as-tarifas-de-2027/",
+        "source": "Guia do Investidor",
+        "date": "2026-12-23",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdExfV1VkNkhDY2xvN2tnYWM0OWlSelpJR0pGQkZmYi1RejhnVlg2cDRhNjl4NDRsdjFpYVQ4U0thN29vcGxLREhKWVJocldnYW9GZHVqY2dnVWZrYTdzOFFYTkYxWUFqbDlNT1M1MTFud0xsRS00eWNTc2FHckhRTkFjeld2dmVseXE5TlowRU5pdmlpOUk2YTdNMzJXa1NkTkFiSXB4ZjVfT0NLNWpjXzR2aURxUEQ0TmNTTGxITmlSdw?oc=5"
+      ],
+      "contexto": "A B3 (B3SA3) implementará uma nova política de tarifação de renda variável a partir de 4 de janeiro de 2027. As mudanças atingem operações com ações, fundos imobiliários (FIIs), ETFs, BDRs e empréstimos de ativos."
     },
     {
       "brandId": "mycapital",
@@ -518,24 +435,6 @@
         "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ3JkQnYtYTYzR2RyWFlldzZVVUlaRGVwQmttVlh3V3JoY29rc19LT0JjQmttal9jVTI1MHNEYk9oeC0zOU1lXzNSVUJzSi1nTkdPSE9XaTJhclAwWlRuU0tsSXFIS2doM3dNZXVXMHFRT3ZxbHpUMUpzdVNtMVpOZUdHbTYyRV9kSEM4UGk0NHY3RkxWYVdCd0Y2SlZGV1pNRWpDRlVLT1kzY09PU3F3b1Z0T1NBMl9qLXA0?oc=5"
       ],
       "contexto": "A gestora Buena Vista Capital lançou na B3, em São Paulo, no dia 16 de dezembro de 2026, o fundo de índice MOND11, estruturado com cota inicial fixada em R$ 50. O produto financeiro opera atrelado ao Bloomberg Multi-Thematic Total Return Index (BMULTIT), indicador que seleciona 50 companhias sediadas em 11 países e condiciona a entrada das ações à atuação..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Tesouro Reserva: o que é, quanto rende e como investir no novo título atrelado à Selic",
-        "url": "https://investalk.bb.com.br/noticias/mercado/tesouro-reserva-o-que-e-quanto-rende-e-como-investir-no-novo-titulo-atrelado-a-selic",
-        "source": "InvesTalk",
-        "date": "2026-12-17",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWnJoYWhmSmVlSWFsMk5sRDdZcEpaQUFGZktXY2p1cndqNmhsUGozZFZvMVktX1E3cTVPdTNhTXQtelVnTTI3UlQxQWhoNzJxaW15TGdoT0wyR3lhcjFFb2k4YlFfencwaWZ5MXdMZjlJUGJ1LTJlTm8yLTg5eDRZSmRVaHoxYV9UUDY3M3hCOXBCa0dPQlltbkZSR0QzbVZlWEZCRkVWNGVvT2JXTktYR29GV3JYbzM1T0x0akpLcVBPcXU1SHBjMg?oc=5"
-      ]
     }
   ],
   "avisos": [
