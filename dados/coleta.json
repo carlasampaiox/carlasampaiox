@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-24T16:23:22+00:00",
+  "geradoEm": "2026-12-25T16:28:53+00:00",
   "fonte": "coletor (GitHub Actions)",
   "itens": [
     {
@@ -46,6 +46,25 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
+        "title": "Como declarar ações no Imposto de Renda sem erros",
+        "url": "https://oespecialista.safra.com.br/declarar-acoes-imposto-de-renda/",
+        "source": "Safra",
+        "date": "2026-12-18",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1cEk3M1JYTmxmVVJocFZhS09pZkQxMDVrN1R0eVhzOHNWejVnekx6aWNzdHNtVlRCdUpvaHRRUXJFUnlubFV1NWI1LU55aVB2dWtHTjJWaHQ3SFM3RTV5bDhhMllPaEplcHZMeWF2T3o0NGJFY3c?oc=5"
+      ],
+      "contexto": "Como declarar ações no Imposto de Renda e evitar risco de malha fina Investidor precisa separar posição em custódia, rendimentos recebidos e resultados das operações. A organização mensal de notas de corretagem, informes e DARFs é o principal instrumento para declarar corretamente Declarar investimentos em ações no Imposto de Renda exige mais do que..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
         "title": "LCI e LCA perdem a isenção do Imposto de Renda em 2027, mas a data da aplicação decide quem continua sem pagar nada",
         "url": "https://www.otempo.com.br/economia/2026/12/20/lci-e-lca-perdem-a-isencao-do-imposto-de-renda-em-2027-mas-a-data-da-aplicacao-decide",
         "source": "O Tempo",
@@ -65,36 +84,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "ETFs de renda fixa mais que dobram na B3 com vantagem fiscal para investir no curto prazo",
-        "url": "https://investnews.com.br/investimentos/etfs-de-renda-fixa-mais-que-dobram-na-b3-com-vantagem-fiscal-para-investir-no-curto-prazo/",
-        "source": "InvestNews",
-        "date": "2026-12-17",
+        "title": "Tributação de dividendos pode redefinir estratégias de investimento em 2027",
+        "url": "https://paraibatotal.com.br/2026/12/24/tributacao-de-dividendos-pode-redefinir-estrategias-de-investimento-em-2027/",
+        "source": "Paraíba Total",
+        "date": "2026-12-24",
         "tag": "IR",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ1J3UFlhY1dvVDl2dFh6NGVHTkpBQkdhaW5rQU5zZW01aDJoOXdPOU90LUxwNlgzTkREdlh4UnV6LVlrNGFTbnFteG9kcHo5LUx0azByalpiTUl1bV9iX2dNUE1RbUs3SHMyZ1JUdlBHcEZyM2llQVpSVnJGakM1REVkYlE2X0VuX0JxMlVNY3lZdFp2a2pOZ3ViQXdYZDExMWFOMTJUbXdnYm9zR0Y3b2F5V2dtXzlHaWpFSDlhVlIxVTNSZXJoS2Vn0gHPAUFVX3lxTE5PYmtZTWU3dUF6T011eVZMRmNfV2l4NWxvemJ2OVdubkZJcmtTbUJwQjZnZndSNnEwYjNUZDNyQzFzdE15UThObTZIVkV2VjBpQmxCNjBxNGpqVk9LcWZ6OXg2ZFNYNVpKdWpIYjYwc0ZELXMxeXhBLXhRUkJSOU1VQmN3R2xsTEI3T01EOC1fYnNKalpFUFljQngzZlBXejRYQUF2SXVZWHlBdkxyNGVxRHB6bXMtWnlTUlBwNjBfRWJNLTM1ZHlYVnU0NHlkbw?oc=5"
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU1dTSWdZQWQ0X1VxbTFNTGNPQW5lelJSSHQtcW1pNk1GX0RHdEtfd1VIMHEwMHczcE5CZnoxT0NRNkNEWjc5bXFla1Faa3VERHkzdXMyYWZDWGs3N0xpNXVkaEtsdTBXWXEzUzBjNzd4cG9DeFhzR0NiWkw3THlSQmZPRmt6bk5PaWZ6NEhMOVZhRDVhR1NGLUFlaWpOM0k1UTVnZnROal9kRTEyZ1ZZd2lGNTBCUQ?oc=5"
       ],
-      "contexto": "Os ETFs de renda fixa viraram febre na B3. Entre janeiro e novembro, o dinheiro aplicado nesses fundos saltou de R$ 33,7 bilhões para R$ 76,3 bilhões, alta de 126% em um ano, segundo dados da Bolsa."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "LCI e LCA passam a pagar Imposto de Renda em 2027; veja como ficam os investimentos",
-        "url": "https://www.portalgiro.com/noticia/31526/petropolis/economia/lci-e-lca-passam-a-pagar-imposto-de-renda-em-2027-veja-como-ficam-os-investimentos.html",
-        "source": "Portal GIRO",
-        "date": "2026-12-22",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV0s4NElQaWNkdkY3eHZXYVRTek5NRW03WlR4dG1wSFRqczdxWVFxbG9FZUNsQ0R6djMzN2czTTR4OGUwVnFpUEVYaXBpTmw3ZHBDVGUwQWpaN3hjNnRwYWlDdHJUS2QtR2tITVY4S2xvQ1hYY3JWR3JtZUNmY2dmWEVvTTB4VEMzaUctMWVSQzc5dV9KVUJFOXFMZksyVHNuclk4OHdVdWQ1MDZubmlBRkNiVG8wUXpCbmc3N3dRN3ZfMGdkaGl0M2hWWVZPbVVPRTk1UHJldElucW9sODlsMjRB?oc=5"
-      ]
+      "contexto": "Tributação de dividendos pode redefinir estratégias de investimento em 2027 Receita Federal arrecadou R$ 7,4 bilhões até novembro, enquanto estimativa do governo para o ano foi reduzida de R$ 29 bilhões para R$ 10,5 bilhões. 24 de dezembro de 2026 A projeção de arrecadação da Receita Federal com a tributação de lucros e dividendos em 2026 foi reduzida, em..."
     },
     {
       "brandId": "mycapital",
@@ -159,37 +160,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Taxação de dividendos arrecada só um quarto do previsto para compensar isenção do IR",
-        "url": "https://www.ocafezinho.com/2026-12-18/taxacao-de-dividendos-arrecada-so-um-quarto-do-previsto-para-compensar-isencao-do-ir/",
-        "source": "O Cafezinho",
-        "date": "2026-12-19",
+        "title": "Reforma Tributária: cobrança dos novos impostos é adiada para março de 2027",
+        "url": "https://www.oliberal.com/brasil/reforma-tributaria-cobranca-dos-novos-impostos-e-adiada-para-marco-de-2027-1.1207118",
+        "source": "O Liberal",
+        "date": "2026-12-24",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcjZLUlk3TGRVZEhWX2FFVFExTzYtOVJqTXVxTEVkTS1QeTJ5Y0c4NWY3Q0ZhQ2h4U3RES1dfYWRVRml2eWt0R2tjdzd3aHFDb0pKYWd5WmVOa1JFc3lEVFJUNnlYVnp2ZkJUbWhTaVFRdzdhQzU1YTFHZkc4UnF2QV9EdGhWWmpqbm5KdVl0S21VeV9LQWxlSnFfdWtqNS1vajlXd1NoUEtBUVo0dWJkTGRTVGxvdVJPSXZ5T2l5bTHSAcYBQVVfeXFMTThMN0ZWaU04NVVPVk5DNm1WZGtucUNPanRNVGFWSG9JMkowQVdqLXBPN2Q4TkNtdWJiU19ZQWJpajV6Zk5JNm5nd3hwLTRKVDU3NUFiMFFWbWJTeXdrVTFTVzJUeElaYU1zaWx5eW1UdkE0Sm5ER1Q5RmVtRUVidjRxTmR4NWpHcDQtM2xCWDhBeTk3V001UnFZSGJMRFJReXM4SnlEQktWRy1sRDBjQ2Y5MnRiSC1DV3RaM3RIWU1GaW1uUVZ3?oc=5"
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMFFfMjFWM1RZYkhaZ0NYZzhMeGc1dmNPWnVrSzdFQ2pIcTZ1RFEzam45eGxxY2FNNHh3VUJqNzlOSXZfUWFZd0ZMWlkxcDByVDRWWjRVNVpKaGZPeFVzLUtHSk1rejYyNjZ3N0hTZnRaNEVNVkZaNHhGWXBGYXBwOUh4UXpzQkUtMTYzZ2psMWROWGFvUTFrc25RbGlCWHN2UUQxdl9ydVc0RDlROFItSkxnZnR3a1U?oc=5"
       ],
-      "contexto": "A taxação de lucros e dividendos criada para compensar a isenção do Imposto de Renda arrecadou R$ 7,4 bilhões até novembro, cerca de um quarto do que o governo previa para 2026. A Receita Federal divulgou os números nesta sexta-feira (18)."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Receita Federal arrecada R$ 7,397 bilhões com tributação de lucros e dividendos entre janeiro e novembro de 2026",
-        "url": "https://timesbrasil.com.br/brasil/economia-brasileira/receita-federal-arrecada-r-7397-bilhoes-com-tributacao-de-lucros-e-dividendos-entre-janeiro-e-novembro-de-2026/",
-        "source": "Times Brasil | CNBC",
-        "date": "2026-12-18",
-        "tag": "Dividendos",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNGhaTHJjalNkRmtUc2lUdFBoR2U5dDgzQmFKZ1JpdTFOVjNBeDU3Sk1lTDM1Y2xQWlFNS204dEVvcEljYW9ZSFVXQ1NnaURmSHF4QVBhVjVHTW5QOXU0R2p1eFhtOVdOemJVOGxGbVBMYVRjX1R4SXBaUU9Ya2NSLUY5WXVjdV9Bc1BrNldZcWdocWx1NlpBWk95WXhPTDFRTldIbTlTanFiZXBBUXJQRF9Pa01oMHdXREIzeXFKZTdvZVcxVFd4QU9laFBFTW50MDJtWE8yRGN5c0xxdUJXYUpVTlRxNTFsUnJGY0ZjSUoxU1VXNDBpTw?oc=5"
-      ],
-      "contexto": "Siga o Times Brasil - Licenciado Exclusivo CNBC no Receita Federal arrecada R$ 7,397 bilhões com tributação de lucros e dividendos entre janeiro e novembro de 2026 Publicado 18/12/2026 • 16:42 | Atualizado há 6 dias Participação na empresa controladora do Golden State Warriors está sendo vendida aproximadamente por US$ 11 bi Petróleo no Mar do Norte divide..."
+      "contexto": "O início da cobrança dos novos tributos sobre o consumo, previstos na Reforma Tributária, foi adiado para 1º de março de 2027. A decisão foi homologada nesta segunda-feira (21) pelo ministro Dias Toffoli, do Supremo Tribunal Federal (STF), após acordo entre o governo federal, o Comitê Gestor do Imposto sobre Bens e Serviços (IBS) e representantes do setor..."
     },
     {
       "brandId": "mycapital",
@@ -234,6 +216,25 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
+        "title": "Imposto sobre dividendos deve arrecadar menos de 30% da previsão inicial em 2026",
+        "url": "https://portaldozacarias.com.br/site/noticia/imposto-sobre-dividendos-deve-arrecadar-menos-de-30--da-previsao-inicial-em-2026/",
+        "source": "Portal do Zacarias",
+        "date": "2026-12-23",
+        "tag": "Dividendos",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWHZsNEN1LVlKbmZ2S2IwSFVfcGhtMnc3V3RwaGdpbEo5TTRITWVmMnVaS18tQUVOLXc3N05mUFhSeFJteHZlak9CVkQ1MV9yZzlfbDQtQTZ1LUtJVHQ3WWpWYzZ1d1BHa1FkWXNENG1DX0QyN3BvZHZUVmhBMHZWbEpKZ0FJLXNUWVBtUDlqNlVqOTkyQ1NHY21KcHJiREVHTUlYUE85b0xabVBncW1WNHRGZFMyV0N6M2xMbnRDUXNNUVBR?oc=5"
+      ],
+      "contexto": "Levantamento aponta que a nova tributação deve gerar R$ 8,8 bilhões, muito abaixo dos R$ 29,9 bilhões estimados inicialmente pelo governo federal A nova tributação sobre lucros e dividendos deve terminar 2026 com uma arrecadação bastante inferior à expectativa inicial do governo federal. Um levantamento da Finance Consultoria estima que a cobrança renderá..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
         "title": "Receita Federal abre consulta ao lote de restituição do IRPF para quem caiu na malha fina",
         "url": "https://www.bemparana.com.br/noticias/economia/receita-federal-abre-consulta-ao-lote-de-restituicao-do-irpf-para-quem-caiu-na-malha-fina/",
         "source": "Bem Paraná",
@@ -246,25 +247,6 @@
         "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTDBlTFRmbnVydmRGd1NZVDZxRDUtMDkzUHJhYlVYQWE3RHJNMDZ0TzlEaGRIRlhFRnZVTkkwRVNBUHdkaFR5b05XXzZTaExXLU94ZlBjeUFURVMwUjdDOXdtbmdLVUY5eHhrX0xwdXkwYkZDMVNrYWV1bXQ0THdCQ0lGd1hlOUlBdTJUc1RHTkZVN3h2VUJ3bnRSWW4tVDZweTFfNTk4ZTgtUFp6VnBZRFdDck1GSDJaNzdmczVsV1VETkotWWkzdTVhTWFvRnJoWmc00gHYAUFVX3lxTE9KT0lBN0RDcUI4OWRtVDhRNFhrSkpPRjVsUWRUSzhNNVpON2w5OGw3UFhZOGJyOTlBWGtHTHVqTUtxVzAtd1VCSUtvVHRyam8tcWVPZUsxdFhVTWpkTk5QYUFqVGVEbjFxU1FOaUphOUZ1dHJzSFVaS3poanpmc1BPYWNJaHZESl9qUmNuVmMwUXJGSS0ySmVseE13VHVYbmRDMVMtSFZ6Y19wYUVaX3VsNmppbHNkVGYwbzVNR0t3LWh5WlctVmxHZzZDQkxsQWlHdGdTUmpmMg?oc=5"
       ],
       "contexto": "Se você é um dos cerca de 141 mil contribuintes brasileiros que caíram na malha fina do Imposto de Renda Pessoa Física (IRPF) em 2026, e regularizou as pendências com o Fisco, já pode saber se receberá restituição. A Receita Federal liberou, às 10 horas desta terça-feira (22), a consulta ao lote da malha fina de dezembro."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Receita Federal libera consulta ao lote da malha fina do Imposto de Renda e 141 mil contribuintes podem receber restituição",
-        "url": "https://www.bra1.com.br/economia/id-756396/receita_federal_libera_consulta_ao_lote_da_malha_fina_do_imposto_de_renda_e_141_mil_contribuintes_podem_receber_restituicao",
-        "source": "bra1.com.br",
-        "date": "2026-12-22",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTnhjWFg5NmhKMDl0d3RwV3BVZ2NYdkdCZ0VfUjB6TFNBbXlPS0dKbDBjbWNXa2tFdVJUa3Z6aFZKSFhEdFVSMmFLSEQ2cGNtVVh6NjFrRTRKa1RHOUNjX21OdTg2TEhpRnFSV2ZYVUQ0Wk4zVmNJSktLVHo3dE9JOEF4TTNzLTJCVlpwNGlDNUM2cTdwTS1TZzcyU1hTUVZjQXZyd1ZSVUM1TkhoMWN1LXNjNUF4VkpNa2cyeGxzaHF3b0ltM3EwZUcxZHdoUUloVG5YU0dXQmRpRmg3QWRLTXZLN3RjVlUtVE9seFpSendYLUZWNjQ3WTd3?oc=5"
-      ],
-      "contexto": "A Receita Federal abriu a consulta ao lote residual da malha fina do Imposto de Renda de dezembro. Cerca de 141 mil contribuintes que regularizaram pend�ncias com o Fisco podem receber R$ 498,5 milh�es em restitui��o, com pagamento previsto para 30 de dezembro."
     },
     {
       "brandId": "mycapital",
@@ -291,6 +273,24 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
+        "title": "Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 nesta terça-feira (22)",
+        "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/22/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22.html",
+        "source": "Contadores.cnt.br",
+        "date": "2026-12-22",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSFk4MUZVV3FMNm1aa3MzQmJ5MVEzR2hEdWdHcEFvb3dXOGFkb0NSNkVzZEtmOUtnMVBZVTZDZHU4WVVhSmpyMG8yS1JSdTVOc3RibmstdXhDbEtUSUo3WWNUemRTYm9UUEtYRzZsM3FBUFBSQzZnVWNDQWo5enJRSjdaZHBJY0ZtNHFDRXF2QUhXbVgxeGc4OTdzcjdnVlRDbEJvZk5WQ2xpVk42VlY5S3dhQkZPcW45RTJlVjdGdHM2dmJnb0ZMSXk5aUQ0QzZFV01SN3d3dmdLUzBOSjNNTjA0T1BVUXpoQjRmUG9UcG8?oc=5"
+      ]
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
         "title": "Receita Federal libera consulta ao lote residual de restituição do IRPF de R$ 498,5 milhões; veja se você está entre os 141 mil contribuintes contemplados",
         "url": "https://ndmais.com.br/economia/financas-pessoais/receita-federal-libera-consulta-ao-lote-residual-de-restituicao-do-irpf-de-r-4985-milhoes/",
         "source": "ND Mais",
@@ -301,26 +301,8 @@
       },
       "aliases": [
         "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMUVuc19ud0V5SnhOTW5LSzlGZmE2bkRqd1RXeXZseWNJYzExRzZVSTI4Nm9IdW0zNEZOVWFqeHRqeU15ejkzajlERFZuSV9uamRFYmxKcFlkdXNsSFFaRll4Z0toVVN2eWN2cEN3NGJXOXEzSkNDRUJKQ21MbUNQaFlnTXNOeWV0RlhtY193UERYRVlEal96cUdRVGhubEtqZlNmM0RDUVVhaEw0b1F1OGVCN05BakM3RV9pMlRaZGRqcnhaME1qNE0wc0xGVm1yWU43VjZ3?oc=5"
-      ]
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Receita Federal abre consulta ao lote residual de restituição do IR nesta terça",
-        "url": "https://fenacon.org.br/noticias/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-ir-nesta-terca/",
-        "source": "Sistema FENACON",
-        "date": "2026-12-21",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1ZhaVNTWkREOXU1S1hzakV2RDZDUmNyQ1VUbEFpMUppVUVxNDhmVVhvTmpYSGV3WTB4dTVrZHBwcUFRMERwTWtieG1JWEZsRjM3VFhyQnk3MnFMSGZmcVFKY2kxZzdPNVlucU5qRk0yU3NWcXQ4T3ZheHNPOEJaTW43TFc4OEpCR3NKX044cWVYeHFQSUV5OW90X0UySmZEeGV5bzBlakxEVzViNE1zRUp3?oc=5"
       ],
-      "contexto": "Receita Federal abre consulta ao lote residual de restituição do IR nesta terça Lote contempla 141 mil restituições, que somam R$ 498,5 milhões. O pagamento está previsto para o dia 30/12 A Receita Federal libera, a partir das 9h da terça-feira, dia 22/12, a consulta ao lote residual de restituição do Imposto de Renda Pessoa Física (IRPF) referente a..."
+      "contexto": "- 1A Receita Federal abre às 9h desta terça-feira (22) a consulta ao lote residual do IRPF de dezembro de 2026, somando R$ 498.500.863,31 para 141.594 contribuintes. - 2O crédito bancário ocorrerá em 30 de dezembro, destinando R$ 332.272.588,50 a prioridades legais, além de contemplar quem utilizou a Declaração Pré-Preenchida ou recebeu via Pix."
     },
     {
       "brandId": "mycapital",
@@ -347,6 +329,25 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
+        "title": "Isenção do Imposto de Renda até R$ 5 mil (Lei 15.270): redutor até R$ 7.350 e declaração 2027",
+        "url": "https://soubrasilia.com/servicos/tabela-ir-2027-isencao-5-mil/",
+        "source": "soubrasilia.com",
+        "date": "2026-12-19",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlSm4yblZhaTl0NThHbVJPUzNMaXZxWThQUDdNanlhRWpyQ3BwYWFnVnlKVkhVX0w1eTZRWkhibjJ3NVY2TUlRRG04MzhUSjFhbmhyb0d3b1JPZ1lCVzVFMlFGNzBrYmdzNjgxTnJQWQ?oc=5"
+      ],
+      "contexto": "Central de Serviços do DF Isenção do Imposto de Renda até R$ 5 mil (Lei 15.270): redutor até R$ 7.350 e declaração 2027 Calculadora da isenção do IR até R$ 5 mil (Lei 15.270/2025) Compare quanto você pagava na tabela anterior com o novo IRRF (isenção total até R$ 5.000 e redutor gradual até R$ 7.350) para CLT ou servidor do GDF. Neste guia3 tópicos A Lei nº..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
         "title": "Menos investidores, mais apostas: IA pode mascarar despreparo para riscos em operações sofisticadas na B3",
         "url": "https://valor.globo.com/financas/noticia/2026/12/18/investimentos-sofisticados-avancam-entre-pessoa-fisica-na-b3-mas-ia-pode-mascarar-despreparo.ghtml",
         "source": "Valor Econômico",
@@ -359,6 +360,25 @@
         "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNakYzUTNia010VkpkY0liYUp3a2ZtNEx5RC1MUU9vODR5bV9maG51eWdELVNJU20xMXJqZFlKSVhMQ3pIeDVJdDRWVGs4ZG13aVVvZlJJaTlXdXFtQkJuMGN3ZGJIRE9JeGVNaXpYYjJwMWJ6V3phZTVabllCV2FyTDZOTW10aXAyVHU0bC1HMFhhcGRCUFFyNThxVW9PMkpucWhZcW5CaW84QnZXYXBYQWFIcW1DVHNteEZwWDVXNFBvakNQakI1bnBuNXE5WlUzMEgtMGdDOWktVzFib1VTSGJRUnbSAfMBQVVfeXFMT2xtUW5xelFuZmJiWjJacWpvRkMxQV9oSzI1cm00elVZd1VsZEhnMDVpLWdDLUJZZDhjX200MWJ1SnpHVlZhbUd6MUJPN0FnU245M3BjVVRDMVVEVEREVzlfZ1JjRFVydEFiWlZ2RUpQdThMZUlLRUlKZEZVNm1ZcFJ2RTJ4OWFwOFRwQ2QxcXhNU2Q3WG51TGd4aF9uZkE5UnJ1cDdQT0k2MHNLSzh5bURnb2ZvWmlBRUV6SXVTS1RWOW1RMWxhTXMyTVhPd3FjNlZ3dWlvbF9IU3FzeGttTjkxOHJNY3haWUc1QnhXX3lCeV9R?oc=5"
       ],
       "contexto": "Menos investidores, mais apostas: IA pode mascarar despreparo para riscos em operações sofisticadas na B3 Expansão das negociações ocorreu apesar da redução da base de investidores pessoa física, tanto em derivativos quanto em BDRs Atualizado Nem mesmo os juros elevados e a maior atratividade da renda fixa foram suficientes para conter o avanço de operações..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "A B3 vai funcionar hoje? Confira os horários da bolsa de valores no Natal e Ano Novo",
+        "url": "https://bitnoticias.com.br/mercado/natal-interrompe-negocios-b3-cripto-mantem-operacoes/",
+        "source": "BitNotícias",
+        "date": "2026-12-24",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdjdjWFJVNmNDNUlwc3FYbUprRVRBY1JtdE1WWDFDLTVnejFueE00c3RkT2RobHJiWnFlSjNwdGs2b3pXZTU0MUpjTjFEeG1GcUlucTJuV1BWNzIyTGlmaEdOQXdHZUZibTdyRVVLQzRPanU4c0x6RTh6WldlQ2tfdkpXbmVvZ0U2QWdya3M0emZtZw?oc=5"
+      ],
+      "contexto": "- B3 não terá negociações nos dias 24, 25 e 31 de dezembro e 1º de janeiro. - Último pregão de 2026 acontecerá na quarta-feira, 30 de dezembro."
     },
     {
       "brandId": "mycapital",
@@ -385,25 +405,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Descubra agora 3 ETFs que pagam dividendos mensais",
-        "url": "https://www.nordinvestimentos.com.br/blog/etf-dividendos/",
-        "source": "Nord Investimentos",
-        "date": "2026-12-22",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZSHB2Y0xtbE4zU19qVEthb3c4ckdHTGktT1l4VnphSEN3VHBDZEgxQlRFcWI1UVlMdjVoTHhLb1ZrdmJOX3hkbU1ScVhNbkFnY2RjWXhteGt6dkwxM0FmeVNkaGdEUWRs0gFuQVVfeXFMUDJ5dEZIOE1qdWRYd1RfcGhLemk0dVM2Y25ERjZIX3RsS1d5TUpHU2hxYUdUY1dmNlRWcjVjdkNoY3Zfdy1pMS16a0JLdkNoOHZ0VmxfUFZJTUFQMGdEX3Z3ZTRLTTNRb3VHN0U5QUE?oc=5"
-      ],
-      "contexto": "Descubra agora 3 ETFs que pagam dividendos mensais Os ETFs que pagam dividendos mensais vêm ganhando espaço entre investidores que buscam renda recorrente na Bolsa sem precisar montar uma carteira de ações por conta própria. A proposta é simples: investir em um único ativo negociado em Bolsa e receber proventos de forma periódica."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "Estoque de CDBs supera R$ 3 trilhões pela primeira vez e chega a R$ 3,107 trilhões, diz B3",
         "url": "https://bpmoney.com.br/mercado/renda-fixa/cdbs-superam-3-trilhoes-30-por-cento-renda-fixa-b3/",
         "source": "BPMoney",
@@ -416,25 +417,6 @@
         "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTmkxZzR6YmFKX0tIQWtqYmtNWEpGWjJhQWdQYUZEOVNEWllZbU4zZGpnZl9SdGZRWWJTS3Q4bTRoekN5dDJJczMwbHJRQ0VxOU5mbjhESThjNWJlbWJMdG1yVExEdjFJSU8yR2ROcmRPZl9xdXIzMENBQk9aNlh2V3NreC1YQ0pBdTZ4azhCWjFSZG5Oc0I3Rw?oc=5"
       ],
       "contexto": "Resumo - Estoque de CDBs atingiu R$ 3,107 trilhões em novembro, segundo a B3 - Produto cresceu 10,6% em 12 meses, R$ 298 bilhões a mais - CDBs respondem por cerca de 30% da renda fixa registrada na B3 - Renda fixa total passou de R$ 10 trilhões e chegou a R$ 10,342 tri - LCIs subiram 13,7%, enquanto LCAs recuaram 6,6% em 12 meses - LCD teve o maior..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Buena Vista Capital lista ETF MOND11 na B3 com foco em multitemas globais e cota de R$ 50",
-        "url": "https://brasilinovador.com.br/buena-vista-capital-lista-etf-mond11-na-b3-com-foco-em-multitemas-globais-e-cota-de-r-50/",
-        "source": "Brasil Inovador",
-        "date": "2026-12-21",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ3JkQnYtYTYzR2RyWFlldzZVVUlaRGVwQmttVlh3V3JoY29rc19LT0JjQmttal9jVTI1MHNEYk9oeC0zOU1lXzNSVUJzSi1nTkdPSE9XaTJhclAwWlRuU0tsSXFIS2doM3dNZXVXMHFRT3ZxbHpUMUpzdVNtMVpOZUdHbTYyRV9kSEM4UGk0NHY3RkxWYVdCd0Y2SlZGV1pNRWpDRlVLT1kzY09PU3F3b1Z0T1NBMl9qLXA0?oc=5"
-      ],
-      "contexto": "A gestora Buena Vista Capital lançou na B3, em São Paulo, no dia 16 de dezembro de 2026, o fundo de índice MOND11, estruturado com cota inicial fixada em R$ 50. O produto financeiro opera atrelado ao Bloomberg Multi-Thematic Total Return Index (BMULTIT), indicador que seleciona 50 companhias sediadas em 11 países e condiciona a entrada das ações à atuação..."
     }
   ],
   "avisos": [
