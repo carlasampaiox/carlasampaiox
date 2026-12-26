@@ -7,35 +7,35 @@
       "subindo": [
         {
           "busca": "extrato inss para imposto de renda 2023",
-          "valor": "Breakout"
+          "valor": "+2,550%"
+        },
+        {
+          "busca": "valor minimo para declaração de imposto de renda 2026",
+          "valor": "+1,400%"
         },
         {
           "busca": "lci e lca tem imposto de renda",
           "valor": "+160%"
         },
         {
+          "busca": "declaração de imposto de renda 2027",
+          "valor": "+150%"
+        },
+        {
           "busca": "imposto de renda 2027",
           "valor": "+150%"
         },
         {
-          "busca": "declaração de imposto de renda 2027",
-          "valor": "+140%"
-        },
-        {
-          "busca": "tabela imposto de renda 2027",
-          "valor": "+110%"
+          "busca": "cdb paga imposto de renda",
+          "valor": "+120%"
         },
         {
           "busca": "pgbl imposto de renda",
-          "valor": "+100%"
+          "valor": "+90%"
         },
         {
-          "busca": "tabela progressiva do imposto de renda",
+          "busca": "tabela imposto de renda 2027",
           "valor": "+70%"
-        },
-        {
-          "busca": "calculadora imposto de renda 2026",
-          "valor": "+50%"
         }
       ],
       "top": [
@@ -45,11 +45,11 @@
         },
         {
           "busca": "declaração imposto de renda",
-          "valor": 91
+          "valor": 93
         },
         {
           "busca": "declaração de imposto de renda",
-          "valor": 91
+          "valor": 93
         },
         {
           "busca": "meu imposto de renda",
@@ -57,14 +57,14 @@
         },
         {
           "busca": "declarar imposto de renda",
-          "valor": 77
+          "valor": 78
         },
         {
           "busca": "pagar imposto de renda",
-          "valor": 53
+          "valor": 52
         },
         {
-          "busca": "imposto de renda restituição",
+          "busca": "restituição imposto de renda",
           "valor": 49
         },
         {
@@ -74,28 +74,24 @@
       ],
       "interesse": [
         {
-          "data": "2026-12-18T00:00:00+00:00",
-          "valor": 76
-        },
-        {
           "data": "2026-12-19T00:00:00+00:00",
-          "valor": 47
+          "valor": 46
         },
         {
           "data": "2026-12-20T00:00:00+00:00",
-          "valor": 43
+          "valor": 42
         },
         {
           "data": "2026-12-21T00:00:00+00:00",
-          "valor": 74
+          "valor": 75
         },
         {
           "data": "2026-12-22T00:00:00+00:00",
-          "valor": 76
+          "valor": 75
         },
         {
           "data": "2026-12-23T00:00:00+00:00",
-          "valor": 64
+          "valor": 63
         },
         {
           "data": "2026-12-24T00:00:00+00:00",
@@ -103,7 +99,11 @@
         },
         {
           "data": "2026-12-25T00:00:00+00:00",
-          "valor": 32
+          "valor": 34
+        },
+        {
+          "data": "2026-12-26T00:00:00+00:00",
+          "valor": 36
         }
       ]
     },
@@ -116,31 +116,23 @@
         },
         {
           "busca": "emissão de darf pessoa física",
-          "valor": "+4,600%"
-        },
-        {
-          "busca": "gerar darf mei",
-          "valor": "+200%"
+          "valor": "+3,150%"
         },
         {
           "busca": "darf 3208",
-          "valor": "+190%"
+          "valor": "+300%"
         },
         {
-          "busca": "recalcular darf",
-          "valor": "+110%"
+          "busca": "darf procuradoria",
+          "valor": "+200%"
         },
         {
-          "busca": "darf 2172",
-          "valor": "+100%"
+          "busca": "atualizar darf",
+          "valor": "+80%"
         },
         {
-          "busca": "darf rfb",
-          "valor": "+90%"
-        },
-        {
-          "busca": "darf bb",
-          "valor": "+70%"
+          "busca": "como pagar darf sem codigo de barras",
+          "valor": "+50%"
         }
       ],
       "top": [
@@ -150,38 +142,34 @@
         },
         {
           "busca": "pagar darf",
-          "valor": 95
+          "valor": 98
         },
         {
           "busca": "darf imposto de renda",
-          "valor": 72
-        },
-        {
-          "busca": "codigo darf",
-          "valor": 70
+          "valor": 76
         },
         {
           "busca": "pagamento darf",
           "valor": 70
         },
         {
-          "busca": "receita federal darf",
-          "valor": 60
+          "busca": "codigo darf",
+          "valor": 68
         },
         {
-          "busca": "darf inss",
-          "valor": 54
+          "busca": "receita federal darf",
+          "valor": 59
         },
         {
           "busca": "mei darf",
-          "valor": 53
+          "valor": 57
+        },
+        {
+          "busca": "darf inss",
+          "valor": 56
         }
       ],
       "interesse": [
-        {
-          "data": "2026-12-18T00:00:00+00:00",
-          "valor": 63
-        },
         {
           "data": "2026-12-19T00:00:00+00:00",
           "valor": 21
@@ -192,23 +180,27 @@
         },
         {
           "data": "2026-12-21T00:00:00+00:00",
-          "valor": 68
+          "valor": 69
         },
         {
           "data": "2026-12-22T00:00:00+00:00",
-          "valor": 62
+          "valor": 57
         },
         {
           "data": "2026-12-23T00:00:00+00:00",
-          "valor": 47
+          "valor": 46
         },
         {
           "data": "2026-12-24T00:00:00+00:00",
-          "valor": 22
+          "valor": 21
         },
         {
           "data": "2026-12-25T00:00:00+00:00",
           "valor": 9
+        },
+        {
+          "data": "2026-12-26T00:00:00+00:00",
+          "valor": 12
         }
       ]
     },
@@ -216,104 +208,104 @@
       "termo": "dividendos",
       "subindo": [
         {
+          "busca": "wizc3",
+          "valor": "Breakout"
+        },
+        {
+          "busca": "bb seguridade",
+          "valor": "+300%"
+        },
+        {
+          "busca": "bb seguridade dividendos",
+          "valor": "+300%"
+        },
+        {
           "busca": "prio3 dividendos",
           "valor": "+250%"
         },
         {
-          "busca": "kncr11 dividendos mensais",
-          "valor": "+200%"
-        },
-        {
-          "busca": "bb seguridade dividendos",
-          "valor": "+200%"
-        },
-        {
           "busca": "xpml11 dividendos mensais",
-          "valor": "+140%"
+          "valor": "+200%"
         },
         {
-          "busca": "klbn4 dividendos",
-          "valor": "+90%"
+          "busca": "kncr11 dividendos mensais",
+          "valor": "+170%"
         },
         {
-          "busca": "cpts11 dividendos",
-          "valor": "+70%"
+          "busca": "calendario de dividendos",
+          "valor": "+100%"
         },
         {
-          "busca": "coin11 dividendos",
-          "valor": "+60%"
-        },
-        {
-          "busca": "petr4 paga dividendos quantas vezes por ano",
-          "valor": "+60%"
+          "busca": "fundos imobiliários que pagam dividendos mensais",
+          "valor": "+80%"
         }
       ],
       "top": [
+        {
+          "busca": "petr4 dividendos",
+          "valor": 100
+        },
         {
           "busca": "dividendos petrobras",
           "valor": 100
         },
         {
-          "busca": "petr4 dividendos",
+          "busca": "petr4",
           "valor": 99
+        },
+        {
+          "busca": "petrobras dividendos",
+          "valor": 99
+        },
+        {
+          "busca": "mxrf11",
+          "valor": 84
         },
         {
           "busca": "mxrf11 dividendos",
           "valor": 84
         },
         {
-          "busca": "bbas3 dividendos",
-          "valor": 69
+          "busca": "dividendos bbas3",
+          "valor": 73
         },
         {
-          "busca": "dividendos vale",
-          "valor": 63
-        },
-        {
-          "busca": "vale3 dividendos",
-          "valor": 50
-        },
-        {
-          "busca": "itub4 dividendos",
-          "valor": 46
-        },
-        {
-          "busca": "dividendos bbdc4",
-          "valor": 45
+          "busca": "bbas3",
+          "valor": 73
         }
       ],
       "interesse": [
         {
-          "data": "2026-12-18T00:00:00+00:00",
-          "valor": 76
-        },
-        {
           "data": "2026-12-19T00:00:00+00:00",
-          "valor": 73
+          "valor": 74
         },
         {
           "data": "2026-12-20T00:00:00+00:00",
-          "valor": 46
+          "valor": 47
         },
         {
           "data": "2026-12-21T00:00:00+00:00",
-          "valor": 89
-        },
-        {
-          "data": "2026-12-22T00:00:00+00:00",
-          "valor": 81
-        },
-        {
-          "data": "2026-12-23T00:00:00+00:00",
           "valor": 88
         },
         {
+          "data": "2026-12-22T00:00:00+00:00",
+          "valor": 80
+        },
+        {
+          "data": "2026-12-23T00:00:00+00:00",
+          "valor": 90
+        },
+        {
           "data": "2026-12-24T00:00:00+00:00",
-          "valor": 62
+          "valor": 67
         },
         {
           "data": "2026-12-25T00:00:00+00:00",
-          "valor": 40
+          "valor": 45
+        },
+        {
+          "data": "2026-12-26T00:00:00+00:00",
+          "valor": 47
         }
       ]
     },
@@ -323,41 +315,41 @@
       "top": [],
       "interesse": [
         {
-          "data": "2026-12-18T00:00:00+00:00",
-          "valor": 32
-        },
-        {
           "data": "2026-12-19T00:00:00+00:00",
-          "valor": 23
+          "valor": 13
         },
         {
           "data": "2026-12-20T00:00:00+00:00",
-          "valor": 20
+          "valor": 10
         },
         {
           "data": "2026-12-21T00:00:00+00:00",
-          "valor": 30
+          "valor": 19
         },
         {
           "data": "2026-12-22T00:00:00+00:00",
-          "valor": 32
-        },
-        {
-          "data": "2026-12-23T00:00:00+00:00",
-          "valor": 32
-        },
-        {
-          "data": "2026-12-24T00:00:00+00:00",
           "valor": 21
         },
         {
+          "data": "2026-12-23T00:00:00+00:00",
+          "valor": 17
+        },
+        {
+          "data": "2026-12-24T00:00:00+00:00",
+          "valor": 10
+        },
+        {
           "data": "2026-12-25T00:00:00+00:00",
-          "valor": 0
+          "valor": 6
+        },
+        {
+          "data": "2026-12-26T00:00:00+00:00",
+          "valor": 17
         }
       ]
     }
   ],
   "emAlta": [],
   "avisos": [],
-  "geradoEm": "2026-12-25T16:29:27+00:00"
+  "geradoEm": "2026-12-26T15:40:10+00:00"
 }

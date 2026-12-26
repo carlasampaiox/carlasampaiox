@@ -1,7 +1,28 @@
 {
-  "geradoEm": "2026-12-25T16:28:53+00:00",
+  "geradoEm": "2026-12-26T15:39:39+00:00",
   "fonte": "coletor (GitHub Actions)",
   "itens": [
+    {
+      "brandId": "mycapital",
+      "colecao": "compnews",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "kind": "noticia",
+        "competitorId": "c2",
+        "competitorName": "Gorila",
+        "title": "Antes de fechar as portas em 2012, Playcenter assustou gerações com espetáculo em que mulher virava gorila diante dos olhos dos visitantes",
+        "url": "https://www.gazetasp.com.br/brasil/parque-de-diversoes-que-recebeu-mais-de-60-milhoes-de-visitantes-tinha-mulher-que-virava-gorila-e-fazia-publico-sair-correndo/",
+        "source": "Gazeta de São Paulo",
+        "date": "2026-12-25",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbzdGTUljOURoMEwzZkszSVBDdzJna1NFUEs0QmMzV0lqSUlNVHRLVXM2M0ZpNU5aU1FsTDNDOFFmZjQzZXR1UGg3Tm9SQXM4eGVDaG43TzZHeThTcVNJclpRd2xSb05aMVBzWmdvWTVVenVHUDlpWDBWV2RoVGowYXRIN1VDajFzdVc5WW80RTktcWVTSjI0ZldwUzFXS2xwZ1JtUzFsR2lrVDNTQlVMT1hmdk1URUhONGYwTy1rcDVaNXNyN3RqSC1kVVlpMzQzVm91RFJZOGYycmdLZ1FDSjg3dDRzVl9vZDB5b1l4akE4TWc?oc=5"
+      ],
+      "contexto": "Muito antes de os parques temáticos brasileiros apostarem em tecnologias imersivas, uma atração do antigo Playcenter, em São Paulo, já conseguia impressionar crianças e adultos com uma transformação aparentemente impossível. Diante dos olhos do público, uma mulher se transformava em um gorila, escapava de uma jaula e provocava uma correria entre os..."
+    },
     {
       "brandId": "mycapital",
       "colecao": "news",
@@ -39,25 +60,6 @@
         "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZ0V1eFFjSVFDV1dRVmdrZ0h5Nk1TXzdrNE8zZm53MWpGSG9tUHlITGFfSGczVTl3MXZDQXltN3NraDc1VE9wVmViX3E1U1c3V2lkdzdVUVZhWEpZWmpfdHdVQ0hCNEtTdWNWc3R4WHBpYUJMc05jSGJTTFE3WjhYeUVpQVM1ZHc1emZnWWtScDZJT2JGYUhIU2pTSTY2aUg4QjluVURnQ1BLNGZVbTQ4SGlLOVJmS1I0ZC1FUVlzVHo2Zk84dFIzSHVJTXZUQUhkcFFxakJrMzVKVjVyNXVPcXl30gHwAUFVX3lxTE9WYkZLOW1MU3BmTHBfaVFDQ2JJZEE1ZDJST2wwc2VSQjBzMThmX0FnSXdEdFM3ZHRHS2tnMTB5TGppS3dmNkcyUmFVSjh1c1BOVkxFbV83RkdoQ3Q4eDFuUkNwRlpvVTdEMkxTdDVIOVFySzZWNWE1RHpldDJIdktrRC1EQk1JQ1k4Nmd5dTcybWNlZU82REVxeDBxeF9RTTVjY2JWQ09IdkxtdmlKREtISXhGbGVualh5cUc3OXlIeDd1NkprbW1VRzdNNHNla3pDSGM5bHcxamhQSjZzNWktUktseVhacjhGNUQzT2dTUg?oc=5"
       ],
       "contexto": "LCI, LCA e outros investimentos terão imposto de 5% em 2027; veja o que muda, Foto: Bruno Domingos/ Reuters Adicione o g1 aos Favoritos do Google Adicionar A partir de 1º de janeiro de 2027, quem investir em novos títulos de renda fixa, como as Letras de Crédito Imobiliário (LCI) e as Letras de Crédito do Agronegócio (LCA), terá de pagar Imposto de Renda..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
-        "title": "Como declarar ações no Imposto de Renda sem erros",
-        "url": "https://oespecialista.safra.com.br/declarar-acoes-imposto-de-renda/",
-        "source": "Safra",
-        "date": "2026-12-18",
-        "tag": "IR",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1cEk3M1JYTmxmVVJocFZhS09pZkQxMDVrN1R0eVhzOHNWejVnekx6aWNzdHNtVlRCdUpvaHRRUXJFUnlubFV1NWI1LU55aVB2dWtHTjJWaHQ3SFM3RTV5bDhhMllPaEplcHZMeWF2T3o0NGJFY3c?oc=5"
-      ],
-      "contexto": "Como declarar ações no Imposto de Renda e evitar risco de malha fina Investidor precisa separar posição em custódia, rendimentos recebidos e resultados das operações. A organização mensal de notas de corretagem, informes e DARFs é o principal instrumento para declarar corretamente Declarar investimentos em ações no Imposto de Renda exige mais do que..."
     },
     {
       "brandId": "mycapital",
@@ -122,6 +124,25 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
+        "title": "PGBL: você tem até o dia 30 de dezembro para reduzir seu imposto de renda ou aumentar sua restituição em 2027",
+        "url": "https://www.seudinheiro.com/2026/financas-pessoais/pgbl-voce-tem-ate-o-dia-30-de-dezembro-para-reduzir-seu-imposto-de-renda-ou-aumentar-sua-restituicao-em-2027-mlim/",
+        "source": "Seu Dinheiro",
+        "date": "2026-12-21",
+        "tag": "IR",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQUF2amkycDQ3bl9FQ213REpHamx1am1yUnRvenI5QkFFaEo2c0ltb2NpUzBRVTJkcE5UMDBWOV9mN3JKdVM3R0FBVDN1VldCRlRKMVZmU3pvRHF2VnhXdkNPYlBOT0EzaXpwOHNyeFJTdmVhVGR6dEdDemhsQ3B0T09kNGh5SzBDYlhSenFGN1BZYmVSQk1uSVZLc0pmY2dZQUphb1o1TmZ0OFpKcy1ZellmM3FiY04xbDB1YTdhbkR4ZjE4N2Zob05pV3h0eWZhRU91RjdoeTMzY3dUQzBBYTIxV2hRZjdTM0FPOVpYeV9YMUhYM2RmdA?oc=5"
+      ],
+      "contexto": "PGBL: você tem até o dia 30 de dezembro para reduzir seu imposto de renda ou aumentar sua restituição em 2027 Com a isenção do IR para quem ganha até R$ 5 mil, os contribuintes precisam fazer mais cálculos para entender se conseguem aproveitar o benefício fiscal fundo O fim do ano é a última oportunidade para quem pretende usar a previdência privada para..."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
         "title": "Secretário de Trabuco defende tributação de dividendos do Simples Nacional para reforçar ajuste fiscal",
         "url": "https://economicnewsbrasil.com.br/2026/12/23/tributacao-dividendos-simples-nacional-samuel-pessoa/",
         "source": "Economic News Brasil",
@@ -141,18 +162,18 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Novo imposto sobre CRIs ameaça secar dividendos dos FIIs de papel",
-        "url": "https://t.co/yfmy0GMw8r",
-        "source": "Howl.link",
-        "date": "2026-12-21",
+        "title": "Dividendos da semana: veja quem paga de 28 a 31 de dezembro e quais ações ainda dão direito a proventos",
+        "url": "https://fiibrasil.com/noticia/dividendos-da-semana-28-a-31-de-dezembro-2026/",
+        "source": "FiiBrasil",
+        "date": "2026-12-26",
         "tag": "Dividendos",
         "summary": "",
         "origem": "coletor"
       },
       "aliases": [
-        "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5odmVXZFVyT0xnVHJZNXVWQWQzTy1UNThOWmxlVDl6US1BLVEyMi1EZV95XzRvZGZTYXpz?oc=5"
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxOelFHQXl4aTdIaE52VG56aTdLamk0em9lRkRQaXBvbVVYek5fVHQ4WmU2QkcwUmg5Qm5MREI5NnlVbjdhY2Y3TkpHdFdfdzhaeVgydzlIUTBXN252Q2U2Y1BHZ2FIQUtZbVBLWFd3b0hjQS0xOFFfQ2pKXzRraTQtMW1B?oc=5"
       ],
-      "contexto": "A sanção do Imposto de Renda de 5% sobre títulos antes isentos, como Certificados de Recebíveis Imobiliários (CRIs) e Letras de Crédito Imobiliário (LCIs), atingiu em cheio os FIIs de papel. Sancionada na terça-feira (15) pelo governo Lula, a nova mordida entra em vigor em 1º de janeiro de 2027 e reduz a receita líquida na origem, antes mesmo de o dinheiro..."
+      "contexto": "Bradesco, Banco BMG, B3 e Vibra têm datas de corte nos últimos pregões de 2026; Ambev, Comgás e Cemig estão entre as empresas que distribuem proventos. Veja valores, datas e quem tem direito."
     },
     {
       "brandId": "mycapital",
@@ -170,8 +191,7 @@
       },
       "aliases": [
         "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMFFfMjFWM1RZYkhaZ0NYZzhMeGc1dmNPWnVrSzdFQ2pIcTZ1RFEzam45eGxxY2FNNHh3VUJqNzlOSXZfUWFZd0ZMWlkxcDByVDRWWjRVNVpKaGZPeFVzLUtHSk1rejYyNjZ3N0hTZnRaNEVNVkZaNHhGWXBGYXBwOUh4UXpzQkUtMTYzZ2psMWROWGFvUTFrc25RbGlCWHN2UUQxdl9ydVc0RDlROFItSkxnZnR3a1U?oc=5"
-      ],
-      "contexto": "O início da cobrança dos novos tributos sobre o consumo, previstos na Reforma Tributária, foi adiado para 1º de março de 2027. A decisão foi homologada nesta segunda-feira (21) pelo ministro Dias Toffoli, do Supremo Tribunal Federal (STF), após acordo entre o governo federal, o Comitê Gestor do Imposto sobre Bens e Serviços (IBS) e representantes do setor..."
+      ]
     },
     {
       "brandId": "mycapital",
@@ -273,24 +293,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 nesta terça-feira (22)",
-        "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/22/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22.html",
-        "source": "Contadores.cnt.br",
-        "date": "2026-12-22",
-        "tag": "Declaração",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSFk4MUZVV3FMNm1aa3MzQmJ5MVEzR2hEdWdHcEFvb3dXOGFkb0NSNkVzZEtmOUtnMVBZVTZDZHU4WVVhSmpyMG8yS1JSdTVOc3RibmstdXhDbEtUSUo3WWNUemRTYm9UUEtYRzZsM3FBUFBSQzZnVWNDQWo5enJRSjdaZHBJY0ZtNHFDRXF2QUhXbVgxeGc4OTdzcjdnVlRDbEJvZk5WQ2xpVk42VlY5S3dhQkZPcW45RTJlVjdGdHM2dmJnb0ZMSXk5aUQ0QzZFV01SN3d3dmdLUzBOSjNNTjA0T1BVUXpoQjRmUG9UcG8?oc=5"
-      ]
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "Receita Federal libera consulta ao lote residual de restituição do IRPF de R$ 498,5 milhões; veja se você está entre os 141 mil contribuintes contemplados",
         "url": "https://ndmais.com.br/economia/financas-pessoais/receita-federal-libera-consulta-ao-lote-residual-de-restituicao-do-irpf-de-r-4985-milhoes/",
         "source": "ND Mais",
@@ -303,6 +305,25 @@
         "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMUVuc19ud0V5SnhOTW5LSzlGZmE2bkRqd1RXeXZseWNJYzExRzZVSTI4Nm9IdW0zNEZOVWFqeHRqeU15ejkzajlERFZuSV9uamRFYmxKcFlkdXNsSFFaRll4Z0toVVN2eWN2cEN3NGJXOXEzSkNDRUJKQ21MbUNQaFlnTXNOeWV0RlhtY193UERYRVlEal96cUdRVGhubEtqZlNmM0RDUVVhaEw0b1F1OGVCN05BakM3RV9pMlRaZGRqcnhaME1qNE0wc0xGVm1yWU43VjZ3?oc=5"
       ],
       "contexto": "- 1A Receita Federal abre às 9h desta terça-feira (22) a consulta ao lote residual do IRPF de dezembro de 2026, somando R$ 498.500.863,31 para 141.594 contribuintes. - 2O crédito bancário ocorrerá em 30 de dezembro, destinando R$ 332.272.588,50 a prioridades legais, além de contemplar quem utilizou a Declaração Pré-Preenchida ou recebeu via Pix."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Receita Federal abre consulta ao lote residual de restituição do IR nesta terça",
+        "url": "https://fenacon.org.br/noticias/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-ir-nesta-terca/",
+        "source": "Sistema FENACON",
+        "date": "2026-12-21",
+        "tag": "Declaração",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1ZhaVNTWkREOXU1S1hzakV2RDZDUmNyQ1VUbEFpMUppVUVxNDhmVVhvTmpYSGV3WTB4dTVrZHBwcUFRMERwTWtieG1JWEZsRjM3VFhyQnk3MnFMSGZmcVFKY2kxZzdPNVlucU5qRk0yU3NWcXQ4T3ZheHNPOEJaTW43TFc4OEpCR3NKX044cWVYeHFQSUV5OW90X0UySmZEeGV5bzBlakxEVzViNE1zRUp3?oc=5"
+      ],
+      "contexto": "Receita Federal abre consulta ao lote residual de restituição do IR nesta terça Lote contempla 141 mil restituições, que somam R$ 498,5 milhões. O pagamento está previsto para o dia 30/12 A Receita Federal libera, a partir das 9h da terça-feira, dia 22/12, a consulta ao lote residual de restituição do Imposto de Renda Pessoa Física (IRPF) referente a..."
     },
     {
       "brandId": "mycapital",
@@ -348,25 +369,6 @@
       "arquivo": "",
       "mediaType": "",
       "doc": {
-        "title": "Menos investidores, mais apostas: IA pode mascarar despreparo para riscos em operações sofisticadas na B3",
-        "url": "https://valor.globo.com/financas/noticia/2026/12/18/investimentos-sofisticados-avancam-entre-pessoa-fisica-na-b3-mas-ia-pode-mascarar-despreparo.ghtml",
-        "source": "Valor Econômico",
-        "date": "2026-12-18",
-        "tag": "Mercado",
-        "summary": "",
-        "origem": "coletor"
-      },
-      "aliases": [
-        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNakYzUTNia010VkpkY0liYUp3a2ZtNEx5RC1MUU9vODR5bV9maG51eWdELVNJU20xMXJqZFlKSVhMQ3pIeDVJdDRWVGs4ZG13aVVvZlJJaTlXdXFtQkJuMGN3ZGJIRE9JeGVNaXpYYjJwMWJ6V3phZTVabllCV2FyTDZOTW10aXAyVHU0bC1HMFhhcGRCUFFyNThxVW9PMkpucWhZcW5CaW84QnZXYXBYQWFIcW1DVHNteEZwWDVXNFBvakNQakI1bnBuNXE5WlUzMEgtMGdDOWktVzFib1VTSGJRUnbSAfMBQVVfeXFMT2xtUW5xelFuZmJiWjJacWpvRkMxQV9oSzI1cm00elVZd1VsZEhnMDVpLWdDLUJZZDhjX200MWJ1SnpHVlZhbUd6MUJPN0FnU245M3BjVVRDMVVEVEREVzlfZ1JjRFVydEFiWlZ2RUpQdThMZUlLRUlKZEZVNm1ZcFJ2RTJ4OWFwOFRwQ2QxcXhNU2Q3WG51TGd4aF9uZkE5UnJ1cDdQT0k2MHNLSzh5bURnb2ZvWmlBRUV6SXVTS1RWOW1RMWxhTXMyTVhPd3FjNlZ3dWlvbF9IU3FzeGttTjkxOHJNY3haWUc1QnhXX3lCeV9R?oc=5"
-      ],
-      "contexto": "Menos investidores, mais apostas: IA pode mascarar despreparo para riscos em operações sofisticadas na B3 Expansão das negociações ocorreu apesar da redução da base de investidores pessoa física, tanto em derivativos quanto em BDRs Atualizado Nem mesmo os juros elevados e a maior atratividade da renda fixa foram suficientes para conter o avanço de operações..."
-    },
-    {
-      "brandId": "mycapital",
-      "colecao": "news",
-      "arquivo": "",
-      "mediaType": "",
-      "doc": {
         "title": "A B3 vai funcionar hoje? Confira os horários da bolsa de valores no Natal e Ano Novo",
         "url": "https://bitnoticias.com.br/mercado/natal-interrompe-negocios-b3-cripto-mantem-operacoes/",
         "source": "BitNotícias",
@@ -398,6 +400,44 @@
         "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdExfV1VkNkhDY2xvN2tnYWM0OWlSelpJR0pGQkZmYi1RejhnVlg2cDRhNjl4NDRsdjFpYVQ4U0thN29vcGxLREhKWVJocldnYW9GZHVqY2dnVWZrYTdzOFFYTkYxWUFqbDlNT1M1MTFud0xsRS00eWNTc2FHckhRTkFjeld2dmVseXE5TlowRU5pdmlpOUk2YTdNMzJXa1NkTkFiSXB4ZjVfT0NLNWpjXzR2aURxUEQ0TmNTTGxITmlSdw?oc=5"
       ],
       "contexto": "A B3 (B3SA3) implementará uma nova política de tarifação de renda variável a partir de 4 de janeiro de 2027. As mudanças atingem operações com ações, fundos imobiliários (FIIs), ETFs, BDRs e empréstimos de ativos."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Investidores estrangeiros detêm 59% da B3 e influenciam o cenário de 2027",
+        "url": "https://aciara.com.br/investidores-estrangeiros-detem-59-da-b3-influenciam-cenario-de-2027/",
+        "source": "Acia Araçatuba",
+        "date": "2026-12-25",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbndweXNDTDd4Q2U2dzM2ZkpUZFNSVGpfdHBEdkpwaWJpSW1BZUlPdjZQdG93VW5Zd0pmTGpFZndpNFFhdjFXbUY2R3FQRlhZLXlDRFlhY0xCWEVPOS03Q3haQjg1RkZqZ205c3FsVWF6M2Q1SFZ4UjhVeW1EQklaX3lDeU85Q1VDOGlnbmI4MkFvZHNlbVE?oc=5"
+      ],
+      "contexto": "Investidores estrangeiros detêm 59% da B3 e influenciam o cenário de 2027 A Bolsa brasileira deve entrar em 2027 mais dependente do capital estrangeiro. Em dez anos, a participação dos investidores internacionais no volume financeiro diário negociado na B3 passou de 51% para 59%, segundo o JPMorgan."
+    },
+    {
+      "brandId": "mycapital",
+      "colecao": "news",
+      "arquivo": "",
+      "mediaType": "",
+      "doc": {
+        "title": "Por que a Bolsa vai depender mais do investidor estrangeiro em 2027",
+        "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/25/por-que-bolsa-depende-mais-do-investidor-estrangeiro",
+        "source": "TV Sim Brasil",
+        "date": "2026-12-25",
+        "tag": "Mercado",
+        "summary": "",
+        "origem": "coletor"
+      },
+      "aliases": [
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM0tnMzQzWkpiN0tJak91ZW1UU0hDUHl5cFFvZjE1UzR6cVBaM1BYcHFQTVFrRW5MUGZPOXRaZkt4cXhzd1NoUWtSVjllNkM2RzF6OUdyandXcEdtdDk1RFlWMTh5NlZEUF9zd3pzVVJQNzNWc0NIX3J4eDVtSTFXTTBPb1hsTUtmMnEzSXlCdlBZZVN1ZGtQS0x1TnVDNmJzUk8zWjBzbGE4dnN5ZHdCcldPejE?oc=5"
+      ],
+      "contexto": "A Bolsa brasileira deve ficar ainda mais dependente do investidor estrangeiro em 2027, segundo projeções de seis grandes bancos ouvidos pelo mercado financeiro. Estrangeiros já respondem por 59% do volume diário negociado na B3, dez pontos percentuais a mais que há uma década."
     },
     {
       "brandId": "mycapital",
